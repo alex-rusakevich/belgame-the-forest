@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: 1.0\n"
 "Report-Msgid-Bugs-To: mr.alexander.rusakevich@gmail.com\n"
 "POT-Creation-Date: 2026-05-29 20:28\n"
-"PO-Revision-Date: 2026-05-29 22:14+0300\n"
+"PO-Revision-Date: 2026-05-29 23:36+0300\n"
 "Last-Translator: Alexander Rusakevich <mr.alexander.rusakevich@gmail.com>\n"
 "Language-Team: \n"
 "Language: be\n"
@@ -1334,7 +1334,7 @@ msgstr "ІДЗЕ ЗАХАВАННЕ СЕРВЕРА"
 
 msgctxt "SHELTER"
 msgid "УКРЫТИЕ"
-msgstr "ХОВАНКА"
+msgstr "ПРЫСТАНАК"
 
 msgctxt "SLEEP_HERE_TO_FILL_ENERGY_AND"
 msgid "Поспите здесь, чтобы набраться сил и"
@@ -3488,7 +3488,7 @@ msgstr "Усё, што трэба ведаць, каб выжыць"
 
 msgctxt "ITEMINFO_TITLE_CAMTAPE5"
 msgid "Пленка с надписью «Прорыв армзи»"
-msgstr "Плёнка з надпісам «Прарыў армзі»"
+msgstr "Плёнка з надпісам «Прарыў Армзі»"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_CAMTAPE5"
 msgid ""
@@ -3930,12 +3930,10 @@ msgctxt "ITEMINFO_EFFECT_WARMSUIT"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_WARMSUIT"
 msgid "Защищает от холода"
 msgstr "Абараняе ад холаду"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_CREEPY_ARMOR"
 msgid "Жуткая броня"
 msgstr "Жудасная браня"
@@ -3948,15 +3946,13 @@ msgctxt "ITEMINFO_EFFECT_CREEPY_ARMOR"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_CREEPY_ARMOR"
 msgid "Усиливает [ffce00]броню[-]"
-msgstr "Ўзмацняе [ffce00] браню [ -]"
+msgstr "Узмацняе [ffce00]браню[-]"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_TIMMY_PHOTO"
 msgid "Фотография Тимми"
-msgstr "Фотаздымак Тымі"
+msgstr "Фотаздымак Цімі"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_TIMMY_PHOTO"
 msgid ""
@@ -3970,7 +3966,6 @@ msgctxt "ITEMINFO_DESCRIPTION_TIMMY_PHOTO"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_CROSSBOW"
 msgid "арбалет"
 msgstr "арбалет"
@@ -3987,15 +3982,13 @@ msgctxt "ITEMINFO_DESCRIPTION_CROSSBOW"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_CROSSBOW_BOLT"
 msgid "стрелка для арбалета"
-msgstr "стрэлка для арбалета"
+msgstr "Болт для арбалета"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_CROSSBOW_BOLTS"
 msgid "стрелки для арбалета"
-msgstr "стрэлкі для арбалета"
+msgstr "Балты для арбалета"
 
 msgctxt "ITEMINFO_EFFECT_CROSSBOW_BOLTS"
 msgid ""
@@ -4005,357 +3998,286 @@ msgctxt "ITEMINFO_DESCRIPTION_CROSSBOW_BOLTS"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "RAWMEAT_0"
 msgid "{0}: сырое"
 msgstr "{0}: сырое"
 
-#, fuzzy
 msgctxt "DRIEDMEAT_0"
 msgid "{0}: вяленое"
 msgstr "{0}: вяленае"
 
-#, fuzzy
 msgctxt "FRESH"
 msgid "Свеж."
-msgstr "Свежы."
+msgstr "Свеж."
 
-#, fuzzy
 msgctxt "EDIBLE"
 msgid "Съедобно"
-msgstr "Ядомы"
+msgstr "Ядом."
 
-#, fuzzy
 msgctxt "SPOILT"
 msgid "Испорч."
-msgstr "Сапсаваны."
+msgstr "Сапсаван."
 
-#, fuzzy
 msgctxt "__EQUIPPED_"
 msgid "(Выбрано)"
 msgstr "(Выбраны)"
 
-#, fuzzy
 msgctxt "CLEAN_WATER"
 msgid "Чистая вода"
 msgstr "Чыстая вада"
 
-#, fuzzy
 msgctxt "POLLUTED_WATER"
 msgid "Грязная вода"
 msgstr "Брудная вада"
 
-#, fuzzy
 msgctxt "EMPTY"
 msgid "Пусто"
 msgstr "Пуста"
 
-#, fuzzy
 msgctxt "DRINK"
 msgid "Выпить"
 msgstr "Выпіць"
 
-#, fuzzy
 msgctxt "EAT"
 msgid "Съесть"
 msgstr "З'есці"
 
-#, fuzzy
 msgctxt "USE"
 msgid "Исп-ть"
-msgstr "ІСП-ть"
+msgstr "Выкарыстаць"
 
-#, fuzzy
 msgctxt "STORE"
 msgid "Сохранить"
 msgstr "Захаваць"
 
-#, fuzzy
 msgctxt "FOUND_PASSENGER_SEAT_"
 msgid "Найдено пассажирское сиденье"
 msgstr "Знойдзена пасажырскае сядзенне"
 
-#, fuzzy
 msgctxt "_COLLECTED"
 msgid ": собрано"
 msgstr ": сабраны"
 
-#, fuzzy
 msgctxt "HOST_KICKED_YOU"
 msgid "Ведущий выкинул вас из игры"
 msgstr "Вядучы выкінуў вас з гульні"
 
-#, fuzzy
 msgctxt "HOST_BANNED_YOU"
 msgid "Ведущий запретил вам доступ к своим играм"
 msgstr "Вядучы забараніў вам доступ да сваіх гульняў"
 
-#, fuzzy
 msgctxt "HOST_BANNED_YOU_PERMANANTLY"
 msgid "Ведущий навсегда запретил вам доступ к своим играм"
 msgstr "Вядучы назаўжды забараніў вам доступ да сваіх гульняў"
 
-#, fuzzy
 msgctxt "ADMIN_KICKED_YOU"
 msgid "Администратор выкинул вас из игры"
 msgstr "Адміністратар выкінуў вас з гульні"
 
-#, fuzzy
 msgctxt "ALPHA_COUNT_DOWN"
 msgid "{0} ДН. {1} ЧАС. {2} МИН. {3} СЕК."
-msgstr "{0} ДН. {1} гадзіну. {2} МІН. {3} СЕК."
+msgstr "{0} ДН. {1} ГАДЗ. {2} МІН. {3} СЕК."
 
-#, fuzzy
 msgctxt "ALPHA_COUNT_DOWN_ELAPSED"
 msgid "СКОРО ВЫХОДИТ НОВЫЙ ПАТЧ"
-msgstr "ХУТКА ВЫХОДЗІЦЬ НОВЫ ПАТЧ"
+msgstr "СКОРА ВЫХОДЗІЦЬ НОВЫ ПАТЧ"
 
-#, fuzzy
 msgctxt "_DAY_"
 msgid ": ДЕНЬ"
 msgstr ": ДЗЕНЬ"
 
-#, fuzzy
 msgctxt "PLAYER_CURRENT_OVER_MAX"
 msgid "ИГРОКИ: {0} / {1}"
 msgstr "Гульцы: {0} / {1}"
 
-#, fuzzy
 msgctxt "PLAY"
 msgid "играть"
 msgstr "гуляць"
 
-#, fuzzy
 msgctxt "READ"
 msgid "читать"
 msgstr "чытаць"
 
-#, fuzzy
 msgctxt "TAKE"
 msgid "взять"
 msgstr "узяць"
 
-#, fuzzy
 msgctxt "CHARGE"
 msgid "зарядить"
 msgstr "зарадзіць"
 
-#, fuzzy
 msgctxt "WEAR"
 msgid "надеть"
 msgstr "надзець"
 
-#, fuzzy
 msgctxt "TODO_LIST_AVAILABLE_MESSAGE"
 msgid "в список дел добавлен новый пункт"
 msgstr "у спіс спраў дададзены новы пункт"
 
-#, fuzzy
 msgctxt "TODO_LIST_DONE_MESSAGE"
 msgid "список дел обновлен"
 msgstr "спіс спраў абноўлены"
 
-#, fuzzy
 msgctxt "UPGRADE_SPEED_"
 msgid "=+Скорость {0}"
-msgstr "= + Хуткасць {0}"
+msgstr "=+Хуткасць {0}"
 
-#, fuzzy
 msgctxt "UPGRADE_DAMAGE_SPEED_"
 msgid "=+Урон -Скорость {0}"
-msgstr "= + Страты-Хуткасць {0}"
+msgstr "=+Урон-Хуткасць {0}"
 
-#, fuzzy
 msgctxt "UPGRADE_DAMAGE_"
 msgid "=+Урон {0}"
-msgstr "= + Страты {0}"
+msgstr "=+Урон {0}"
 
-#, fuzzy
 msgctxt "UPGRADE_STICKY_"
 msgid "Липк. {0}"
 msgstr "Ліпк. {0}"
 
-#, fuzzy
 msgctxt "UPGRADE_BURNING_"
 msgid "Горящ. {0}"
-msgstr "Палаючы. {0}"
+msgstr "Палаюч. {0}"
 
-#, fuzzy
 msgctxt "UPGRADE_ORANGE_"
 msgid "Оранж. {0}"
 msgstr "Аранж. {0}"
 
-#, fuzzy
 msgctxt "UPGRADE_BLUE_"
 msgid "Син. {0}"
 msgstr "Сін. {0}"
 
-#, fuzzy
 msgctxt "UPGRADE_RECHARGED_"
 msgid "Заряж. {0}"
 msgstr "Зараджаны. {0}"
 
-#, fuzzy
 msgctxt "UPGRADE_EXTRA_BURNING_"
 msgid "Горящ. {0}"
 msgstr "Палаючы. {0}"
 
-#, fuzzy
 msgctxt "UPGRADE_INCENDIARY_"
 msgid "Зажигат. {0}"
-msgstr "Запаляць. {0}"
+msgstr "Запал. {0}"
 
-#, fuzzy
 msgctxt "UPGRADE_BONE_"
 msgid "Кост. {0}"
 msgstr "Кост. {0}"
 
-#, fuzzy
 msgctxt "UPGRADE__AMMO"
 msgid "ПАТРОНЫ: {0}"
 msgstr "ПАТРОНЫ: {0}"
 
-#, fuzzy
 msgctxt "COLLECTED_ITEM_MESSAGE"
 msgid "ОТКРЫТО НОВОЕ РАСТЕНИЕ"
 msgstr "АДКРЫТА НОВАЯ РАСЛІНА"
 
-#, fuzzy
 msgctxt "INSPECTED_ANIMAL_MESSAGE"
 msgid "ОТКРЫТО НОВОЕ ЖИВОТНОЕ"
-msgstr "АДКРЫТА НОВАЕ ЖЫВЁЛА"
+msgstr "АДКРЫТА НОВАЯ ЖЫВЁЛА"
 
-#, fuzzy
 msgctxt "UPGRADE_POISONED_"
 msgid "Отравл. {0}"
-msgstr "Отравл. {0}"
+msgstr "Атруч. {0}"
 
-#, fuzzy
 msgctxt "CREATING_LOBBY___"
 msgid "Создаем зал..."
 msgstr "Ствараем залу..."
 
-#, fuzzy
 msgctxt "TALKING_TO_STEAM___"
 msgid "Связываемся со Steam..."
 msgstr "Звязваемся са Steam..."
 
-#, fuzzy
 msgctxt "STARTING_SERVER___"
 msgid "Запускаем сервер..."
 msgstr "Запускаем сервер..."
 
-#, fuzzy
 msgctxt "JOINING_LOBBY_0____"
 msgid "Заходим в зал {0}..."
 msgstr "Заходзім у залу {0}..."
 
-#, fuzzy
 msgctxt "STARTING_CLIENT___"
 msgid "Запускаем клиент..."
 msgstr "Запускаем кліент..."
 
-#, fuzzy
 msgctxt "TALKING_TO_PSN___"
 msgid "Связываемся с PSN..."
 msgstr "Звязваемся з PSN..."
 
-#, fuzzy
 msgctxt "COULD_NOT_CREATE_STEAM_LOBBY"
 msgid "Не удалось создать зал в Steam."
 msgstr "Не атрымалася стварыць залу ў Steam."
 
-#, fuzzy
 msgctxt "COULD_NOT_CREATE_PSN_LOBBY"
 msgid "Не удалось создать зал в PSN."
 msgstr "Не атрымалася стварыць залу ў PSN."
 
-#, fuzzy
 msgctxt "COULD_NOT_CONNECT_TO_STEAM_MASTER_SERVER"
 msgid "Не удалось подключиться к мастер-серверу Steam."
 msgstr "Не атрымалася падлучыцца да майстар-серверу Steam."
 
-#, fuzzy
 msgctxt "COULD_NOT_CONNECT_TO_PSN_MASTER_SERVER"
 msgid "Не удалось подключиться к мастер-серверу PSN."
 msgstr "Не атрымалася падлучыцца да майстар-серверу PSN."
 
-#, fuzzy
 msgctxt "COULD_NOT_START_PSN_GAME_SERVER"
 msgid "Не удалось запустить игроков сервер PSN."
-msgstr "Не атрымалася запусціць гульцоў сервер PSN."
+msgstr "Не атрымалася запусціць сервер PSN."
 
-#, fuzzy
 msgctxt "COULD_NOT_START_STEAM_GAME_SERVER"
 msgid "Не удалось запустить игроков сервер Steam."
-msgstr "Не ўдалося запусціць гульцоў сервер Steam."
+msgstr "Не ўдалося запусціць сервер Steam."
 
-#, fuzzy
 msgctxt "COULD_NOT_JOIN_STEAM_LOBBY"
 msgid "Не удалось зайти в зал Steam."
 msgstr "Не атрымалася зайсці ў залу Steam."
 
-#, fuzzy
 msgctxt "COULD_NOT_JOIN_PSN_LOBBY"
 msgid "Не удалось зайти в зал PSN."
 msgstr "Не атрымалася зайсці ў залу PSN."
 
-#, fuzzy
 msgctxt "LOBBY_DESTROYED"
 msgid "Зал уничтожен"
 msgstr "Зала знішчана"
 
-#, fuzzy
 msgctxt "EXTENSION_LIGHT"
 msgid "{0} со светом"
 msgstr "{0} са святлом"
 
-#, fuzzy
 msgctxt "_AND_"
 msgid "и"
 msgstr "і"
 
-#, fuzzy
 msgctxt "UNEQUIP"
 msgid "УБРАТЬ"
-msgstr "ПРЫБРАЦЬ"
+msgstr "ЗНЯЦЬ"
 
-#, fuzzy
 msgctxt "BOOK_FEELING_GOOD"
 msgid "ВСЁ ХОРОШО"
 msgstr "Усё добра"
 
-#, fuzzy
 msgctxt "BOOK_FEELING_COLD"
 msgid "Холодно"
 msgstr "Холадна"
 
-#, fuzzy
 msgctxt "BOOK_FEELING_IN_PAIN"
 msgid "БОЛЬНО"
 msgstr "ХВОРЫ"
 
-#, fuzzy
 msgctxt "BOOK_FEELING_THIRSTY"
 msgid "ХОЧЕТСЯ ПИТЬ"
 msgstr "ХОЧАЦЦА ПІЦЬ"
 
-#, fuzzy
 msgctxt "BOOK_FEELING_HUNGRY"
 msgid "ХОЧЕТСЯ ЕСТЬ"
 msgstr "ХОЧАЦЦА ЕСЦІ"
 
-#, fuzzy
 msgctxt "WEAPON"
 msgid "ОРУЖИЕ"
 msgstr "ЗБРОЯ"
 
-#, fuzzy
 msgctxt "BOOK_BASICFIRE_DESCRIPTION"
 msgid "Обычный огонь, согревающий в холодные ночи"
 msgstr "Звычайны агонь, які сагравае ў халодныя ночы"
 
-#, fuzzy
 msgctxt "BOOK_BASICS2_INFO"
 msgid ""
 "Разведите огонь. Он нужен для согревания,\n"
@@ -4368,16 +4290,14 @@ msgstr ""
 "Але будзьце асцярожныя: ноччу агонь можа\n"
 "прыцягнуць непатрэбную ўвагу да вашага лагеру."
 
-#, fuzzy
 msgctxt "BOOK_BASICS3_INFO3"
 msgid ""
 "Пища — лучший способ сохранять запас сил.\n"
 "Подробности ищите в разделе «Пища»."
 msgstr ""
-"Ежа-лепшы спосаб захоўваць запас сіл.\n"
+"Ежа — лепшы спосаб захоўваць запас сіл.\n"
 "Падрабязнасці шукайце ў раздзеле «Ежа»."
 
-#, fuzzy
 msgctxt "BOOK_BASICS3_INFO4"
 msgid ""
 "Черные блестящие ягоды,\n"
@@ -4386,129 +4306,104 @@ msgstr ""
 "Чорныя бліскучыя ягады,\n"
 "растуць па дзве"
 
-#, fuzzy
 msgctxt "BOOK_BONFIRE_DESCRIPTION"
 msgid "Большой долго горящий костер, который видно издалека"
-msgstr "Вялікі доўга падпалены вогнішча, які відаць здалёк"
+msgstr "Вялікае доўга падпаленае вогнішча, якое відаць здалёк"
 
-#, fuzzy
 msgctxt "BOOK_CAGE_DESCRIPTION"
 msgid "Поместите зайцев в клетку, там они будут размножаться"
-msgstr "Змесціце зайцоў у клетку, там яны будуць размнажацца"
+msgstr "Змясціце зайцаў у клетку, там яны будуць размнажацца"
 
-#, fuzzy
 msgctxt "BOOK_DRYINGRACK_DESCRIPTION"
 msgid "Отлично подходит для вяления и хранения мяса"
-msgstr "Выдатна падыходзіць для вяленая і захоўвання мяса"
+msgstr "Выдатна падыходзіць для вялення і захоўвання мяса"
 
-#, fuzzy
 msgctxt "BOOK_FIREPIT_DESCRIPTION"
 msgid "Костер, горящий дольше. А если погаснет, его можно снова развести"
-msgstr "Вогнішча, падпалены даўжэй. А калі згасне, яго можна зноў развесці"
+msgstr "Вогнішча, што гарыць даўжэй. А калі згасне, яго можна зноў развесці"
 
-#, fuzzy
 msgctxt "BOOK_FIRESTAND_DESCRIPTION"
 msgid "Подойдет для освещения лагеря ночью"
 msgstr "Падыдзе для асвятлення лагера ноччу"
 
-#, fuzzy
 msgctxt "BOOK_GARDEN_DESCRIPTION"
 msgid "Семена растений, которые можно выращивать для еды рядом с убежищем"
-msgstr "Насенне раслін, якія можна вырошчваць для ежы побач з сховішчам"
+msgstr "Насенне раслін, якія можна вырошчваць для ежы побач з прыстанкам"
 
-#, fuzzy
 msgctxt "BOOK_STAT_CALORIES"
 msgid "Вес"
 msgstr "Вага"
 
-#, fuzzy
 msgctxt "BOOK_WATERCOLLECTOR_DESCRIPTION"
 msgid "Храните дождевую воду рядом с укрытием"
-msgstr "Захоўвайце дажджавую ваду побач з хованкай"
+msgstr "Захоўвайце дажджавую ваду побач з прыстанкам"
 
-#, fuzzy
 msgctxt "HINT_0"
 msgid "СОВЕТ: ЧТОБЫ СПРЯТАТЬСЯ ОТ ВРАГОВ, ОБМАЖЬТЕСЬ ГРЯЗЬЮ"
-msgstr "САВЕТ: КАБ СХАВАЦЦА АД ВОРАГАЎ, ОБМАЖЬТЕСЬ БРУДАМ"
+msgstr "ПАРАДА: КАБ СХАВАЦЦА АД ВОРАГАЎ, АБМАЖЦЕСЯ БРУДАМ"
 
-#, fuzzy
 msgctxt "HINT_1"
 msgid "СОВЕТ: НЕ ОХЛАЖДАЙТЕСЬ, ЧТОБЫ НЕ ТЕРЯТЬ СИЛЫ"
-msgstr "САВЕТ: НЕ АСТУДЖАЙЦЕСЯ, КАБ НЕ ГУБЛЯЦЬ СІЛЫ"
+msgstr "ПАРАДА: НЕ АСТУДЖАЙЦЕСЯ, КАБ НЕ ГУБЛЯЦЬ СІЛЫ"
 
-#, fuzzy
 msgctxt "HINT_2"
 msgid "СОВЕТ: РЕГУЛЯРНО ПИТАЙТЕСЬ, ЧТОБЫ НАБИРАТЬ СИЛЫ"
-msgstr "РАДА: РЭГУЛЯРНА КАРМЕЦЕСЯ, КАБ НАБІРАЦЬ СІЛЫ"
+msgstr "ПАРАДА: РЭГУЛЯРНА ХАРЧУЙЦЕСЯ, КАБ НАБІРАЦЬ СІЛЫ"
 
-#, fuzzy
 msgctxt "HINT_3"
 msgid "СОВЕТ: ОТДЫХАЙТЕ НА СКАМЕЙКЕ, ЧТОБЫ ВОССТАНОВИТЬ СИЛЫ"
-msgstr "РАДА: АДПАЧЫВАЙЦЕ НА ЛАЎЦЫ, КАБ АДНАВІЦЬ СІЛЫ"
+msgstr "ПАРАДА: АДПАЧЫВАЙЦЕ НА ЛАЎЦЫ, КАБ АДНАВІЦЬ СІЛЫ"
 
-#, fuzzy
 msgctxt "HINT_4"
 msgid ""
 "СОВЕТ: ВЗРЫВЧАТКА И КОКТЕЙЛИ МОЛОТОВА ЭФФЕКТИВНЫ ПРОТИВ БОЛЬШИНСТВА ВРАГОВ"
 msgstr ""
-"РАДА: ВЫБУХОЎКА І КАКТЭЙЛІ МОЛАТАВА ЭФЕКТЫЎНЫЯ СУПРАЦЬ БОЛЬШАСЦІ ВОРАГАЎ"
+"ПАРАДА: УЗРЫЎЧАТКА І КАКТЭЙЛІ МОЛАТАВА ЭФЕКТЫЎНЫЯ СУПРАЦЬ БОЛЬШАСЦІ ВОРАГАЎ"
 
-#, fuzzy
 msgctxt "HINT_5"
 msgid "СОВЕТ: УЛУЧШАЙТЕ ОРУЖИЕ"
-msgstr "САВЕТ: ПАЛЯПШАЕ ЗБРОЮ"
+msgstr "ПАРАДА: ПАЛЯПШАЙЦЕ ЗБРОЮ"
 
-#, fuzzy
 msgctxt "HINT_6"
 msgid "СОВЕТ: СДЕЛАЙТЕ БРОНЮ ИЗ ШКУРЫ ЯЩЕРИЦЫ"
-msgstr "САВЕТ: ЗРАБІЦЕ БРАНЮ З ШКУРЫ ЯШЧАРКІ"
+msgstr "ПАРАДА: ЗРАБІЦЕ БРАНЮ З ШКУРЫ ЯШЧАРКІ"
 
-#, fuzzy
 msgctxt "HINT_7"
 msgid "СОВЕТ: ПОДЖИГАЙТЕ ТОТЕМЫ, ЧТОБЫ ОТПУГНУТЬ ВРАГОВ ОТ ЛАГЕРЯ"
-msgstr "РАДА: ПАДПАЛЬВАЙЦЕ ТАТЭМЫ, КАБ АДПУДЗІЦЬ ВОРАГАЎ АД ЛАГЕРА"
+msgstr "ПАРАДА: ПАДПАЛЬВАЙЦЕ ТАТЭМЫ, КАБ АДПУДЗІЦЬ ВОРАГАЎ АД ЛАГЕРА"
 
-#, fuzzy
 msgctxt "HINT_8"
 msgid "СОВЕТ: ПРЯЧЬТЕСЬ В КУСТАХ, ЧТОБЫ СКРЫТЬСЯ ОТ ВРАГОВ"
-msgstr "САВЕТ: ХАВАЙЦЕСЯ Ў КУСТАХ, КАБ СХАВАЦЦА АД ВОРАГАЎ"
+msgstr "ПАРАДА: ХАВАЙЦЕСЯ Ў КУСТАХ, КАБ СХАВАЦЦА АД ВОРАГАЎ"
 
-#, fuzzy
 msgctxt "HINT_9"
 msgid "СОВЕТ: ПОСТРОЙТЕ УБЕЖИЩЕ, ЧТОБЫ СОХРАНИТЬ ИГРУ"
-msgstr "САВЕТ: ПАБУДУЙЦЕ ПРЫТУЛАК, КАБ ЗАХАВАЦЬ ГУЛЬНЮ"
+msgstr "ПАРАДА: ПАБУДУЙЦЕ ПРЫСТАНАК, КАБ ЗАХАВАЦЬ ГУЛЬНЮ"
 
-#, fuzzy
 msgctxt "HINT_10"
 msgid "СОВЕТ: НАЙДИТЕ КАСТРЮЛЮ, ЧТОБЫ КИПЯТИТЬ ВОДУ"
-msgstr "САВЕТ: ЗНАЙДЗІЦЕ РОНДАЛЬ, КАБ КІПЯЦІЦЬ ВАДУ"
+msgstr "ПАРАДА: ЗНАЙДЗІЦЕ КАСТРУЛЮ, КАБ КІПЯЦІЦЬ ВАДУ"
 
-#, fuzzy
 msgctxt "ACTION"
 msgid "действие"
 msgstr "дзеянне"
 
-#, fuzzy
 msgctxt "ADJUST_BRIGHTNESS"
 msgid "Регулировка яркости"
 msgstr "Рэгуляванне яркасці"
 
-#, fuzzy
 msgctxt "ALLOW_CONTROLLER"
 msgid "звук на контроллере"
 msgstr "гук на кантролеры"
 
-#, fuzzy
 msgctxt "ALTFIRE"
 msgid "ДОП. АТАКА"
-msgstr "ДОП. АТАКА"
+msgstr "ДАД. АТАКА"
 
-#, fuzzy
 msgctxt "AUDIO_MODE"
 msgid "аудиорежим"
 msgstr "аўдыёрэжым"
 
-#, fuzzy
 msgctxt "BARELY_VISIBLE"
 msgid ""
 "Едва\n"
@@ -4517,17 +4412,14 @@ msgstr ""
 "Ледзь\n"
 "бачны"
 
-#, fuzzy
 msgctxt "CAMERA"
 msgid "камера"
 msgstr "камера"
 
-#, fuzzy
 msgctxt "CAMERA_PRESS_CROUCH"
 msgid "камера /Режим приседа"
 msgstr "камера / Рэжым прыседу"
 
-#, fuzzy
 msgctxt "CLEARLY_VISIBLE"
 msgid ""
 "Ясно\n"
@@ -4536,47 +4428,38 @@ msgstr ""
 "Ясны\n"
 "бачны"
 
-#, fuzzy
 msgctxt "INVENTORY"
 msgid "ИНВЕНТАРЬ"
 msgstr "ІНВЕНТАР"
 
-#, fuzzy
 msgctxt "ITEM"
 msgid "предмет"
 msgstr "прадмет"
 
-#, fuzzy
 msgctxt "JUMP"
 msgid "ПРЫЖОК"
 msgstr "СКАЧОК"
 
-#, fuzzy
 msgctxt "LIGHTER"
 msgid "Зажигалка"
-msgstr "Запальнічка"
+msgstr "Запальніца"
 
-#, fuzzy
 msgctxt "MAP"
 msgid "КАРТА"
 msgstr "КАРТА"
 
-#, fuzzy
 msgctxt "MOVE_PRESS_SPRINT"
 msgid "движение /РЕЖИМ СПРИНТА"
 msgstr "рух / рэжым спрынту"
 
-#, fuzzy
 msgctxt "NOT_VISIBLE"
 msgid "Невидимый"
 msgstr "Нябачны"
 
-#, fuzzy
 msgctxt "PERFORMANCE_MODE"
 msgid "PERFORMANCE MODE"
-msgstr "PERFORMANCE MODE"
+msgstr "РЭЖЫМ ПРАДУКЦЫЙНАСЦІ"
 
-#, fuzzy
 msgctxt "POPUP_AUDIO_MODE"
 msgid ""
 "STEREO\n"
@@ -4586,384 +4469,309 @@ msgid ""
 "NIGHT MODE\n"
 "STREAMER"
 msgstr ""
-"STEREO\n"
-"SURROUND\n"
-"SMALL TV\n"
-"HEADPHONES\n"
-"NIGHT MODE\n"
-"STREAMER"
+"СТЭРЭА\n"
+"НАВАКОЛЛЕ\n"
+"МАЛЕНЬКІ ТЭЛЕВІЗАР\n"
+"НАВУШНІКІ\n"
+"НАЧНЫ РЭЖЫМ\n"
+"СТРЫМЕР"
 
-#, fuzzy
 msgctxt "ROTATE_BUILDING"
 msgid "Вращение здания"
 msgstr "Кручэнне будынка"
 
-#, fuzzy
 msgctxt "SURVIVALBOOK"
 msgid "ПОСОБИЕ ПО ВЫЖИВАНИЮ"
 msgstr "ДАПАМОЖНІК ПА ВЫЖЫВАННІ"
 
-#, fuzzy
 msgctxt "TAKE_BUILD"
 msgid "взять / СТРОИТЬ"
 msgstr "узяць / будаваць"
 
-#, fuzzy
 msgctxt "UTILITY"
 msgid "ПРОЧЕЕ"
 msgstr "Іншае"
 
-#, fuzzy
 msgctxt "PREVIOUSCHAPTER"
 msgid "ПРЕД. ГЛАВА"
-msgstr "ПЕРАДА. КІРАЎНІК"
+msgstr "ПАПЯРЭД. ГЛАВА"
 
-#, fuzzy
 msgctxt "NEXTCHAPTER"
 msgid "СЛЕД. ГЛАВА"
-msgstr "СЛЕД. КІРАЎНІК"
+msgstr "НАСТ. ГЛАВА"
 
-#, fuzzy
 msgctxt "PREVIOUSPAGE"
 msgid "ПРЕД. СТРАНИЦА"
-msgstr "ПЕРАДА. СТАРОНКА"
+msgstr "ПАПЯРЭД. СТАРОНКА"
 
-#, fuzzy
 msgctxt "NEXTPAGE"
 msgid "СЛЕД. СТРАНИЦА"
-msgstr "СЛЕД. СТАРОНКА"
+msgstr "НАСТ. СТАРОНКА"
 
-#, fuzzy
 msgctxt "HORIZONTAL"
 msgid "ПО ГОРИЗОНТАЛИ"
 msgstr "ПА ГАРЫЗАНТАЛІ"
 
-#, fuzzy
 msgctxt "____RIGHT"
 msgid "ВПРАВО"
 msgstr "НАПРАВА"
 
-#, fuzzy
 msgctxt "____LEFT"
 msgid "ВЛЕВО"
 msgstr "НАЛЕВА"
 
-#, fuzzy
 msgctxt "VERTICAL"
 msgid "ПО ВЕРТИКАЛИ"
 msgstr "ПА ВЕРТЫКАЛІ"
 
-#, fuzzy
 msgctxt "____UP"
 msgid "ВВЕРХ"
 msgstr "УВЕРХ"
 
-#, fuzzy
 msgctxt "____DOWN"
 msgid "ВНИЗ"
 msgstr "УНІЗ"
 
-#, fuzzy
 msgctxt "MOUSE_X"
 msgid "МЫШЬ ОСЬ X"
 msgstr "МЫШ ВОСЬ X"
 
-#, fuzzy
 msgctxt "____LOOKRIGHT"
 msgid "ПОСМОТРЕТЬ ВПРАВО"
 msgstr "ПАГЛЯДЗЕЦЬ НАПРАВА"
 
-#, fuzzy
 msgctxt "____LOOKLEFT"
 msgid "ПОСМОТРЕТЬ ВЛЕВО"
 msgstr "ПАГЛЯДЗЕЦЬ НАЛЕВА"
 
-#, fuzzy
 msgctxt "MOUSE_Y"
 msgid "МЫШЬ ОСЬ Y"
 msgstr "МЫШ ВОСЬ Y"
 
-#, fuzzy
 msgctxt "____LOOKUP"
 msgid "ПОСМОТРЕТЬ ВВЕРХ"
 msgstr "ПАГЛЯДЗЕЦЬ УВЕРХ"
 
-#, fuzzy
 msgctxt "____LOOKDOWN"
 msgid "ПОСМОТРЕТЬ ВНИЗ"
 msgstr "ПАГЛЯДЗЕЦЬ УНІЗ"
 
-#, fuzzy
 msgctxt "RUN"
 msgid "БЕЖАТЬ"
 msgstr "БЕГЧЫ"
 
-#, fuzzy
 msgctxt "CROUCH"
 msgid "ПРИСЕСТЬ"
 msgstr "ПРЫСЕСЬЦІ"
 
-#, fuzzy
 msgctxt "FIRE1"
 msgid "ОСНОВНАЯ АТАКА"
 msgstr "АСНОЎНАЯ АТАКА"
 
-#, fuzzy
 msgctxt "RESTKEY"
 msgid "ОТДОХНУТЬ"
 msgstr "АДПАЧЫЦЬ"
 
-#, fuzzy
 msgctxt "CRAFT"
 msgid "СОЗДАТЬ"
 msgstr "СТВАРЫЦЬ"
 
-#, fuzzy
 msgctxt "ITEMSLOT1"
 msgid "ЯЧЕЙКА ДЛЯ ПРЕДМЕТА 1"
-msgstr "ВОЧКА ДЛЯ ПРАДМЕТА 1"
+msgstr "ЯЧЭЙКА ДЛЯ ПРАДМЕТА 1"
 
-#, fuzzy
 msgctxt "ITEMSLOT2"
 msgid "ЯЧЕЙКА ДЛЯ ПРЕДМЕТА 2"
-msgstr "ВОЧКА ДЛЯ ПРАДМЕТА 2"
+msgstr "ЯЧЭЙКА ДЛЯ ПРАДМЕТА 2"
 
-#, fuzzy
 msgctxt "ITEMSLOT3"
 msgid "ЯЧЕЙКА ДЛЯ ПРЕДМЕТА 3"
-msgstr "ВОЧКА ДЛЯ ПРАДМЕТА 3"
+msgstr "ЯЧЭЙКА ДЛЯ ПРАДМЕТА 3"
 
-#, fuzzy
 msgctxt "ITEMSLOT4"
 msgid "ЯЧЕЙКА ДЛЯ ПРЕДМЕТА 4"
-msgstr "ВОЧКА ДЛЯ ПРАДМЕТА 4"
+msgstr "ЯЧЭЙКА ДЛЯ ПРАДМЕТА 4"
 
-#, fuzzy
 msgctxt "WALKYTALKY"
 msgid "РАЦИЯ"
 msgstr "РАЦЫЯ"
 
-#, fuzzy
 msgctxt "BATCH"
 msgid "НЕСКОЛЬКО"
 msgstr "НЕКАЛЬКІ"
 
-#, fuzzy
 msgctxt "PLAYERLIST"
 msgid "СПИСОК ИГРОКОВ"
 msgstr "СПІС ГУЛЬЦОЎ"
 
-#, fuzzy
 msgctxt "BEANIE01"
 msgid "КРАСНАЯ ШАПКА"
 msgstr "ЧЫРВОНАЯ ШАПКА"
 
-#, fuzzy
 msgctxt "BEANIE02"
 msgid "СИНЯЯ ШАПКА"
 msgstr "СІНЯЯ ШАПКА"
 
-#, fuzzy
 msgctxt "BEANIE03"
 msgid "ЗЕЛЕНАЯ ШАПКА"
 msgstr "ЗЯЛЁНАЯ ШАПКА"
 
-#, fuzzy
 msgctxt "PANTSREGULAR01_MAIN"
 msgid "СИНИЕ ДЖИНСЫ"
 msgstr "СІНІЯ ДЖЫНСЫ"
 
-#, fuzzy
 msgctxt "PANTSREGULAR02_BLACK"
 msgid "ЧЕРНЫЕ ДЖИНСЫ"
 msgstr "ЧОРНЫЯ ДЖЫНСЫ"
 
-#, fuzzy
 msgctxt "PANTSREGULAR03_CAMO"
 msgid "КАМУФЛЯЖНЫЕ ДЖИНСЫ"
 msgstr "КАМУФЛЯЖНЫЯ ДЖЫНСЫ"
 
-#, fuzzy
 msgctxt "PANTSREGULAR04_KHAKI"
 msgid "ДЖИНСЫ ЦВЕТА ХАКИ"
 msgstr "ДЖЫНСЫ КОЛЕРУ ХАКІ"
 
-#, fuzzy
 msgctxt "PANTSCARGO01_BEIGE"
 msgid "БЕЖЕВЫЕ ШТАНЫ"
 msgstr "БЭЖАВЫЯ ШТАНЫ"
 
-#, fuzzy
 msgctxt "BLACKSUIT"
 msgid "ЧЕРНЫЙ КОСТЮМ"
 msgstr "ЧОРНЫ КАСЦЮМ"
 
-#, fuzzy
 msgctxt "HOODIELOW01_DARKGREY"
 msgid "ТЕМНО-СЕРАЯ ТОЛСТОВКА"
 msgstr "ЦЁМНА-ШЭРАЯ ТАЛСТОЎКА"
 
-#, fuzzy
 msgctxt "HOODIELOW02_GREY"
 msgid "СЕРАЯ ТОЛСТОВКА"
 msgstr "ШЭРАЯ ТАЛСТОЎКА"
 
-#, fuzzy
 msgctxt "HOODIELOW03_GREEN"
 msgid "ЗЕЛЕНАЯ ТОЛСТОВКА"
 msgstr "ЗЯЛЁНАЯ ТАЛСТОЎКА"
 
-#, fuzzy
 msgctxt "JACKETLOW"
 msgid "КУРТКА"
 msgstr "КУРТКА"
 
-#, fuzzy
 msgctxt "LEATHERJACKET"
 msgid "КОЖАНАЯ КУРТКА"
 msgstr "СКУРАНАЯ КУРТКА"
 
-#, fuzzy
 msgctxt "SHIRTCLOSED"
 msgid "ЗАСТЕГНУТАЯ РУБАШКА"
 msgstr "ЗАШПІЛЕНАЯ КАШУЛЯ"
 
-#, fuzzy
 msgctxt "SHIRTOPEN"
 msgid "ЗАСТЕГНУТАЯ РУБАШКА"
 msgstr "ЗАШПІЛЕНАЯ КАШУЛЯ"
 
-#, fuzzy
 msgctxt "VEST01_DARKBLUE"
 msgid "ТЕМНО-СИНЯЯ ЖИЛЕТКА"
 msgstr "ЦЁМНА-СІНЯЯ КАМІЗЭЛЬКА"
 
-#, fuzzy
 msgctxt "VEST02_DARKGREEN"
 msgid "ТЕМНО-ЗЕЛЕНАЯ ЖИЛЕТКА"
 msgstr "ЦЁМНА-ЗЯЛЁНАЯ КАМІЗЭЛЬКА"
 
-#, fuzzy
 msgctxt "VEST03_COLORFULL"
 msgid "ЯРКАЯ ЖИЛЕТКА"
 msgstr "ЯРКАЯ КАМІЗЭЛЬКА"
 
-#, fuzzy
 msgctxt "TSHIRT01_DEFAULT"
 msgid "БЕЛАЯ ФУТБОЛКА"
 msgstr "БЕЛАЯ ФУТБОЛКА"
 
-#, fuzzy
 msgctxt "TSHIRT02_CAMO"
 msgid "КАМУФЛЯЖНАЯ ФУТБОЛКА"
 msgstr "КАМУФЛЯЖНАЯ ФУТБОЛКА"
 
-#, fuzzy
 msgctxt "TSHIRT03_WOLF"
 msgid "ФУТБОЛКА С ВОЛКОМ"
 msgstr "ФУТБОЛКА З ВАЎКОМ"
 
-#, fuzzy
 msgctxt "TSHIRT04_GREY"
 msgid "СЕРАЯ ФУТБОЛКА"
 msgstr "ШЭРАЯ ФУТБОЛКА"
 
-#, fuzzy
 msgctxt "BUTTONUP01_BLUE"
 msgid "СИНЯЯ РУБАШКА С ПУГОВИЦАМИ"
 msgstr "СІНЯЯ КАШУЛЯ З ГУЗІКАМІ"
 
-#, fuzzy
 msgctxt "BUTTONUP02_WHITE"
 msgid "БЕЛАЯ РУБАШКА С ПУГОВИЦАМИ"
 msgstr "БЕЛАЯ КАШУЛЯ З ГУЗІКАМІ"
 
-#, fuzzy
 msgctxt "LONGSHIRT01_GREY"
 msgid "СЕРАЯ ДЛИННАЯ ФУТБОЛКА"
 msgstr "ШЭРАЯ ДОЎГАЯ ФУТБОЛКА"
 
-#, fuzzy
 msgctxt "VNECK01_BLACK"
 msgid "ЧЕРНАЯ ФУТБОЛКА С V-ВЫРЕЗОМ"
 msgstr "ЧОРНАЯ ФУТБОЛКА З V-ВЫРАЗАМ"
 
-#, fuzzy
 msgctxt "STEWARDESS_DRESS"
 msgid "ПЛАТЬЕ СТЮАРДЕССЫ"
 msgstr "СУКЕНКА СЦЮАРДЭСЫ"
 
-#, fuzzy
 msgctxt "BATHROBE"
 msgid "ХАЛАТ"
 msgstr "ХАЛАТ"
 
-#, fuzzy
 msgctxt "BATHROBE_PANTS"
 msgid "брюки-халаты"
 msgstr "штаны-халаты"
 
-#, fuzzy
 msgctxt "TENNIS_OUTFIT"
 msgid "теннисный костюм"
 msgstr "тэнісны касцюм"
 
-#, fuzzy
 msgctxt "PILOT_UNIFORM"
 msgid "форма пилотa"
 msgstr "форма пілота"
 
-#, fuzzy
 msgctxt "OLD_SUIT"
 msgid "старый костюм"
 msgstr "стары касцюм"
 
-#, fuzzy
 msgctxt "BOOK_ALPINE_TREEHOUSE"
 msgid "АЛЬПИЙСКИЙ ШАЛАШ"
 msgstr "АЛЬПІЙСКІ БУДАН"
 
-#, fuzzy
 msgctxt "BOOK_ANIMALS_1"
 msgid "ЖИВОТНЫЕ 1"
-msgstr "Жывёлы 1"
+msgstr "ЖЫВЁЛЫ 1"
 
-#, fuzzy
 msgctxt "BOOK_ANIMALS_2"
 msgid "ЖИВОТНЫЕ 2"
 msgstr "ЖЫВЁЛЫ 2"
 
-#, fuzzy
 msgctxt "BOOK_ANIMALS_3"
 msgid "ЖИВОТНЫЕ 3"
-msgstr "Жывёлы 3"
+msgstr "ЖЫВЁЛЫ 3"
 
-#, fuzzy
 msgctxt "BOOK_ARM_EFFIGY"
 msgid "Пугало из руки"
 msgstr "Пудзіла з рукі"
 
-#, fuzzy
 msgctxt "BOOK_ARMOR_RACK"
 msgid "МАНЕКЕН ДЛЯ БРОНИ"
-msgstr "МАНЕКЕН ДЛЯ БРОНІ"
+msgstr "МАНЕКЕН ДЛЯ БРАНІ"
 
-#, fuzzy
 msgctxt "BOOK_ARROWBASKET"
 msgid "Корзина для стрел"
 msgstr "Кошык для стрэл"
 
-#, fuzzy
 msgctxt "BOOK_BASIC"
 msgid "Основы"
 msgstr "Асновы"
 
-#, fuzzy
 msgctxt "BOOK_BASIC_STAIRCASE"
 msgid "ПРОСТАЯ ЛЕСТНИЦА"
 msgstr "ПРОСТАЯ ЛЕСВІЦА"
 
-#, fuzzy
 msgctxt "BOOK_BASIC_STRUCTURES"
 msgid ""
 "Основы:\n"
@@ -4972,100 +4780,84 @@ msgstr ""
 "Асновы:\n"
 "пабудова"
 
-#, fuzzy
 msgctxt "BOOK_BASIC_WALL"
 msgid "ОБЫЧНАЯ СТЕНА"
 msgstr "ЗВЫЧАЙНАЯ СЦЯНА"
 
-#, fuzzy
 msgctxt "BOOK_BASIC_WALLDOORWAY"
 msgid "СТЕНА С ДВЕРЬЮ"
 msgstr "СЦЯНА З ДЗВЯРЫМА"
 
-#, fuzzy
 msgctxt "BOOK_BASIC_WALLWINDOW"
 msgid "СТЕНА С ОКНОМ"
 msgstr "СЦЯНА З АКНОМ"
 
-#, fuzzy
 msgctxt "BOOK_BASICFIRE"
 msgid "Основы: огонь"
 msgstr "Асновы: агонь"
 
-#, fuzzy
 msgctxt "BOOK_BASICS_INDEX"
 msgid ""
 "Руководство по основам\n"
 "выживания"
 msgstr ""
-"Кіраўніцтва па асновах\n"
-"выжыванне"
+"Кіраўніцтва па асновам\n"
+"выжывання"
 
-#, fuzzy
 msgctxt "BOOK_BASICTUTS"
 msgid ""
 "Основы\n"
 "выживания"
 msgstr ""
 "Асновы\n"
-"выжыванне"
+"выжывання"
 
-#, fuzzy
 msgctxt "BOOK_BASICTUTS_0_2STICKS"
 msgid "2 ПАЛКИ"
-msgstr "2 палкі"
+msgstr "2 ПАЛКІ"
 
-#, fuzzy
 msgctxt "BOOK_BASICTUTS_0_6ROCKS"
 msgid "6 КАМНЕЙ"
-msgstr "6 камянёў"
+msgstr "6 КАМЯНЁЎ"
 
-#, fuzzy
 msgctxt "BOOK_BASICTUTS_0_7LOGS"
 msgid "7 ДРОВ"
-msgstr "7 дроў"
+msgstr "7 ДРОЎ"
 
-#, fuzzy
 msgctxt "BOOK_BASICTUTS_0_7STICKS"
 msgid "7 ПАЛОК"
-msgstr "7 палак"
+msgstr "7 ПАЛАК"
 
-#, fuzzy
 msgctxt "BOOK_BASICTUTS_0_STEP_ONE"
 msgid "ШАГ ПЕРВЫЙ"
 msgstr "КРОК ПЕРШЫ"
 
-#, fuzzy
 msgctxt "BOOK_BASICTUTS_0_V2_BUILD_A_SHELTER_1"
 msgid ""
 "Постройте убежище.\n"
 "В убежище можно спать\n"
 "и сохраняться."
 msgstr ""
-"Пабудаваць прытулак.\n"
-"У прытулак можна спаць\n"
+"Пабудаваць прыстанак.\n"
+"У прыстанку можна спаць\n"
 "і захоўвацца."
 
-#, fuzzy
 msgctxt "BOOK_BASICTUTS_0_V2_BUILD_A_SHELTER_2"
 msgid ""
 "Перед тем, как идти в неизвестный лес,\n"
 "разумно построить убежище."
 msgstr ""
-"Перад тым як ісці ў невядомы лес,\n"
-"разумна пабудаваць прытулак."
+"Перад тым, як ісці ў невядомы лес,\n"
+"разумна пабудаваць прыстанак."
 
-#, fuzzy
 msgctxt "BOOK_BASICTUTS_1_7LEAVES"
 msgid "7 ЛИСТЬЕВ"
-msgstr "7 лісця"
+msgstr "7 ЛІСЦІКАЎ"
 
-#, fuzzy
 msgctxt "BOOK_BASICTUTS_1_STEP_TWO"
 msgid "Вторая ступень"
 msgstr "Другая ступень"
 
-#, fuzzy
 msgctxt "BOOK_BASICTUTS_1_V2_BUILD_A_FIRE_1"
 msgid ""
 "Разведите огонь.\n"
@@ -5078,7 +4870,6 @@ msgstr ""
 "Але памятайце: ноччу агонь можа\n"
 "прыцягнуць няпрошаных гасцей."
 
-#, fuzzy
 msgctxt "BOOK_BASICTUTS_1_V2_BUILD_A_FIRE_2"
 msgid ""
 "Огонь очень важен для вашего выживания.\n"
@@ -5086,39 +4877,33 @@ msgid ""
 "в темных пещерах."
 msgstr ""
 "Агонь вельмі важны для вашага выжывання.\n"
-"Агнём або паходняй можна асвятляць шлях\n"
+"Агнём або факелам можна асвятляць шлях\n"
 "у цёмных пячорах."
 
-#, fuzzy
 msgctxt "BOOK_BASICTUTS_2_BLUEBERRIES_DESC"
 msgid ""
 "ЯГОДЫ <color=#9370DBFF>ЯРКО-СИНЕГО ЦВЕТА</color>\n"
 "С ВЕНЧИКОМ НА МАКУШКЕ."
 msgstr ""
-"Ягады < color= # 9370DBFF > ярка-сіняга колеру< / color>\n"
+"ЯГАДЫ <color=#9370DBFF>ЯРКА-СІНЯГА КОЛЕРУ</color>\n"
 "З ВЕНЦАМ НА ВЕРХАВІНЕ."
 
-#, fuzzy
 msgctxt "BOOK_BASICTUTS_2_EDIBLE"
 msgid "Съедобно"
-msgstr "Ядомы"
+msgstr "Ядома"
 
-#, fuzzy
 msgctxt "BOOK_BASICTUTS_2_FORAGING"
 msgid "Поиск пищи"
 msgstr "Пошук ежы"
 
-#, fuzzy
 msgctxt "BOOK_BASICTUTS_2_POISONOUS"
 msgid "ЯДОВИТО"
-msgstr "АТРУТНЫ"
+msgstr "АТРУТНА"
 
-#, fuzzy
 msgctxt "BOOK_BASICTUTS_2_STEP_THREE"
 msgid "Третья ступень"
 msgstr "Трэцяя ступень"
 
-#, fuzzy
 msgctxt "BOOK_BASICTUTS_2_TWINBERRIES_DESC"
 msgid ""
 "БЛЕСТЯЩИЕ ЯГОДЫ\n"
@@ -5126,10 +4911,9 @@ msgid ""
 "РАСТУТ ПАРАМИ."
 msgstr ""
 "БЛІСКУЧЫЯ ЯГАДЫ\n"
-"< color= # 000000FF > чорнага колеру < / color>,\n"
+"<color=#000000FF>чорнага колеру</color>,\n"
 "РАСТУЦЬ ПАРАМІ."
 
-#, fuzzy
 msgctxt "BOOK_BASICTUTS_2_V2_BERRIES_EXAMPLE_1"
 msgid ""
 "Вот две очень похожие ягоды.\n"
@@ -5138,7 +4922,6 @@ msgstr ""
 "Вось дзве вельмі падобныя ягады.\n"
 "Толькі адна ядомая, а іншая атрутная."
 
-#, fuzzy
 msgctxt "BOOK_BASICTUTS_2_V2_BERRIES_EXAMPLE_2"
 msgid ""
 "Будьте осторожны.\n"
@@ -5149,92 +4932,74 @@ msgstr ""
 "Перш чым з'есці нешта, пераканайцеся\n"
 "па даведніку, што гэта ядома."
 
-#, fuzzy
 msgctxt "BOOK_BIRDHOUSE"
 msgid "ПТИЧНИК"
 msgstr "ПТУШНІК"
 
-#, fuzzy
 msgctxt "BOOK_BOATS"
 msgid "Лодки"
 msgstr "Лодка"
 
-#, fuzzy
 msgctxt "BOOK_BONE_CHAIR"
 msgid "КОСТЯНОЕ КРЕСЛО"
 msgstr "КАСЦЯНОЕ КРЭСЛА"
 
-#, fuzzy
 msgctxt "BOOK_BONE_CHANDELIER"
 msgid "КОСТЯНАЯ ЛЮСТРА"
 msgstr "КАСЦЯНАЯ ЛЮСТРА"
 
-#, fuzzy
 msgctxt "BOOK_BONE_FRAME"
 msgid "КОСТЯНАЯ РАМКА"
 msgstr "КАСЦЯНАЯ РАМКА"
 
-#, fuzzy
 msgctxt "BOOK_BONEBASKET"
 msgid "Корзина для костей"
 msgstr "Кошык для костак"
 
-#, fuzzy
 msgctxt "BOOK_BONEFENCE"
 msgid "Забор из костей"
-msgstr "Плот з костак"
+msgstr "Агароджа з костак"
 
-#, fuzzy
 msgctxt "BOOK_BONFIRE"
 msgid "Костер"
 msgstr "Вогнішча"
 
-#, fuzzy
 msgctxt "BOOK_CAR"
 msgid "машина"
 msgstr "машына"
 
-#, fuzzy
 msgctxt "BOOK_CATAPULT"
 msgid "КАТАПУЛЬТА"
 msgstr "КАТАПУЛЬТА"
 
-#, fuzzy
 msgctxt "BOOK_CEILINGSKULLLIGHT"
 msgid "Люстра из черепа"
 msgstr "Люстра з чэрапа"
 
-#, fuzzy
 msgctxt "BOOK_CHAIR"
 msgid "Стул"
 msgstr "Крэсла"
 
-#, fuzzy
 msgctxt "BOOK_CHURCH"
 msgid "церковь"
 msgstr "царква"
 
-#, fuzzy
 msgctxt "BOOK_CLIMBINGROPE"
 msgid "Альпинистская веревка"
 msgstr "Альпінісцкая вяроўка"
 
-#, fuzzy
 msgctxt "BOOK_COASTER"
 msgid "лог-транспорт"
-msgstr "лог-Транспарт"
+msgstr "лог-транспарт"
 
-#, fuzzy
 msgctxt "BOOK_COFFIN"
 msgid "гроб"
 msgstr "труна"
 
-#, fuzzy
 msgctxt "BOOK_COUCH"
 msgid "ДИВАН"
 msgstr "КАНАПА"
 
-#, fuzzy
 msgctxt "BOOK_CRAFT_AN_ITEM_TUT"
 msgid ""
 "ЧТОБЫ ИЗГОТОВИТЬ ПРЕДМЕТ,\n"
@@ -5242,281 +5007,229 @@ msgid ""
 "КОЛИЧЕСТВО РЕСУРСОВ."
 msgstr ""
 "КАБ ВЫРАБІЦЬ ПРАДМЕТ,\n"
-"ТРЭБА САБРАЦЬ ПАТРАБАВАНАЕ\n"
+"ТРЭБА САБРАЦЬ ПАТРАБАВАНУЮ\n"
 "КОЛЬКАСЦЬ РЭСУРСАЎ."
 
-#, fuzzy
 msgctxt "BOOK_CRAFTING"
 msgid ""
 "Создание\n"
 "предметов"
 msgstr ""
 "Стварэнне\n"
-"прадмет"
+"прадметаў"
 
-#, fuzzy
 msgctxt "BOOK_CRAFTING_GUIDE"
 msgid ""
 "РУКОВОДСТВО ПО\n"
 "СОЗДАНИЮ"
 msgstr ""
 "КІРАЎНІЦТВА ПА\n"
-"СТВАРЭННЕ"
+"СТВАРЭННІ"
 
-#, fuzzy
 msgctxt "BOOK_CRAFTING_GUIDE_INDEX"
 msgid "РУКОВОДСТВО ПО СОЗДАНИЮ"
 msgstr "КІРАЎНІЦТВА ПА СТВАРЭННІ"
 
-#, fuzzy
 msgctxt "BOOK_CRANE"
 msgid "ПОДЪЕМНИК"
 msgstr "ПАД'ЁМНІК"
 
-#, fuzzy
 msgctxt "BOOK_CROSS"
 msgid "крест"
 msgstr "крыж"
 
-#, fuzzy
 msgctxt "BOOK_CUSTOM"
 msgid "Свои постройки"
 msgstr "Свае пабудовы"
 
-#, fuzzy
 msgctxt "BOOK_CUSTOM1"
 msgid "Свои постройки 1"
 msgstr "Свае пабудовы 1"
 
-#, fuzzy
 msgctxt "BOOK_CUSTOM2"
 msgid "Свои постройки 2"
 msgstr "Свае пабудовы 2"
 
-#, fuzzy
 msgctxt "BOOK_CUSTOM3"
 msgid "Свои постройки 3"
 msgstr "Свае пабудовы 3"
 
-#, fuzzy
 msgctxt "BOOK_DECORATION_RABBITSKIN"
 msgid "Шкура зайца"
 msgstr "Шкура зайца"
 
-#, fuzzy
 msgctxt "BOOK_DECORATION_SKULL"
 msgid "Череп-украшение"
-msgstr "Чэрап-ўпрыгожванне"
+msgstr "Чэрап-упрыгожванне"
 
-#, fuzzy
 msgctxt "BOOK_DECORATION_TROPHY"
 msgid "Голова-трофей"
 msgstr "Галава-трафей"
 
-#, fuzzy
 msgctxt "BOOK_DECORATION_WALLPLANTPOT"
 msgid ""
 "Настенный ящик\n"
 "для растений"
 msgstr ""
-"Насценны скрыню\n"
+"Насценная скрыня\n"
 "для раслін"
 
-#, fuzzy
 msgctxt "BOOK_DECORATION_WALLWEAPONHOLDER"
 msgid "Полки для оружия"
 msgstr "Паліцы для зброі"
 
-#, fuzzy
 msgctxt "BOOK_DECORATIONDEERSKIN"
 msgid "Шкура оленя"
 msgstr "Шкура аленя"
 
-#, fuzzy
 msgctxt "BOOK_DECORATIONS"
 msgid "Украшения"
 msgstr "Упрыгожванне"
 
-#, fuzzy
 msgctxt "BOOK_DECORATIONS1"
 msgid "Украшения 1"
-msgstr "1 ўпрыгажэнні"
+msgstr "Упрыгажэнні 1"
 
-#, fuzzy
 msgctxt "BOOK_DECORATIONS2"
 msgid "Украшения 2"
-msgstr "Ўпрыгажэнні 2"
+msgstr "Упрыгажэнні 2"
 
-#, fuzzy
 msgctxt "BOOK_DECORATIONS3"
 msgid "Украшения 3"
-msgstr "3 ўпрыгажэнні"
+msgstr "Упрыгажэнні 3"
 
-#, fuzzy
 msgctxt "BOOK_DEFENSIVE_SPIKES"
 msgid "Защитные шипы"
 msgstr "Ахоўныя шыпы"
 
-#, fuzzy
 msgctxt "BOOK_DEFENSIVE_WALL_REINFORCEMENT"
 msgid "ШИПЫ НА СТЕНУ"
 msgstr "ШЫПЫ НА СЦЯНУ"
 
-#, fuzzy
 msgctxt "BOOK_DEFENSIVE_WALLS"
 msgid "ЗАЩИТНЫЕ СТЕНЫ ИЗ ШИПОВ"
 msgstr "АХОЎНЫЯ СЦЕНЫ З ШЫПОЎ"
 
-#, fuzzy
 msgctxt "BOOK_DOCK"
 msgid "Причал"
 msgstr "Прычал"
 
-#, fuzzy
 msgctxt "BOOK_DOG"
 msgid "собака"
 msgstr "сабака"
 
-#, fuzzy
 msgctxt "BOOK_DRYINGRACK"
 msgid "Сушилка"
 msgstr "Сушылка"
 
-#, fuzzy
 msgctxt "BOOK_EFFIGIES"
 msgid "Пугала"
-msgstr "Палохаць"
+msgstr "Пудзіла"
 
-#, fuzzy
 msgctxt "BOOK_EFFIGIES_PROPS"
 msgid "Пугала"
-msgstr "Палохаць"
+msgstr "Пудзіла"
 
-#, fuzzy
 msgctxt "BOOK_EFFIGYEX"
 msgid "Свое пугало"
 msgstr "Сваё пудзіла"
 
-#, fuzzy
 msgctxt "BOOK_EFFIGYLARGE"
 msgid "Большое пугало"
 msgstr "Вялікае пудзіла"
 
-#, fuzzy
 msgctxt "BOOK_EFFIGYRAIN"
 msgid "Дождевое пугало"
 msgstr "Дажджавое пудзіла"
 
-#, fuzzy
 msgctxt "BOOK_EFFIGYSMALL"
 msgid "Маленькое пугало"
 msgstr "Маленькае пудзіла"
 
-#, fuzzy
 msgctxt "BOOK_ELEVATED"
 msgid ""
 "Постройки на\n"
 "возвышениях"
 msgstr ""
 "Пабудовы на\n"
-"узвышэньне"
+"узвышэннях"
 
-#, fuzzy
 msgctxt "BOOK_EXPLOSIVESHOLDER"
 msgid "Полка для взрывчатки"
-msgstr "Палка для выбухоўкі"
+msgstr "Палка для ўзрыўчаткі"
 
-#, fuzzy
 msgctxt "BOOK_FAMILY"
 msgid "СЕМЬЯ"
 msgstr "СЯМ'Я"
 
-#, fuzzy
 msgctxt "BOOK_FIRE"
 msgid "Огонь"
 msgstr "Агонь"
 
-#, fuzzy
 msgctxt "BOOK_FIREPIT"
 msgid "Кострище"
 msgstr "Вогнішча"
 
-#, fuzzy
 msgctxt "BOOK_FIREPLACE"
 msgid "КАМИН"
 msgstr "КАМІН"
 
-#, fuzzy
 msgctxt "BOOK_FIRESTAND"
 msgid "Огонь на подставке"
 msgstr "Агонь на падстаўцы"
 
-#, fuzzy
 msgctxt "BOOK_FLOOR"
 msgid "Пол"
 msgstr "Падлога"
 
-#, fuzzy
 msgctxt "BOOK_FOOD"
 msgid "Пища"
 msgstr "Ежа"
 
-#, fuzzy
 msgctxt "BOOK_FOOD_AND_WATER"
 msgid "Пища и вода"
 msgstr "Ежа і вада"
 
-#, fuzzy
 msgctxt "BOOK_FOUNDATION"
 msgid "Фундамент"
 msgstr "Падмурак"
 
-#, fuzzy
 msgctxt "BOOK_FURNITURE"
 msgid "МЕБЕЛЬ"
 msgstr "МЭБЛЯ"
 
-#, fuzzy
 msgctxt "BOOK_FURNITURE_1"
 msgid "МЕБЕЛЬ 1"
-msgstr "Мэбля 1"
+msgstr "МЭБЛЯ 1"
 
-#, fuzzy
 msgctxt "BOOK_FURNITURE_2"
 msgid "МЕБЕЛЬ 2"
-msgstr "Мэбля 2"
+msgstr "МЭБЛЯ 2"
 
-#, fuzzy
 msgctxt "BOOK_GARDEN"
 msgid "Грядка"
 msgstr "Градка"
 
-#, fuzzy
 msgctxt "BOOK_GAZEBO"
 msgid "БЕСЕДКА"
 msgstr "АЛЬТАНКА"
 
-#, fuzzy
 msgctxt "BOOK_GLIDER"
 msgid "дельтаплан"
 msgstr "дэльтаплан"
 
-#, fuzzy
 msgctxt "BOOK_HOLE_CUTTER"
 msgid "ПРОРЕЗАТЕЛЬ"
-msgstr "ПРОРЕЗАТЕЛЬ"
+msgstr "ПРАРЭЗВАЦЕЛЬ"
 
-#, fuzzy
 msgctxt "BOOK_HOUSEBOAT"
 msgid "Плавучий дом"
 msgstr "Плывучы дом"
 
-#, fuzzy
 msgctxt "BOOK_HUNTING_SHELTER"
 msgid "ОХОТНИЧЬЕ УКРЫТИЕ"
-msgstr "ПАЛЯЎНІЧАЯ СХОВІШЧА"
+msgstr "ПАЛЯЎНІЧЫ ПРЫТУЛАК"
 
-#, fuzzy
 msgctxt "BOOK_INDEX_BOOK_CONTAINS_INSTRUCTIONS"
 msgid ""
 "Книга с инструкциями о том,\n"
@@ -5527,226 +5240,184 @@ msgstr ""
 "як рабіць інструменты і прадметы,\n"
 "каб выжыць у лесе ў адзіночку"
 
-#, fuzzy
 msgctxt "BOOK_INDEX_SURVIVAL"
 msgid "Выживание"
 msgstr "Выжыванне"
 
-#, fuzzy
 msgctxt "BOOK_ITEM_BLUEBERRIES"
 msgid "ЧЕРНИКА ОВАЛЬНОЛИСТНАЯ"
-msgstr "ЧАРНІЦА АВАЛЬНАЛІСТАЯ"
+msgstr "ЧАРНІЦЫ АВАЛЬНАЛІСТЫЯ"
 
-#, fuzzy
 msgctxt "BOOK_ITEM_TWINBERRIES"
 msgid "ЧЕРНАЯ ЖИМОЛОСТЬ"
 msgstr "ЧОРНАЯ БРУЖМЕЛЬ"
 
-#, fuzzy
 msgctxt "BOOK_ITEMS_NEEDED_"
 msgid "НУЖНЫЕ ПРЕДМЕТЫ:"
 msgstr "ПАТРЭБНЫЯ ПРАДМЕТЫ:"
 
-#, fuzzy
 msgctxt "BOOK_LARGE_CABINET"
 msgid "БОЛЬШОЙ ШКАФ"
-msgstr "ВЯЛІКІ ШАФА"
+msgstr "ВЯЛІКАЯ ШАФА"
 
-#, fuzzy
 msgctxt "BOOK_LARGERAFT"
 msgid "Большой плот"
 msgstr "Вялікі плыт"
 
-#, fuzzy
 msgctxt "BOOK_LEAFPILETRAP"
 msgid "Куча листьев"
 msgstr "Куча лісця"
 
-#, fuzzy
 msgctxt "BOOK_LOGCABIN"
 msgid "Хижина"
 msgstr "Хаціна"
 
-#, fuzzy
 msgctxt "BOOK_LOGCABINMID"
 msgid "Небольшая хижина"
 msgstr "Невялікая хаціна"
 
-#, fuzzy
 msgctxt "BOOK_LOGHOLDER"
 msgid "Держатель для дров"
 msgstr "Трымальнік для дроў"
 
-#, fuzzy
 msgctxt "BOOK_LOGSLED"
 msgid "Сани для дров"
 msgstr "Сані для дроў"
 
-#, fuzzy
 msgctxt "BOOK_MAIN_INDEX"
 msgid "УКАЗАТЕЛЬ"
 msgstr "ПАКАЗАЛЬНІК"
 
-#, fuzzy
 msgctxt "BOOK_NATURE_GUIDE"
 msgid ""
 "Путеводитель по\n"
 "природе"
 msgstr ""
 "Даведнік па\n"
-"прырода"
+"прыродзе"
 
-#, fuzzy
 msgctxt "BOOK_NATURE_INDEX"
 msgid "Путеводитель по природе"
-msgstr "Даведнік па прыродзе"
+msgstr ""
+"Даведнік па\n"
+"прыродзе"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_ALOE"
 msgid "АЛОЭ"
-msgstr "АЛЬЯС"
+msgstr "АЛОЭ"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_BIG_BROWN_BAT"
 msgid "летающая мышь"
 msgstr "лятаючая мыш"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_BLACK_TWINBERRY"
 msgid "ЧЕРНАЯ ЖИМОЛОСТЬ"
 msgstr "ЧОРНАЯ БРУЖМЕЛЬ"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_BLACKBERRIES"
 msgid "ЕЖЕВИКА"
-msgstr "АЖЫНА"
+msgstr "АЖЫНЫ"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_BLUEBIRD"
 msgid "СИНЕШЕЙКА"
-msgstr "СІНЯШЭЙКА"
+msgstr "СІНЯШЭЙКІ"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_BLUECHEEK_BUTTERFLYFISH"
 msgid "РЫБА-БАБОЧКА"
 msgstr "РЫБА-МАТЫЛЁК"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_BOAR"
 msgid "КАБАН"
 msgstr "КАБАН"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_CANADA_GOOSE"
 msgid "КАНАДСКИЙ ГУСЬ"
 msgstr "КАНАДСКІ ГУСЬ"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_CARDINAL"
 msgid "КАРДИНАЛ"
 msgstr "КАРДЫНАЛ"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_CARP"
 msgid "КАРП"
 msgstr "КАРП"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_CAVE_FISH"
 msgid "ПЕЩЕРНАЯ РЫБА"
 msgstr "ПЯЧОРНАЯ РЫБА"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_CHANTERELLE_MUSHROOM"
 msgid "ЛИСИЧКА"
 msgstr "ЛІСІЧКА"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_CHICORY"
 msgid "Цикорий"
 msgstr "Цыкорыя"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_COD"
 msgid "ТРЕСКА"
 msgstr "ТРАСКА"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_CONEFLOWER"
 msgid "Эхинацея"
-msgstr "Эхінацея"
+msgstr "Эхінацэя"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_CROCODILE"
 msgid "КРОКОДИЛ"
 msgstr "КРАКАДЗІЛ"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_CROW"
 msgid "ВОРОН"
 msgstr "КРУМКАЧ"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_DANDELION"
 msgid "ОДУВАНЧИК"
 msgstr "ДЗЬМУХАВЕЦ"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_DEER"
 msgid "ОЛЕНЬ"
 msgstr "АЛЕНЬ"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_DEER_MUSHROOM"
 msgid "ОЛЕНИЙ ГРИБ"
 msgstr "АЛЕНЕВЫ ГРЫБ"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_EUROPEAN_RABBIT"
 msgid "ЕВРОПЕЙСКИЙ КРОЛИК"
 msgstr "ЕЎРАПЕЙСКІ ТРУСІК"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_FIREWEED"
 msgid "ИВАН-ЧАЙ"
 msgstr "ІВАН-ЧАЙ"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_FLY_AGARIC"
 msgid "МУХОМОР"
 msgstr "МУХАМОР"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_GLAUCOUS_WINGED_GULL"
 msgid "ПОЛЯРНАЯ ЧАЙКА"
 msgstr "ПАЛЯРНАЯ ЧАЙКА"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_GOANNA_LIZARD"
 msgid "ВАРАН"
 msgstr "ВАРАН"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_GREAT_WHITE_SHARK"
 msgid "БОЛЬШАЯ БЕЛАЯ АКУЛА"
 msgstr "ВЯЛІКАЯ БЕЛАЯ АКУЛА"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_HORSETAIL"
 msgid "ХВОЩ"
 msgstr "ХВОШЧ"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_JACK_O_LANTERN_MUSHROOM"
 msgid "ОМФАЛОТ МАСЛИНОВЫЙ"
-msgstr "ОМФАЛОТ МАСЬЛІНАВЫ"
+msgstr "АМФАЛОТ МАСЬЛІНАВЫ"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_LIBERTY_CAP_MUSHROOM"
 msgid "ПСИЛОЦИБЕ"
-msgstr "ПСИЛОЦИБЕ"
+msgstr "ПСІЛАЦЫБЕ"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_LOGGERHEAD_SEA_TURTLE"
 msgid ""
 "ГРИФОВАЯ\n"
@@ -5755,259 +5426,210 @@ msgstr ""
 "ГРЫФАВАЯ\n"
 "ЧАРАПАХА"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_MARIGOLD"
 msgid "Календула"
 msgstr "Календула"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_OVALLEAVES_BLUEBERRIES"
 msgid "ЧЕРНИКА ОВАЛЬНОЛИСТНАЯ"
-msgstr "ЧАРНІЦА АВАЛЬНАЛІСТАЯ"
+msgstr "ЧАРНІЦЫ АВАЛЬНАЛІСТЫЯ"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_PALETTE_SURGEONFISH"
 msgid "ЯРКАЯ РЫБА-ХИРУРГ"
 msgstr "ЯРКАЯ РЫБА-ХІРУРГ"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_POISON_PUFF_MUSHROOM"
 msgid "ГРИБ-ДОЖДЕВИК"
 msgstr "ПОРХАЎКА"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_RACCOON"
 msgid "ЕНОТ"
 msgstr "ЯНОТ"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_ROBIN"
 msgid "МАЛИНОВКА"
 msgstr "МАЛІНАЎКА"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_ROCK_BEAUTY"
 msgid "ПЕТРОКАЛЛИС"
 msgstr "ПЕТРАКАЛІС"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_SNOWBERRY"
 msgid "СНЕЖКОЯГОДНИК"
-msgstr "СНЕЖКОЯГОДНИК"
+msgstr "СНЕЖКАЯГАДНІК"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_SNOWSHOE_RABBIT"
 msgid "ЗАЯЦ-БЕЛЯК"
 msgstr "ЗАЯЦ-БЯЛЯК"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_SQUIRREL"
 msgid "БЕЛКА"
 msgstr "ВАВЁРКА"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_THISTLE"
 msgid "ЧЕРТОПОЛОХ"
 msgstr "ЧАРТАПАЛОХ"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_TORTOISE"
 msgid "ЧЕРЕПАХА"
 msgstr "ЧАРАПАХА"
 
-#, fuzzy
 msgctxt "BOOK_NATUREGUIDE_YELLOWTAIL_TANG"
 msgid "ЗЕБРАСОМА ЖЕЛТОХВОСТАЯ"
 msgstr "ЗЕБРАСОМА ЖАЎТАХВОСТАЯ"
 
-#, fuzzy
 msgctxt "BOOK_NOTES"
 msgid "Заметки"
-msgstr "Нататка"
+msgstr "Нататкі"
 
-#, fuzzy
 msgctxt "BOOK_PLANT_LIFE_1"
 msgid "ЖИЗНЬ РАСТЕНИЙ 1"
 msgstr "ЖЫЦЦЁ РАСЛІН 1"
 
-#, fuzzy
 msgctxt "BOOK_PLANT_LIFE_2"
 msgid "ЖИЗНЬ РАСТЕНИЙ 2"
 msgstr "ЖЫЦЦЁ РАСЛІН 2"
 
-#, fuzzy
 msgctxt "BOOK_PLATFORM"
 msgid "Платформа"
 msgstr "Платформа"
 
-#, fuzzy
 msgctxt "BOOK_RABBIT_CAGE"
 msgid ""
 "КЛЕТКА ДЛЯ\n"
 "КРОЛИКОВ"
 msgstr ""
 "КЛЕТКА ДЛЯ\n"
-"ТРУС"
+"ТРУСАЎ"
 
-#, fuzzy
 msgctxt "BOOK_RABBITTRAP"
 msgid "Капкан на зайцев"
-msgstr "Пастка на зайцоў"
+msgstr "Пастка на зайцаў"
 
-#, fuzzy
 msgctxt "BOOK_RAFT"
 msgid "Плот"
 msgstr "Плыт"
 
-#, fuzzy
 msgctxt "BOOK_ROCK_PATH"
 msgid ""
 "ДОРОЖКА ИЗ\n"
 "КАМНЕЙ"
 msgstr ""
 "ДАРОЖКА З\n"
-"КАМЕНЬ"
+"КАМЕННЯ"
 
-#, fuzzy
 msgctxt "BOOK_ROCKHOLDER"
 msgid "Держатель для камней"
 msgstr "Трымальнік для камянёў"
 
-#, fuzzy
 msgctxt "BOOK_ROCKWALL"
 msgid "КАМЕННАЯ СТЕНА"
 msgstr "КАМЕННАЯ СЦЯНА"
 
-#, fuzzy
 msgctxt "BOOK_ROOF"
 msgid "Своя крыша"
 msgstr "Свой дах"
 
-#, fuzzy
 msgctxt "BOOK_SHELTERS"
 msgid "Убежища"
-msgstr "Прытулак"
+msgstr "Прытулкі"
 
-#, fuzzy
 msgctxt "BOOK_SIDETABLE"
 msgid "ПРИСТАВНОЙ СТОЛИК"
 msgstr "ПРЫСТАЎНЫ СТОЛІК"
 
-#, fuzzy
 msgctxt "BOOK_SIGNALS"
 msgid "сигналы"
-msgstr "сігнал"
+msgstr "сігналы"
 
-#, fuzzy
 msgctxt "BOOK_SIGNALS_NEVER_GIVE_UP"
 msgid "Постройте сигнал. Не теряйте надежду"
 msgstr "Пабудуйце сігнал. Не губляйце надзею"
 
-#, fuzzy
 msgctxt "BOOK_SITTING_TIMMY"
 msgid "ТИММИ (СИДИТ)"
 msgstr "ЦІМІ (СЯДЗІЦЬ)"
 
-#, fuzzy
 msgctxt "BOOK_SITTING_WIFE"
 msgid "ЖЕНА (СИДИТ)"
 msgstr "ЖОНКА (СЯДЗІЦЬ)"
 
-#, fuzzy
 msgctxt "BOOK_SKINRACK"
 msgid "Рама для просушки шкур"
 msgstr "Рама для прасушкі шкур"
 
-#, fuzzy
 msgctxt "BOOK_SKULLLIGHT"
 msgid "Лампа из черепа"
 msgstr "Лямпа з чэрапа"
 
-#, fuzzy
 msgctxt "BOOK_SMALL_BED"
 msgid "НЕБОЛЬШАЯ КРОВАТЬ"
-msgstr "НЕВЯЛІКАЯ ЛОЖАК"
+msgstr "НЕВЯЛІКІ ЛОЖАК"
 
-#, fuzzy
 msgctxt "BOOK_SMALLCABINET"
 msgid ""
 "Небольшой\n"
 "шкафчик"
 msgstr ""
-"Невялікі\n"
+"Невялікая\n"
 "шафка"
 
-#, fuzzy
 msgctxt "BOOK_SOS_SIGN"
 msgid "S.O.S"
 msgstr "S.O.S"
 
-#, fuzzy
 msgctxt "BOOK_STAIRSEX"
 msgid "Свои ступени"
-msgstr "Свае прыступкі"
+msgstr "Свае ступені"
 
-#, fuzzy
 msgctxt "BOOK_STANDING_TIMMY"
 msgid "ТИММИ (СТОИТ)"
-msgstr "ЦІМІ (ВАРТА)"
+msgstr "ЦІМІ (СТАІЦЬ)"
 
-#, fuzzy
 msgctxt "BOOK_STAT__ARMOR__"
 msgid "Броня"
 msgstr "Браня"
 
-#, fuzzy
 msgctxt "BOOK_STAT__COLD_ARMOR"
 msgid "Утепленная броня"
 msgstr "Уцепленая браня"
 
-#, fuzzy
 msgctxt "BOOK_STAT_ATHLETICISM"
 msgid "Атлетизм"
 msgstr "Атлетызм"
 
-#, fuzzy
 msgctxt "BOOK_STAT_CONDITIONS_"
 msgid "СОСТОЯНИЕ:"
 msgstr "СТАН:"
 
-#, fuzzy
 msgctxt "BOOK_STAT_CURRENTLY_FEELING"
 msgid "Самочувствие"
 msgstr "Самаадчуванне"
 
-#, fuzzy
 msgctxt "BOOK_STAT_DAYS_SURVIVED"
 msgid "дней прожито"
 msgstr "дзён пражыта"
 
-#, fuzzy
 msgctxt "BOOK_STAT_ENERGY"
 msgid "ЭНЕРГИЯ"
 msgstr "ЭНЕРГІЯ"
 
-#, fuzzy
 msgctxt "BOOK_STAT_FULLNESS"
 msgid "СЫТОСТЬ"
-msgstr "СЫТАСЬЦЬ"
+msgstr "СЫТАСЦЬ"
 
-#, fuzzy
 msgctxt "BOOK_STAT_HEALTH"
 msgid "Здоровье"
 msgstr "Здароўе"
 
-#, fuzzy
 msgctxt "BOOK_STAT_HYDRATION"
 msgid "ГИДРАТАЦИЯ"
 msgstr "ГІДРАТАЦЫЯ"
 
-#, fuzzy
 msgctxt "BOOK_STAT_INFECTED_FIND_ALOE_TO_HEAL"
 msgid "Заражение. Найдите алоэ, чтобы вылечиться."
 msgstr "Заражэнне. Знайдзіце алоэ, каб вылечыцца."
 
-#, fuzzy
 msgctxt "BOOK_STAT_SANITY"
 msgid ""
 "Душевное\n"
@@ -6016,240 +5638,194 @@ msgstr ""
 "Душэўны\n"
 "стан"
 
-#, fuzzy
 msgctxt "BOOK_STAT_SICK_FIND_ALOE_TO_CURE_OR_GET_SOME_REST"
 msgid "Вы заболели. Найдите алоэ для лечения или отдохните"
 msgstr "Вы захварэлі. Знайдзіце алоэ для лячэння або адпачніце"
 
-#, fuzzy
 msgctxt "BOOK_STAT_STAMINA"
 msgid "ЗАПАС СИЛ"
 msgstr "ЗАПАС СІЛ"
 
-#, fuzzy
 msgctxt "BOOK_STAT_STEALTH"
 msgid "камуфляж"
 msgstr "камуфляж"
 
-#, fuzzy
 msgctxt "BOOK_STAT_STRENGTH"
 msgid "Сила"
 msgstr "Сіла"
 
-#, fuzzy
 msgctxt "BOOK_STAT_WEIGHT"
 msgid "Вес"
 msgstr "Вага"
 
-#, fuzzy
 msgctxt "BOOK_STATS"
 msgid "Статистика"
 msgstr "Статыстыка"
 
-#, fuzzy
 msgctxt "BOOK_STATS_INDEX"
 msgid "Статистика"
 msgstr "Статыстыка"
 
-#, fuzzy
 msgctxt "BOOK_STEP_ONE"
 msgid "Вторая ступень"
 msgstr "Другая ступень"
 
-#, fuzzy
 msgctxt "BOOK_STEP_THREE"
 msgid "Третья ступень"
 msgstr "Трэцяя ступень"
 
-#, fuzzy
 msgctxt "BOOK_STEP_TWO"
 msgid "Вторая ступень"
 msgstr "Другая ступень"
 
-#, fuzzy
 msgctxt "BOOK_STICK_FRAME"
 msgid "ДЕРЕВЯННАЯ РАМКА"
 msgstr "ДРАЎЛЯНАЯ РАМКА"
 
-#, fuzzy
 msgctxt "BOOK_STICKFENCE"
 msgid "Забор из палок"
 msgstr "Плот з палак"
 
-#, fuzzy
 msgctxt "BOOK_STICKHOLDER"
 msgid "Держатель для палок"
 msgstr "Трымальнік для палак"
 
-#, fuzzy
 msgctxt "BOOK_STICKMARKER"
 msgid "Палка-отметка"
 msgstr "Палка-адзнака"
 
-#, fuzzy
 msgctxt "BOOK_STORAGE"
 msgid "Хранилище"
 msgstr "Сховішча"
 
-#, fuzzy
 msgctxt "BOOK_STORAGE1"
 msgid "Хранилище 1"
 msgstr "Сховішча 1"
 
-#, fuzzy
 msgctxt "BOOK_STORAGE2"
 msgid "Хранилище 2"
 msgstr "Сховішча 2"
 
-#, fuzzy
 msgctxt "BOOK_STORAGE3"
 msgid "Хранилище 3"
 msgstr "Сховішча 3"
 
-#, fuzzy
 msgctxt "BOOK_TABLE"
 msgid "Стол"
 msgstr "Стол"
 
-#, fuzzy
 msgctxt "BOOK_TARGET"
 msgid "Цель"
 msgstr "Мэта"
 
-#, fuzzy
 msgctxt "BOOK_TASK_EXPLORE_CHASM_CAVE"
 msgid "Исследуйте пещеру с пропастью"
-msgstr "Дасьледуйце пячору з прорвай"
+msgstr "Даследуйце пячору з прорвай"
 
-#, fuzzy
 msgctxt "BOOK_TASK_EXPLORE_DEAD_CAVE_"
 msgid "Исследуйте Мертвую пещеру"
-msgstr "Дасьледуйце мёртвую пячору"
+msgstr "Даследуйце Мёртвую пячору"
 
-#, fuzzy
 msgctxt "BOOK_TASK_EXPLORE_HANGING_CAVE"
 msgid "Исследуйте Пещеру повешенных"
-msgstr "Дасьледуйце пячору павешаных"
+msgstr "Даследуйце Пячору павешаных"
 
-#, fuzzy
 msgctxt "BOOK_TASK_EXPLORE_LAWYERS_CAVE"
 msgid "Исследуйте Пещеру законников"
-msgstr "Даследуйце пячору Законнікаў"
+msgstr "Даследуйце Пячору законнікаў"
 
-#, fuzzy
 msgctxt "BOOK_TASK_EXPLORE_LEDGE_CAVE"
 msgid "Исследуйте пещеру с уступом"
-msgstr "Дасьледуйце пячору з уступам"
+msgstr "Даследуйце пячору з уступам"
 
-#, fuzzy
 msgctxt "BOOK_TASK_EXPLORE_SINKHOLE_CAVE"
 msgid ""
 "Исследуйте пещеру с карстовой\n"
 "воронкой"
 msgstr ""
 "Даследуйце пячору з карставай\n"
-"варонка"
+"варонкай"
 
-#, fuzzy
 msgctxt "BOOK_TASK_EXPLORE_SUBMERGED_CAVE"
 msgid "Исследуйте затонувшую пещеру"
-msgstr "Дасьледуйце патанулую пячору"
+msgstr "Даследуйце патанулую пячору"
 
-#, fuzzy
 msgctxt "BOOK_TASK_EXPLORE_WATERFALL_CAVE"
 msgid "Исследуйте пещеру с водопадом"
-msgstr "Дасьледуйце пячору з вадаспадам"
+msgstr "Даследуйце пячору з вадаспадам"
 
-#, fuzzy
 msgctxt "BOOK_TASK_EXPLORE_WET_CAVE"
 msgid "Исследуйте Мокрую пещеру"
-msgstr "Дасьледуйце Мокрую пячору"
+msgstr "Даследуйце Мокрую пячору"
 
-#, fuzzy
 msgctxt "BOOK_TASK_FIND_A_NEW_SACRIFICE"
 msgid "Найдите новую жертву"
 msgstr "Знайдзіце новую ахвяру"
 
-#, fuzzy
 msgctxt "BOOK_TASK_FIND_A_WAY_INTO_THE_SINKHOLE"
 msgid "Найдите путь в карстовую воронку"
 msgstr "Знайдзіце шлях у карставую варонку"
 
-#, fuzzy
 msgctxt "BOOK_TASK_FIND_AND_COOK_FOOD"
 msgid "Найдите и приготовьте еду"
 msgstr "Знайсці і прыгатаваць ежу"
 
-#, fuzzy
 msgctxt "BOOK_TASK_FIND_LIVE_SACRIFICE"
 msgid "Найдите живую жертву"
 msgstr "Знайдзіце жывую ахвяру"
 
-#, fuzzy
 msgctxt "BOOK_TASK_FIND_THE_MISSING_PLANE_PASSENGERS"
 msgid ""
 "Найдите пропавших пассажиров\n"
 "самолета"
 msgstr ""
 "Знайдзіце зніклых пасажыраў\n"
-"самалёт"
+"самалёта"
 
-#, fuzzy
 msgctxt "BOOK_TASK_FIND_THE_RED_MAN"
 msgid "Найдите красного человека"
 msgstr "Знайдзіце чырвонага чалавека"
 
-#, fuzzy
 msgctxt "BOOK_TASK_FIND_TIMMY"
 msgid "Найдите Тимми"
-msgstr "Знайдзіце Тымі"
+msgstr "Знайдзіце Цімі"
 
-#, fuzzy
 msgctxt "BOOK_TASK_FIND_WAY_TO_CLIMB_ROCK_WALLS"
 msgid "Найдите способ забраться на скалу"
 msgstr "Знайдзіце спосаб забрацца на скалу"
 
-#, fuzzy
 msgctxt "BOOK_TASK_FIND_WAY_TO_STAY_UNDERWATER_LONGER"
 msgid "Найдите способ долго быть под водой"
 msgstr "Знайдзіце спосаб доўга быць пад вадой"
 
-#, fuzzy
 msgctxt "BOOK_TASK_KEEP_EXPLORING_HANGING_CAVE"
 msgid "Исследуйте Пещеру повешенных"
-msgstr "Дасьледуйце пячору павешаных"
+msgstr "Даследуйце Пячору павешаных"
 
-#, fuzzy
 msgctxt "BOOK_TASK_SET_UP_CAMP"
 msgid "Разбейте лагерь"
 msgstr "Разбіце лагер"
 
-#, fuzzy
 msgctxt "BOOK_TASK_SET_UP_DEFENSES"
 msgid "Поставьте защиту"
 msgstr "Пастаўце абарону"
 
-#, fuzzy
 msgctxt "BOOK_TEMPORARY_SHELTER"
 msgid "ВРЕМЕННОЕ УБЕЖИЩЕ"
 msgstr "ЧАСОВЫ ПРЫТУЛАК"
 
-#, fuzzy
 msgctxt "BOOK_TODO"
 msgid "Список дел"
 msgstr "Спіс спраў"
 
-#, fuzzy
 msgctxt "BOOK_TODO_INDEX"
 msgid "Список дел"
 msgstr "Спіс спраў"
 
-#, fuzzy
 msgctxt "BOOK_TOWER"
 msgid "башня"
 msgstr "вежа"
 
-#, fuzzy
 msgctxt "BOOK_TRAPDEADFALL"
 msgid ""
 "Западня со стволом\n"
@@ -6258,70 +5834,58 @@ msgstr ""
 "Пастка са ствалом\n"
 "дрэва"
 
-#, fuzzy
 msgctxt "BOOK_TRAPROPE"
 msgid "Капкан из веревки"
 msgstr "Капкан з вяроўкі"
 
-#, fuzzy
 msgctxt "BOOK_TRAPS"
 msgid "Капканы"
 msgstr "Пастка"
 
-#, fuzzy
 msgctxt "BOOK_TRAPS_AND_DEFENSIVE_STRUCTURES"
 msgid "ЛОВУШКИ И ЗАЩИТА"
 msgstr "ПАСТКІ І АБАРОНА"
 
-#, fuzzy
 msgctxt "BOOK_TRAPS1"
 msgid ""
 "Маленькие\n"
 "ловушки"
 msgstr ""
-"Маленькі\n"
-"пастка"
+"Маленькія\n"
+"пасткі"
 
-#, fuzzy
 msgctxt "BOOK_TRAPS2"
 msgid ""
 "Продвинутые\n"
 "ловушки"
 msgstr ""
-"Прасунуты\n"
-"пастка"
+"Прасунутыя\n"
+"пасткі"
 
-#, fuzzy
 msgctxt "BOOK_TRAPS3"
 msgid "Защита"
 msgstr "Абарона"
 
-#, fuzzy
 msgctxt "BOOK_TRAPSPIKEDWALL"
 msgid "Западня с шипастой стеной"
-msgstr "Пастка з шипастой сцяной"
+msgstr "Пастка з шыпастай сцяной"
 
-#, fuzzy
 msgctxt "BOOK_TRAPSWINGINGROPE"
 msgid "Западня с канатом"
-msgstr "Пастка з Лінай"
+msgstr "Пастка з канатам"
 
-#, fuzzy
 msgctxt "BOOK_TREE_BRIDGE"
 msgid "ДЕРЕВЯННЫЙ МОСТ"
 msgstr "ДРАЎЛЯНЫ МОСТ"
 
-#, fuzzy
 msgctxt "BOOK_TREEHOUSE"
 msgid "Дом на дереве"
 msgstr "Дом на дрэве"
 
-#, fuzzy
 msgctxt "BOOK_TREEPLATFORM"
 msgid "Платформа на дереве"
 msgstr "Платформа на дрэве"
 
-#, fuzzy
 msgctxt "BOOK_TREESAPCOLLECTOR"
 msgid ""
 "Собиратель\n"
@@ -6330,17 +5894,14 @@ msgstr ""
 "Збіральнік\n"
 "драўнянага соку"
 
-#, fuzzy
 msgctxt "BOOK_TREEZIPLINE"
 msgid "ТРОС НА ДЕРЕВЕ"
 msgstr "ТРОС НА ДРЭВЕ"
 
-#, fuzzy
 msgctxt "BOOK_TV"
 msgid "телевизор"
 msgstr "тэлевізар"
 
-#, fuzzy
 msgctxt "BOOK_UTILITY"
 msgid ""
 "Другие полезные\n"
@@ -6349,37 +5910,30 @@ msgstr ""
 "Іншыя карысныя\n"
 "рэчы"
 
-#, fuzzy
 msgctxt "BOOK_UTILITY_1"
 msgid "ПРОЧЕЕ 1"
 msgstr "Іншае 1"
 
-#, fuzzy
 msgctxt "BOOK_UTILITY_2"
 msgid "ПРОЧЕЕ 2"
 msgstr "Іншае 2"
 
-#, fuzzy
 msgctxt "BOOK_WALLEX"
 msgid "Свои стены"
 msgstr "Свае сцены"
 
-#, fuzzy
 msgctxt "BOOK_WATERCOLLECTOR"
 msgid "Водосборник"
 msgstr "Вадазборнік"
 
-#, fuzzy
 msgctxt "BOOK_WEAPONRACK"
 msgid "Стеллаж для оружия"
 msgstr "Стэлаж для зброі"
 
-#, fuzzy
 msgctxt "BOOK_WIRETRAPEXPLOSIVE"
 msgid "Растяжка со взрывчаткой"
-msgstr "Расцяжка з выбухоўкай"
+msgstr "Расцяжка з узрыўчаткай"
 
-#, fuzzy
 msgctxt "BOOK_WIRETRAPMOLOTOV"
 msgid ""
 "Растяжка с коктейлем\n"
@@ -6388,32 +5942,26 @@ msgstr ""
 "Расцяжка з кактэйлем\n"
 "Молатава"
 
-#, fuzzy
 msgctxt "BOOK_WOODBENCH"
 msgid "ДЕРЕВЯННАЯ СКАМЕЙКА"
 msgstr "ДРАЎЛЯНАЯ ЛАЎКА"
 
-#, fuzzy
 msgctxt "BOOK_ZIPLINE"
 msgid "ТРОС НА ОПОРАХ"
 msgstr "ТРОС НА АПОРАХ"
 
-#, fuzzy
 msgctxt "BURNT"
 msgid "Сожжено"
 msgstr "Спалены"
 
-#, fuzzy
 msgctxt "DAILY_CALORIES_"
 msgid "Калорий в день:"
 msgstr "Калорый у дзень:"
 
-#, fuzzy
 msgctxt "EATEN"
 msgid "Съедено"
 msgstr "З'едзены"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_MOLOTOV_2"
 msgid ""
 "\n"
@@ -6424,12 +5972,10 @@ msgstr ""
 "Кактэйль\n"
 "Молатава"
 
-#, fuzzy
 msgctxt "MOM"
 msgid "жена"
 msgstr "жонка"
 
-#, fuzzy
 msgctxt "PRESS_TO_ADD_ITEMS_TO_CRAFT_AREA"
 msgid ""
 "2. НАЖМИТЕ, ЧТОБЫ ДОБАВИТЬ ПРЕДМЕТ В\n"
@@ -6438,7 +5984,6 @@ msgstr ""
 "2. НАЦІСНІЦЕ, КАБ ДАДАЦЬ ЭЛЕМЕНТ У\n"
 "ЗОНУ СТВАРЭННЯ"
 
-#, fuzzy
 msgctxt "PRESS_TO_CRAFT_ITEM"
 msgid ""
 "3. НАЖМИТЕ НА \n"
@@ -6451,7 +5996,6 @@ msgstr ""
 "\n"
 "КАБ СТВАРЫЦЬ"
 
-#, fuzzy
 msgctxt "PRESS_TO_OPEN_YOUR_INVENTORY"
 msgid ""
 "1. НАЖМИТЕ\n"
@@ -6459,17 +6003,15 @@ msgid ""
 "\n"
 "ЧТОБЫ ОТКРЫТЬ ИНВЕНТАРЬ"
 msgstr ""
-"1. НАЦІСНУЦЬ\n"
+"1. НАЦІСНІЦЕ\n"
 "\n"
 "\n"
 "КАБ АДКРЫЦЬ ІНВЕНТАР"
 
-#, fuzzy
 msgctxt "THIS_IS_YOUR_CRAFTING_MAT"
 msgid "ЭТО ВАШ КОВРИК ДЛЯ ИЗГОТОВЛЕНИЯ"
-msgstr "ГЭТА ВАШ КІЛІМОК ДЛЯ ВЫРАБУ"
+msgstr "ГЭТА ВАШ ДЫВАНОК ДЛЯ ВЫРАБУ"
 
-#, fuzzy
 msgctxt "YOU_CAN_VIEW_RECIPES"
 msgid ""
 "РЕЦЕПТЫ МОЖНО\n"
@@ -6481,30 +6023,25 @@ msgstr ""
 "РЭЦЭПТЫ МОЖНА\n"
 "ПРАГЛЯДАЦЬ,\n"
 "ДАДАЎШЫ ПРАДМЕТ І\n"
-"КАБ НАВЕСЬЦІ КУРСОР НА\n"
-"ШАСЦЯРЭНЬКА"
+"НАВЁЎШЫ КУРСОР НА\n"
+"ШАСЦЯРЭНЬКУ"
 
-#, fuzzy
 msgctxt "PS4_GAMES_ALL"
 msgid "ВСЕ"
 msgstr "УСЕ"
 
-#, fuzzy
 msgctxt "PS4_GAMES_FILTER_BY"
 msgid "Поиск по имени..."
 msgstr "Пошук па імені..."
 
-#, fuzzy
 msgctxt "PS4_GAMES_FRIENDS"
 msgid "ДРУЗЬЯ"
-msgstr "СЯБАР"
+msgstr "СЯБРЫ"
 
-#, fuzzy
 msgctxt "SEARCH"
 msgid "поиск"
 msgstr "пошук"
 
-#, fuzzy
 msgctxt "EDIT_FIELD"
 msgid "отредактировать"
 msgstr "адрэдагаваць"
