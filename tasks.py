@@ -81,7 +81,8 @@ def po_to_json(c):
     for entry in po_file:
         bel_dict[entry.msgctxt] = entry.msgstr
 
-    json.dump(bel_dict, open(BEL_JSON, "w"))
+    json.dump(bel_dict, open(BEL_JSON, "w"), indent=4)
+    print("Generated .json")
 
 
 @task(pre=[po_to_json])
@@ -180,3 +181,29 @@ def yandex_translate(c):
 
     po_file.save()
     print("Done!")
+
+
+@task
+def extract_msgstr(c):
+    with open("msgstr.txt", "w", encoding="utf8") as f:
+        for entry in polib.pofile(PO_FILE):
+            f.write(entry.msgstr)
+            f.write("\n")
+
+
+@task
+def compare_to_english(c):
+    eng = json.load(open("lang/English.json"))
+    bel = json.load(open("lang/беларуская (Belarusian).json"))
+
+    for en_key in eng.keys():
+        if en_key not in bel.keys():
+            print("Missing key:", en_key)
+
+    for bel_key, bel_value in bel.items():
+        if bel_key not in eng:
+            continue
+
+        if eng[bel_key] != "" and bel_key == "":
+            print("Missing value for key", bel_key)
+            print("ENG value:", eng[bel_key])

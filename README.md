@@ -2,6 +2,7 @@
 ===
 
 Беларусіфікатар для гульні https://store.steampowered.com/app/242760/The_Forest/
+Праверана на The Forest з патчам 
 
 # Увага
 
