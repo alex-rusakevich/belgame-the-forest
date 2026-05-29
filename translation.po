@@ -4,612 +4,497 @@ msgstr ""
 "Project-Id-Version: 1.0\n"
 "Report-Msgid-Bugs-To: mr.alexander.rusakevich@gmail.com\n"
 "POT-Creation-Date: 2026-05-29 20:28\n"
-"PO-Revision-Date: 2026-05-29 20:28\n"
+"PO-Revision-Date: 2026-05-29 22:14+0300\n"
 "Last-Translator: Alexander Rusakevich <mr.alexander.rusakevich@gmail.com>\n"
+"Language-Team: \n"
 "Language: be\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.9\n"
 
-#, fuzzy
 msgctxt "DATE_TIME"
 msgid "Дата и время"
 msgstr "Дата і час"
 
-#, fuzzy
 msgctxt "INVITE_MP_MESSAGE"
 msgid "Давайте сыграем The Forest вместе!"
-msgstr "Давайце гуляць лес разам!"
+msgstr "Давайце гуляць у The Forest разам!"
 
-#, fuzzy
 msgctxt "HOST_DISCONNECTED"
 msgid "хост отключен"
 msgstr "хост адключаны"
 
-#, fuzzy
 msgctxt "32BIT_WINDOWS_DETECTED"
 msgid "Обнаружена 32-разр. ОС Windows"
 msgstr "Выяўлена 32-разр. АС Windows"
 
-#, fuzzy
 msgctxt "BACK"
 msgid "Назад"
 msgstr "Назад"
 
-#, fuzzy
 msgctxt "BUILD_ID"
 msgid "Идентификатор сборки:"
 msgstr "Ідэнтыфікатар зборкі:"
 
-#, fuzzy
 msgctxt "CANCEL"
 msgid "Отмена"
 msgstr "Адмена"
 
-#, fuzzy
 msgctxt "CHEAT_MODE_ENABLED_TY"
 msgid ""
 "Включен режим чит-кодов. Введите «meatmode» без кавычек, чтобы вернуться в "
 "обычный игровой режим."
 msgstr ""
-"Уключаны рэжым чыць-кодаў. Увядзіце \"meatmode\" без двукоссяў, каб вярнуцца"
-" ў звычайны рэжым гульні."
+"Уключаны рэжым чыт-кодаў. Увядзіце \"meatmode\" без двукоссяў, каб вярнуцца "
+"ў звычайны рэжым гульні."
 
-#, fuzzy
 msgctxt "CLOSE"
 msgid "Закрыть"
 msgstr "Зачыніць"
 
-#, fuzzy
 msgctxt "CO_OP"
 msgid "Кооперативный режим"
 msgstr "Кааператыўны рэжым"
 
-#, fuzzy
 msgctxt "CONTINUE"
 msgid "Продолжить"
-msgstr "Прадоўжыць"
+msgstr "Працягнуць"
 
-#, fuzzy
 msgctxt "CREATIVE"
 msgid "Креатив"
 msgstr "Крэатыў"
 
-#, fuzzy
 msgctxt "CREATIVE_DESCRIPTION"
 msgid "Без врагов, без выживания, свободное строительство"
 msgstr "Без ворагаў, без выжывання, свабоднае будаўніцтва"
 
-#, fuzzy
 msgctxt "DATE_TO_BE_ANNOUNCED"
 msgid "ДАТА БУДЕТ ОБЪЯВЛЕНА ПОЗЖЕ"
 msgstr "ДАТА БУДЗЕ АБВЕШЧАНА ПАЗНЕЙ"
 
-#, fuzzy
 msgctxt "EXIT_TO_WINDOWS"
 msgid "Выход в Windows"
 msgstr "Выхад у Windows"
 
-#, fuzzy
 msgctxt "GAME_MODES"
 msgid "Режимы игры"
 msgstr "Рэжымы гульні"
 
-#, fuzzy
 msgctxt "GAMENAME"
 msgid "Имя игры"
 msgstr "Імя гульні"
 
-#, fuzzy
 msgctxt "HARD"
 msgid "Сложно"
 msgstr "Складана"
 
-#, fuzzy
 msgctxt "HARD_DESCRIPTION"
 msgid "Враги сильнее, выжить сложнее"
 msgstr "Ворагі мацней, выжыць складаней"
 
-#, fuzzy
 msgctxt "HARD_SURVIVAL"
 msgid "ВЫЖИВАНИЕ"
 msgstr "ВЫЖЫВАННЕ"
 
-#, fuzzy
 msgctxt "HARD_SURVIVAL_DESCRIPTION"
 msgid "ВРАГИ ЕЩЕ СИЛЬНЕЕ, ВЫЖИТЬ ЕЩЕ СЛОЖНЕЕ"
 msgstr "ВОРАГІ ЯШЧЭ МАЦНЕЙ, ВЫЖЫЦЬ ЯШЧЭ СКЛАДАНЕЙ"
 
-#, fuzzy
 msgctxt "HOST_GAME"
 msgid "Создать игру"
 msgstr "Стварыць гульню"
 
-#, fuzzy
 msgctxt "JOIN_GAME"
 msgid "Присоединиться"
 msgstr "Далучыцца"
 
-#, fuzzy
 msgctxt "LANGUAGE"
 msgid "ЯЗЫК"
 msgstr "МОВА"
 
-#, fuzzy
 msgctxt "LAUNCH_MP"
 msgid "Запуск MP"
-msgstr "Запуск MP"
+msgstr "Запуск МП"
 
-#, fuzzy
 msgctxt "LAUNCH_SP"
 msgid "Запуск ОP"
-msgstr "Запуск ОР"
+msgstr "Запуск СП"
 
-#, fuzzy
 msgctxt "LOADING__"
 msgid "Загрузка…"
 msgstr "Загрузка…"
 
-#, fuzzy
 msgctxt "MULTIPLAYER"
 msgid "МНОГОПОЛЬЗ. РЕЖИМ"
-msgstr "ШМАТПОЛЬЗ. РЭЖЫМ"
+msgstr "ШМАТКАРЫСТ. РЭЖЫМ"
 
-#, fuzzy
 msgctxt "NEW"
 msgid "Нов."
-msgstr "Новы."
+msgstr "Нов."
 
-#, fuzzy
 msgctxt "NEW_GAME"
 msgid "Новая игра"
 msgstr "Новая гульня"
 
-#, fuzzy
 msgctxt "NORMAL"
 msgid "Нормально"
 msgstr "Нармальна"
 
-#, fuzzy
 msgctxt "NORMAL_DESCRIPTION"
 msgid "Рекомендуемый игровой режим"
 msgstr "Рэкамендуемы рэжым гульні"
 
-#, fuzzy
 msgctxt "OPTIONS"
 msgid "Настройки"
-msgstr "Наладжваньне"
+msgstr "Налады"
 
-#, fuzzy
 msgctxt "PEACEFUL"
 msgid "Мирно"
-msgstr "Ладам"
+msgstr "Мірна"
 
-#, fuzzy
 msgctxt "PEACEFUL_DESCRIPTION"
 msgid "Без врагов"
 msgstr "Без ворагаў"
 
-#, fuzzy
 msgctxt "PUBLIC_ALPHA_VERSION"
 msgid "Альфа-версия в свободном доступе"
 msgstr "Альфа-версія ў вольным доступе"
 
-#, fuzzy
 msgctxt "SELECT"
 msgid "выбрать"
 msgstr "выбраць"
 
-#, fuzzy
 msgctxt "SINGLE_PLAYER"
 msgid "Одиночный режим"
 msgstr "Адзіночны рэжым"
 
-#, fuzzy
 msgctxt "SINGLE_PLAYER_SAVES"
 msgid "Одиночный режим"
 msgstr "Адзіночны рэжым"
 
-#, fuzzy
 msgctxt "SINGLEPLAYER"
 msgid "ОДИНОЧНЫЙ РЕЖИМ"
 msgstr "АДЗІНОЧНЫ РЭЖЫМ"
 
-#, fuzzy
 msgctxt "SLOT_1"
 msgid "Слот 1"
 msgstr "Слот 1"
 
-#, fuzzy
 msgctxt "SLOT_2"
 msgid "Слот 2"
 msgstr "Слот 2"
 
-#, fuzzy
 msgctxt "SLOT_3"
 msgid "Слот 3"
 msgstr "Слот 3"
 
-#, fuzzy
 msgctxt "SLOT_4"
 msgid "Слот 4"
 msgstr "Слот 4"
 
-#, fuzzy
 msgctxt "SLOT_5"
 msgid "Слот 5"
 msgstr "Слот 5"
 
-#, fuzzy
 msgctxt "STEAM_NOT_INITIALIZED"
 msgid "Steam не запущен. Попробуйте запустить игру из Steam"
 msgstr "Steam не запушчаны. Паспрабуйце запусціць гульню з Steam"
 
-#, fuzzy
 msgctxt "YOU_VE_BEEN_INVITED_TO_LOBBY"
 msgid "Вы приглашены в зал"
 msgstr "Вы запрошаны ў залу"
 
-#, fuzzy
 msgctxt "ADVANCED_CONTROLLER_SUPPORT"
 msgid "Расширенная поддержка контроллера (Xinput)"
 msgstr "Пашыраная падтрымка кантролера (Xinput)"
 
-#, fuzzy
 msgctxt "ALL_DEVICES"
 msgid "Все устройства"
-msgstr "Усе прылады"
+msgstr "Усе ўстройствы"
 
-#, fuzzy
 msgctxt "ALLOW_BUILDING_DESTRUCTION"
 msgid "Разрушение зданий"
 msgstr "Разбурэнне будынкаў"
 
-#, fuzzy
 msgctxt "ALLOW_CHEATS"
 msgid "Разрешить читы"
-msgstr "Дазволіць Чыты"
+msgstr "Дазволіць чыты"
 
-#, fuzzy
 msgctxt "ALLOW_ENEMIES_CREATIVE"
 msgid "Разрешить врагов (режим «Креатив»)"
 msgstr "Дазволіць ворагаў (рэжым «Крэатыў»)"
 
-#, fuzzy
 msgctxt "ALLOWED_DEVICES"
 msgid "Разрешенные устройства"
-msgstr "Дазволеныя прылады"
+msgstr "Дазволеныя ўстройствы"
 
-#, fuzzy
 msgctxt "ANTIALIASING"
 msgid "Сглаживание"
 msgstr "Згладжванне"
 
-#, fuzzy
 msgctxt "AUDIO"
 msgid "ЗВУК"
 msgstr "ГУК"
 
-#, fuzzy
 msgctxt "AUDIO_DRIVER"
 msgid "AUDIO DRIVER"
-msgstr "AUDIO DRIVER"
+msgstr "Аўдыё-драйвер"
 
-#, fuzzy
 msgctxt "BLOOM"
 msgid "Свечение"
 msgstr "Свячэнне"
 
-#, fuzzy
 msgctxt "BRIGHTNESS_CAVES"
 msgid "пещерная и ночная яркость"
 msgstr "пячорная і начная яркасць"
 
-#, fuzzy
 msgctxt "BRIGHTNESS_WORLD"
 msgid "мировая и дневная яркость"
 msgstr "сусветная і дзённая яркасць"
 
-#, fuzzy
 msgctxt "BUILD"
 msgid "СТРОИТЬ"
 msgstr "БУДАВАЦЬ"
 
-#, fuzzy
 msgctxt "BUTTON_ASSIGNMENTS"
 msgid "НАЗНАЧЕНИЕ КНОПОК"
 msgstr "ПРЫЗНАЧЭННЕ КНОПАК"
 
-#, fuzzy
 msgctxt "CHROMATIC_ABBERATION"
 msgid "Хроматическая аберрация"
 msgstr "Храматычная аберацыя"
 
-#, fuzzy
 msgctxt "COLOR_GRADING"
 msgid "Цветокоррекция"
 msgstr "Колеракарэкцыя"
 
-#, fuzzy
 msgctxt "CONTRAST"
 msgid "контраст изображения"
 msgstr "кантраст малюнка"
 
-#, fuzzy
 msgctxt "CONTROL_SETTINGS"
 msgid "Управление"
 msgstr "Кіраванне"
 
-#, fuzzy
 msgctxt "CROUCH_MODE"
 msgid "Режим приседа"
 msgstr "Рэжым прыседу"
 
-#, fuzzy
 msgctxt "DEPTH_OF_FIELD"
 msgid "Глубина резкости"
 msgstr "Глыбіня рэзкасці"
 
-#, fuzzy
 msgctxt "DEVICE"
 msgid "Устройство"
-msgstr "Прыстасаванне"
+msgstr "Устройства"
 
-#, fuzzy
 msgctxt "DISPLAY"
 msgid "дисплей"
 msgstr "дысплей"
 
-#, fuzzy
 msgctxt "DISPLAY_SETTINGS"
 msgid "Настройки отображения"
 msgstr "Налады адлюстравання"
 
-#, fuzzy
 msgctxt "DRAW_DISTANCE"
 msgid "Дистанция прорисовки"
 msgstr "Дыстанцыя прамалёўкі"
 
-#, fuzzy
 msgctxt "EYE_ADAPTATION"
 msgid "адаптация глаз"
 msgstr "адаптацыя вачэй"
 
-#, fuzzy
 msgctxt "FAR_SHADOWS"
 msgid "Дальние тени"
 msgstr "Далёкія цені"
 
-#, fuzzy
 msgctxt "FIELD_OF_VIEW"
 msgid "Поле зрения"
 msgstr "Поле зроку"
 
-#, fuzzy
 msgctxt "FILM_GRAIN"
 msgid "Зернистость"
 msgstr "Зярністасць"
 
-#, fuzzy
 msgctxt "FULLSCREEN"
 msgid "Полный экран"
 msgstr "Поўны экран"
 
-#, fuzzy
 msgctxt "GAMEPAD"
 msgid "Геймпад"
 msgstr "Геймпад"
 
-#, fuzzy
 msgctxt "GAMEPAD_RUMBLE"
 msgid "ВИБРАЦИЯ ГЕЙМПАДА"
 msgstr "ВІБРАЦЫЯ ГЕЙМПАДА"
 
-#, fuzzy
 msgctxt "GAMEPLAY"
 msgid "игра"
 msgstr "гульня"
 
-#, fuzzy
 msgctxt "GHOST_OPACITY"
 msgid "ПРОЗРАЧНОСТЬ КОНТУРА ПОСТРОЙКИ"
 msgstr "ПРАЗРЫСТАСЦЬ КОНТУРУ ПАБУДОВЫ"
 
-#, fuzzy
 msgctxt "GHOST_TINT"
 msgid "ЦВЕТ КОНТУРА ПОСТРОЙКИ"
 msgstr "КОЛЕР КОНТУРУ ПАБУДОВЫ"
 
-#, fuzzy
 msgctxt "GRAPHIC_SETTINGS"
 msgid "НАСТРОЙКИ ГРАФИКИ"
 msgstr "НАЛАДЫ ГРАФІКІ"
 
-#, fuzzy
 msgctxt "GRAPHICS"
 msgid "Графика"
 msgstr "Графіка"
 
-#, fuzzy
 msgctxt "GRASS_DENSITY"
 msgid "Плотность травы"
 msgstr "Шчыльнасць травы"
 
-#, fuzzy
 msgctxt "GRASS_DISTANCE"
 msgid "Дистанция прорисовки травы"
 msgstr "Дыстанцыя прамалёўкі травы"
 
-#, fuzzy
 msgctxt "GRASS_TYPE"
 msgid "GRASS TYPE"
-msgstr "GRASS TYPE"
+msgstr "Тып травы"
 
-#, fuzzy
 msgctxt "GROUP_OVERLAY_ICONS"
 msgid "ГРУППИРОВАТЬ ЗНАЧКИ НАЛОЖЕНИЯ"
 msgstr "ГРУПАВАЦЬ ЗНАЧКІ НАКЛАДАННЯ"
 
-#, fuzzy
 msgctxt "INPUT"
 msgid "ВВОД"
 msgstr "УВОД"
 
-#, fuzzy
 msgctxt "INTERFACE"
 msgid "ИНТЕРФЕЙС"
 msgstr "ІНТЭРФЕЙС"
 
-#, fuzzy
 msgctxt "INVERT_MOUSE"
 msgid "Инвертировать вид"
-msgstr "Інвертаваць выгляд"
+msgstr "Інвертаваць мыш"
 
-#, fuzzy
 msgctxt "IS_ALREADY_ASSIGNED_TO"
 msgid "уже назначено для"
 msgstr "ужо прызначана для"
 
-#, fuzzy
 msgctxt "IS_ALREADY_ASSIGNED_TO_SYSTEM"
 msgid "уже назначено для сист. действия"
-msgstr "ужо прызначана для сістэ. дзеянне"
+msgstr "ужо прызначана для сіст. дзеяння"
 
-#, fuzzy
 msgctxt "KEY_BINDING"
 msgid "УПРАВЛЕНИЕ"
 msgstr "КІРАВАННЕ"
 
-#, fuzzy
 msgctxt "KEYBOARD_MOUSE"
 msgid "Клавиатура / Мышь"
 msgstr "Клавіятура / Мыш"
 
-#, fuzzy
 msgctxt "LEGACY"
 msgid ""
 "бейсик\n"
 "dx11"
 msgstr ""
-"бэйсік\n"
+"базавы\n"
 "dx11"
 
-#, fuzzy
 msgctxt "LIGHT_SCATTER"
 msgid "Световое рассеяние"
 msgstr "Светлавое рассейванне"
 
-#, fuzzy
 msgctxt "LOW_MEMORY_MODE"
 msgid "Режим нехватки памяти"
 msgstr "Рэжым недахопу памяці"
 
-#, fuzzy
 msgctxt "LOW_QUALITY_PHYSICS"
 msgid "НИЗКОЕ КАЧЕСТВО ФИЗИКИ"
 msgstr "НІЗКАЯ ЯКАСЦЬ ФІЗІКІ"
 
-#, fuzzy
 msgctxt "MAPPING_ASSIGN"
 msgid "Назначить"
 msgstr "Прызначыць"
 
-#, fuzzy
 msgctxt "MAPPING_ASSIGN_KEEP_BOTH"
 msgid "Назначить (сохранить оба)"
 msgstr "Прызначыць (захаваць абодва)"
 
-#, fuzzy
 msgctxt "MAPPING_AXIS_INVERT"
 msgid "Инвертировать"
 msgstr "Інвертаваць"
 
-#, fuzzy
 msgctxt "MAPPING_CHOICE"
 msgid "Вы хотите:"
 msgstr "Вы хочаце:"
 
-#, fuzzy
 msgctxt "MAPPING_REPLACE"
 msgid "Заменить"
 msgstr "Замяніць"
 
-#, fuzzy
 msgctxt "MAPPING_REPLACE_REMOVE"
 msgid "Заменить (убрать другие)"
-msgstr "Замяніць (прыбраць іншыя)"
+msgstr "Замяніць (выдаліць іншыя)"
 
-#, fuzzy
 msgctxt "MATERIAL_QUALITY"
 msgid "Качество материалов"
 msgstr "Якасць матэрыялаў"
 
-#, fuzzy
 msgctxt "MAX_FRAME_RATE"
 msgid "Макс. частота кадров"
 msgstr "Макс. частата кадраў"
 
-#, fuzzy
 msgctxt "MENU"
 msgid "МЕНЮ"
 msgstr "МЕНЮ"
 
-#, fuzzy
 msgctxt "MICROPHONE"
 msgid "МИКРОФОН"
 msgstr "МІКРАФОН"
 
-#, fuzzy
 msgctxt "MOTION_BLUR"
 msgid "Размытость"
 msgstr "Размытасць"
 
-#, fuzzy
 msgctxt "MOUSE"
 msgid "Мышь"
 msgstr "Мыш"
 
-#, fuzzy
 msgctxt "MOUSE_SMOOTHING"
 msgid "СМЯГЧЕНИЕ МЫШИ"
 msgstr "ЗМЯКЧЭННЕ МЫШЫ"
 
-#, fuzzy
 msgctxt "MOVEMENT"
 msgid "ДВИЖЕНИЕ"
 msgstr "РУХ"
 
-#, fuzzy
 msgctxt "MUSIC"
 msgid "Музыка"
 msgstr "Музыка"
 
-#, fuzzy
 msgctxt "OCEAN_QUALITY"
 msgid "Качество анимации океана"
 msgstr "Якасць анімацыі акіяна"
 
-#, fuzzy
 msgctxt "POPUP_AMPLIFY_UNITY"
 msgid ""
 "AMPLIFY\n"
 "UNITY"
 msgstr ""
-"AMPLIFY\n"
+"Паскорыць\n"
 "UNITY"
 
-#, fuzzy
 msgctxt "POPUP_ANTIALIASING"
 msgid ""
 "Выключено\n"
 "Средний (FXAA)\n"
 "Высокий (SMAA)"
 msgstr ""
-"Выключаны\n"
-"Сярэдні (FXAA)\n"
-"Высокі (SMAA)"
+"Выключана\n"
+"Сярэдняе (FXAA)\n"
+"Высокае (SMAA)"
 
-#, fuzzy
 msgctxt "POPUP_COLOR_GRADINGS"
 msgid ""
 "ОРИГИНАЛ\n"
@@ -627,20 +512,19 @@ msgid ""
 "M131"
 msgstr ""
 "АРЫГІНАЛ\n"
-"СХЛУСІЦЬ.\n"
+"СУЧАСН.\n"
 "B3510\n"
-"ЦЯПЛО\n"
-"НАСЫЩ.\n"
-"ЭПІЧНЫ\n"
+"ЦЁПЛ.\n"
+"НАСЫЧ.\n"
+"ЭПІЧН.\n"
 "Блокбастар\n"
 "СУПЕР\n"
 "ТЭХАС\n"
 "РЭТРА\n"
-"БЛОКБАСТАР-ЦЯПЛО\n"
+"БЛОКБАСТАР-ЦЁПЛ.\n"
 "ЦЁМНА-СІНІ\n"
 "M131"
 
-#, fuzzy
 msgctxt "POPUP_GRASS_DENSITY"
 msgid ""
 "ультра\n"
@@ -657,7 +541,6 @@ msgstr ""
 "нізкі\n"
 "вельмі нізкі"
 
-#, fuzzy
 msgctxt "POPUP_GRASS_DISTANCE"
 msgid ""
 "Очень далеко\n"
@@ -672,7 +555,6 @@ msgstr ""
 "Блізка\n"
 "Вельмі блізка"
 
-#, fuzzy
 msgctxt "POPUP_GRASS_TYPE"
 msgid ""
 "CPU\n"
@@ -681,7 +563,6 @@ msgstr ""
 "CPU\n"
 "GPU"
 
-#, fuzzy
 msgctxt "POPUP_HIGH_MEDIUM_LOW"
 msgid ""
 "Выс.\n"
@@ -692,7 +573,6 @@ msgstr ""
 "Сярэдн.\n"
 "Ніз."
 
-#, fuzzy
 msgctxt "POPUP_HIGH_MEDIUM_LOW_FASTEST_ULTRA_LOW"
 msgid ""
 "Выс.\n"
@@ -707,7 +587,6 @@ msgstr ""
 "Хутчэй за ўсё\n"
 "Суперніз."
 
-#, fuzzy
 msgctxt "POPUP_HIGH_MEDIUM_LOW_FASTEST_ULTRA_LOW_CUSTOM"
 msgid ""
 "Высокий\n"
@@ -724,7 +603,6 @@ msgstr ""
 "Самы нізкі\n"
 "Свой"
 
-#, fuzzy
 msgctxt "POPUP_HIGH_PARALLAX_OCCLUSION_NORMAL_RELIEF_SIMPLE"
 msgid ""
 "Выс. (Parallax Occlusion)\n"
@@ -735,7 +613,6 @@ msgstr ""
 "Норма. (рэльеф)\n"
 "Ніз."
 
-#, fuzzy
 msgctxt "POPUP_HOLD_TOGGLE"
 msgid ""
 "Держать\n"
@@ -744,16 +621,14 @@ msgstr ""
 "Трымаць\n"
 "Пераключаць"
 
-#, fuzzy
 msgctxt "POPUP_HX_SUNSHINE"
 msgid ""
 "Объемный свет\n"
 "Солн. свет (стар.)"
 msgstr ""
-"Аб'ёмны святло\n"
-"Сонцаў. святло (стар.)"
+"Аб'ёмнае святло\n"
+"Сонечн. святло (стар.)"
 
-#, fuzzy
 msgctxt "POPUP_LEVEL_OF_DETAIL_DISTANCE"
 msgid ""
 "Очень выс.\n"
@@ -768,25 +643,22 @@ msgstr ""
 "Ніз.\n"
 "Суперніз."
 
-#, fuzzy
 msgctxt "POPUP_MAX_FRAME_RATE"
 msgid ""
 "60 кадр./сек\n"
 "не ограничено"
 msgstr ""
-"60 кадраў./Сеч\n"
+"60 кадраў/сек\n"
 "не абмежавана"
 
-#, fuzzy
 msgctxt "POPUP_MODERN_CLASSIC"
 msgid ""
 "СОВРЕМ.\n"
 "КЛАССИКА"
 msgstr ""
-"СХЛУСІЦЬ.\n"
+"СУЧАСН.\n"
 "КЛАСІКА"
 
-#, fuzzy
 msgctxt "POPUP_MOTION_BLUR"
 msgid ""
 "Выключена\n"
@@ -801,25 +673,22 @@ msgstr ""
 "Высокі\n"
 "Ультра"
 
-#, fuzzy
 msgctxt "POPUP_OFF_ON"
 msgid ""
 "Выкл\n"
 "Вкл"
 msgstr ""
 "Выкл\n"
-"ВКЛ"
+"Укл"
 
-#, fuzzy
 msgctxt "POPUP_ON_OFF"
 msgid ""
 "Вкл\n"
 "Выкл"
 msgstr ""
-"ВКЛ\n"
+"Укл\n"
 "Выкл"
 
-#, fuzzy
 msgctxt "POPUP_REFLEXION_MODE"
 msgid ""
 "Сложное\n"
@@ -830,18 +699,16 @@ msgstr ""
 "Просты\n"
 "Выключаны"
 
-#, fuzzy
 msgctxt "POPUP_TEXTURE_QUALITY"
 msgid ""
 "Полное разрешение\n"
 "Половина разрешения\n"
 "Четверть разрешения"
 msgstr ""
-"Поўнае дазвол\n"
-"Палова дазволу\n"
-"Чвэрць дазволу"
+"Поўнае разрозненне\n"
+"Палова разрознення\n"
+"Чвэрць разрознення"
 
-#, fuzzy
 msgctxt "POPUP_ULTRA_HIGH_LOW_OFF"
 msgid ""
 "Ультра\n"
@@ -854,7 +721,6 @@ msgstr ""
 "Ніз.\n"
 "Выкл"
 
-#, fuzzy
 msgctxt "POPUP_VR_MOVE_DARKENING"
 msgid ""
 "OFF\n"
@@ -862,23 +728,21 @@ msgid ""
 "MEDIUM\n"
 "HIGH"
 msgstr ""
-"OFF\n"
-"LOW\n"
-"MEDIUM\n"
-"HIGH"
+"ВЫКЛ.\n"
+"НІЗК.\n"
+"СЯРЭД.\n"
+"ВЫСОК."
 
-#, fuzzy
 msgctxt "POPUP_VR_MOVEMENT"
 msgid ""
 "CAMERA\n"
 "CONTROLLER\n"
 "PLAYER"
 msgstr ""
-"CAMERA\n"
-"CONTROLLER\n"
-"PLAYER"
+"КАМЕРА\n"
+"КАНТРОЛЕР\n"
+"ГУЛЕЦ"
 
-#, fuzzy
 msgctxt "POPUP_VR_TURN_SNAP"
 msgid ""
 "50%\n"
@@ -893,373 +757,299 @@ msgstr ""
 "10%\n"
 "0%"
 
-#, fuzzy
 msgctxt "POPUP_WAVE_DISPLACEMENT_HIGH_LOW_FLAT"
 msgid "Высота волн: высокие/низкие/штиль"
 msgstr "Вышыня хваль: высокія / нізкія / штыль"
 
-#, fuzzy
 msgctxt "PRESET"
 msgid "Уровень графики"
 msgstr "Узровень графікі"
 
-#, fuzzy
 msgctxt "PRESS_KEY_TO_ASSIGN1"
 msgid "Нажмите клавишу, чтобы назначить"
-msgstr "Націсніце клавішу, каб прызначыць"
+msgstr "Націсніце клавішу, каб назначыць"
 
-#, fuzzy
 msgctxt "PRESS_KEY_TO_ASSIGN2"
 msgid "или зажмите клавишу, чтобы использовать клавиши-модификаторы"
 msgstr "або зацісніце клавішу, каб выкарыстоўваць клавішы-мадыфікатары"
 
-#, fuzzy
 msgctxt "PRESS_KEY_TO_ASSIGN3"
 msgid "или покачайте вперед-назад для определения осей"
-msgstr "або паківаў наперад-назад для вызначэння восяў"
+msgstr "або пакруціце наперад-назад для вызначэння восяў"
 
-#, fuzzy
 msgctxt "REALISTIC_PLAYER_DAMAGE"
 msgid "урон игрока PvP"
 msgstr "страты гульца PvP"
 
-#, fuzzy
 msgctxt "REFLECTION_MODE"
 msgid "Режим отражений"
 msgstr "Рэжым адлюстраванняў"
 
-#, fuzzy
 msgctxt "REGROWING_TREES"
 msgid "Деревья восстанавливаются"
 msgstr "Дрэвы аднаўляюцца"
 
-#, fuzzy
 msgctxt "RESOLUTION"
 msgid "Разрешение"
-msgstr "Дазвол"
+msgstr "Разрозненне"
 
-#, fuzzy
 msgctxt "RESTORE_DEFAULTS"
 msgid "Восстановить значения по умолчанию"
 msgstr "Аднавіць значэнні па змаўчанні"
 
-#, fuzzy
 msgctxt "RIGHT_CLICK_MAPPINGS_TO_DELETE"
 msgid "Левая кнопка мыши — изменить, правая — удалить"
 msgstr "Левая кнопка мышы-змяніць, правая-выдаліць"
 
-#, fuzzy
 msgctxt "RULES"
 msgid "ПРАВИЛА"
 msgstr "ПРАВІЛЫ"
 
-#, fuzzy
 msgctxt "SAVE"
 msgid "Сохранить"
 msgstr "Захаваць"
 
-#, fuzzy
 msgctxt "SCREEN_SPACE_REFLECTION"
 msgid "ОТРАЖЕНИЯ В ЭКРАННОМ ПРОСТРАНСТВЕ"
 msgstr "АДЛЮСТРАВАННЯ Ў ЭКРАННЫМ ПРАСТОРЫ"
 
-#, fuzzy
 msgctxt "SHADOWS"
 msgid "Тени"
 msgstr "Цень"
 
-#, fuzzy
 msgctxt "SHOW_HUD"
 msgid "Показывать панель информации"
 msgstr "Паказваць панэль інфармацыі"
 
-#, fuzzy
 msgctxt "SHOW_OVERLAY_ICONS"
 msgid "Показывать значки наложения"
 msgstr "Паказваць значкі накладання"
 
-#, fuzzy
 msgctxt "SHOW_PLAYER_NAMES_MULTIPLAYER"
 msgid "Показывать имена игроков"
 msgstr "Паказваць імёны гульцоў"
 
-#, fuzzy
 msgctxt "SHOW_PROJECTILE_RETICLE"
 msgid "Прицел для метательных предметов"
 msgstr "Прыцэл для кідальных прадметаў"
 
-#, fuzzy
 msgctxt "SHOW_STEALTH_METER"
 msgid "Показывать индикатор невидимости"
 msgstr "Паказваць індыкатар нябачнасці"
 
-#, fuzzy
 msgctxt "SOUND_EFFECTS"
 msgid "Звуковые эффекты"
 msgstr "Гукавыя эфекты"
 
-#, fuzzy
 msgctxt "SPRINT_MODE"
 msgid "РЕЖИМ СПРИНТА"
 msgstr "РЭЖЫМ СПРЫНТУ"
 
-#, fuzzy
 msgctxt "SSAO_QUALITY"
 msgid "Качество SSAO"
 msgstr "Якасць SSAO"
 
-#, fuzzy
 msgctxt "SSAO_TYPE"
 msgid "Тип SSAO"
 msgstr "Тып SSAO"
 
-#, fuzzy
 msgctxt "SUNSHINE_OCCLUSION"
 msgid "Затенение солнечного света"
 msgstr "Зацяненне сонечнага святла"
 
-#, fuzzy
 msgctxt "TERRAIN"
 msgid "Местность"
-msgstr "Мясцовасьць"
+msgstr "Мясцовасць"
 
-#, fuzzy
 msgctxt "TEXTURE_QUALITY"
 msgid "Качество текстур"
 msgstr "Якасць тэкстур"
 
-#, fuzzy
 msgctxt "USE_INVENTORY_GAMEPAD_STYLE_CURSOR"
 msgid "СТИЛЬ КУРСОРА В ИНВЕНТАРЕ"
 msgstr "СТЫЛЬ КУРСОРА Ў ІНВЕНТАРЫ"
 
-#, fuzzy
 msgctxt "USE_RIGHT_HANDED_BOW"
 msgid "USE RIGHT HANDED BOW"
-msgstr "USE RIGHT HANDED BOW"
+msgstr "ВЫКАРЫСТОЎВАЦЬ ЛУК ПРАВАЙ РУКОЙ"
 
-#, fuzzy
 msgctxt "USE_RIGHT_HANDED_WEAPON"
 msgid "USE RIGHT HANDED WEAPON"
-msgstr "USE RIGHT HANDED WEAPON"
+msgstr "ВЫКАРЫСТОЎВАЦЬ ЗБРОЮ ПРАВАЙ РУКОЙ"
 
-#, fuzzy
 msgctxt "V_SYNC"
 msgid "Верт. синхр."
 msgstr "Верт. сінхр."
 
-#, fuzzy
 msgctxt "VOICE_COUNT_REQUIRES_A_RESTAR"
 msgid "VOICE COUNT"
-msgstr "VOICE COUNT"
+msgstr "КОЛЬКАСЦЬ ГАЛАСОЎ"
 
-#, fuzzy
 msgctxt "VOLUMETRIC_CLOUDS"
 msgid "VOLUMETRIC CLOUDS"
-msgstr "VOLUMETRIC CLOUDS"
+msgstr "АБ'ЁМНЫЯ АБЛОКІ"
 
-#, fuzzy
 msgctxt "VOLUMETRIC_LIGHTING_TYPE"
 msgid "Тип объемного освещения"
 msgstr "Тып аб'ёмнага асвятлення"
 
-#, fuzzy
 msgctxt "VR"
 msgid "VR "
 msgstr "VR "
 
-#, fuzzy
 msgctxt "VR_ANTIALIASING"
 msgid "ANTIALIASING"
-msgstr "ANTIALIASING"
+msgstr "ЗГЛАДЖВАННЕ"
 
-#, fuzzy
 msgctxt "VR_AUTO_RUN"
 msgid "AUTO RUN"
-msgstr "AUTO RUN"
+msgstr "АЎТАБЕГ"
 
-#, fuzzy
 msgctxt "VR_FORWARD_MOVEMENT"
 msgid "FORWARD MOVEMENT"
-msgstr "FORWARD MOVEMENT"
+msgstr "РУХ НАПЕРАД"
 
-#, fuzzy
 msgctxt "VR_MOVE_DARKENING"
 msgid "MOVE DARKENING"
-msgstr "MOVE DARKENING"
+msgstr "ЗАЦЯМНЕННЕ ПРЫ РУХУ"
 
-#, fuzzy
 msgctxt "VR_TURN_SNAP"
 msgid "TURN SNAP"
-msgstr "TURN SNAP"
+msgstr "ПАВАРОТНЫ ПСТРЫЧКІ"
 
-#, fuzzy
 msgctxt "VR_USE_PHYSICAL_CROUCHING"
 msgid "USE PHYSICAL CROUCHING"
-msgstr "USE PHYSICAL CROUCHING"
+msgstr "ВЫКАРЫСТОЎВАЦЬ ФІЗІЧНЫЯ ПРЫСЯДАННІ"
 
-#, fuzzy
 msgctxt "WORLD"
 msgid "МИР"
-msgstr "СВЕТ"
+msgstr "СУСВЕТ"
 
-#, fuzzy
 msgctxt "X_SENSITIVITY"
 msgid "ЧУВСТВИТЕЛЬНОСТЬ ПО ОСИ X"
 msgstr "АДЧУВАЛЬНАСЦЬ ПА ВОСІ X"
 
-#, fuzzy
 msgctxt "Y_SENSITIVITY"
 msgid "ЧУВСТВИТЕЛЬНОСТЬ ПО ОСИ Y"
 msgstr "АДЧУВАЛЬНАСЦЬ ПА ВОСІ Y"
 
-#, fuzzy
 msgctxt "ADMIN_PASSWORD"
 msgid "Пароль администратора"
 msgstr "Пароль адміністратара"
 
-#, fuzzy
 msgctxt "CREATE_LOBBY"
 msgid "Создать зал"
 msgstr "Стварыць залу"
 
-#, fuzzy
 msgctxt "DEDICATED_FAVORITES"
 msgid "Выделенный (избранное)"
-msgstr "Вылучаны (Выбранае)"
+msgstr "Выдзелены (Выбранае)"
 
-#, fuzzy
 msgctxt "DEDICATED_INTERNET"
 msgid "Выделенный (Интернет)"
-msgstr "Вылучаны (Інтэрнэт)"
+msgstr "Выдзелены (Інтэрнэт)"
 
-#, fuzzy
 msgctxt "DEDICATED_LAN"
 msgid "Выделенный (локальная сеть)"
 msgstr "Выдзелены (лакальная сетка)"
 
-#, fuzzy
 msgctxt "FILTER_BY_NAME"
 msgid "Фильтр по названию"
 msgstr "Фільтр па назве"
 
-#, fuzzy
 msgctxt "GAME_NAME"
 msgid "Имя игры"
 msgstr "Імя гульні"
 
-#, fuzzy
 msgctxt "INVITE_FRIENDS"
 msgid "Пригласить друзей"
 msgstr "Запрасіць сяброў"
 
-#, fuzzy
 msgctxt "JOIN"
 msgid "Присоединиться"
 msgstr "Далучыцца"
 
-#, fuzzy
 msgctxt "LOBBY_GAME_NAME"
 msgid "Зал: {0}"
 msgstr "Зала: {0}"
 
-#, fuzzy
 msgctxt "MP_GAME_IP_ADDRESS"
 msgid "АДРЕС"
 msgstr "АДРАС"
 
-#, fuzzy
 msgctxt "MP_GAME_NAME"
 msgid "ИМЯ"
 msgstr "ІМЯ"
 
-#, fuzzy
 msgctxt "MP_GAME_PING"
 msgid "Пинг"
 msgstr "Пінг"
 
-#, fuzzy
 msgctxt "PASSWORD"
 msgid "Пароль"
 msgstr "Пароль"
 
-#, fuzzy
 msgctxt "PEER_TO_PEER"
 msgid "ОДНОРАНГ."
 msgstr "АДНАРАНГ."
 
-#, fuzzy
 msgctxt "PING"
 msgid "Пинг"
 msgstr "Пінг"
 
-#, fuzzy
 msgctxt "PLAYER_COUNT"
 msgid "Число игроков"
 msgstr "Колькасць гульцоў"
 
-#, fuzzy
 msgctxt "PLAYERS"
 msgid "Игроки:"
 msgstr "Гулец:"
 
-#, fuzzy
 msgctxt "PLAYERS_COUNT"
 msgid "Игроки (2-8)"
 msgstr "Гульцы (2-8)"
 
-#, fuzzy
 msgctxt "PRIVATE_INVITED_FRIENDS_ONLY"
 msgid "ЧАСТНАЯ ИГРА"
 msgstr "ПРЫВАТНАЯ ГУЛЬНЯ"
 
-#, fuzzy
 msgctxt "REFRESH"
 msgid "Обновить"
 msgstr "Абнавіць"
 
-#, fuzzy
 msgctxt "SERVER_IS_FULL"
 msgid "СЕРВЕР ЗАПОЛНЕН"
 msgstr "СЕРВЕР ЗАПОЎНЕНЫ"
 
-#, fuzzy
 msgctxt "SERVER_VERSION_MISMATCH"
 msgid "Версии несовместимы. На сервере запущена другая, несовместимая версия."
 msgstr ""
-"Версіі несумяшчальныя. На сэрвэры запушчана іншая, несумяшчальная Версія."
+"Версіі несумяшчальныя. На сэрвэры запушчана іншая, несумяшчальная версія."
 
-#, fuzzy
 msgctxt "SOURCE_"
 msgid "Источник"
 msgstr "Крыніца"
 
-#, fuzzy
 msgctxt "START_GAME"
 msgid "Начать игру"
 msgstr "Пачаць гульню"
 
-#, fuzzy
 msgctxt "TITLE_JOIN_SERVER"
 msgid "ПРИСОЕДИНИТЬСЯ К СЕРВЕРУ"
 msgstr "ДАЛУЧЫЦЦА ДА СЕРВЕРА"
 
-#, fuzzy
 msgctxt "TITLE_SERVER_FULL"
 msgid "СЕРВЕР ЗАПОЛНЕН"
 msgstr "СЕРВЕР ЗАПОЎНЕНЫ"
 
-#, fuzzy
 msgctxt "TITLE_VERSION_MISMATCH"
 msgid "НЕСОВПАДЕНИЕ ВЕРСИЙ"
 msgstr "НЕСУПАДЗЕННЕ ВЕРСІЙ"
 
-#, fuzzy
 msgctxt "WAITING_FOR_HOST_TO_START"
 msgid "Ждем, когда ведущий начнет игру…"
 msgstr "Чакаем, калі вядучы пачне гульню…"
 
-#, fuzzy
 msgctxt "POPUP_2_3_4_5_6_7_8"
 msgid ""
 "2\n"
@@ -1278,406 +1068,326 @@ msgstr ""
 "7\n"
 "8"
 
-#, fuzzy
 msgctxt "ADDED_TO_BACKPACK"
 msgid ": добавлено в рюкзак"
-msgstr ": паведамленні ў заплечнік"
+msgstr ": дададзена ў заплечнік"
 
-#, fuzzy
 msgctxt "ADDED_TO_NOTES_SECTION_OF_BOOK"
 msgid "Заметка добавлена в книгу. Нажмите"
 msgstr "Нататка дададзеная ў кнігу. Націснуць"
 
-#, fuzzy
 msgctxt "AIM"
 msgid "Прицелиться"
 msgstr "Прыцэліцца"
 
-#, fuzzy
 msgctxt "AN_AXE_CAN_BE_USED_TO_CUT_DOWN"
 msgid "Топором можно рубить деревья и расчленять трупы"
-msgstr "Сякерай можна секчы дрэвы і расчленять трупы"
+msgstr "Сякерай можна секчы дрэвы і расчляняць трупы"
 
-#, fuzzy
 msgctxt "ASSIGN"
 msgid "Назначить"
 msgstr "Прызначыць"
 
-#, fuzzy
 msgctxt "BACK_TO_PLAYER_LIST"
 msgid "Назад к списку игроков"
 msgstr "Назад да спісу гульцоў"
 
-#, fuzzy
 msgctxt "BAN"
 msgid "Блокировать"
 msgstr "Блакаваць"
 
-#, fuzzy
 msgctxt "BANNED_PLAYERS_"
 msgid "Заблок. игроки:"
-msgstr "Заблока. гулец:"
+msgstr "Заблак. гулец:"
 
-#, fuzzy
 msgctxt "BLOCK"
 msgid "Блок"
 msgstr "Блок"
 
-#, fuzzy
 msgctxt "CAN_T_CARRY_ANY_MORE"
 msgid "Больше нести нельзя"
 msgstr "Больш несці нельга"
 
-#, fuzzy
 msgctxt "CANNOT_OPEN_INVENTORY_WHILE_UN"
 msgid "Нельзя открывать инвентарь под водой"
 msgstr "Нельга адкрываць інвентар пад вадой"
 
-#, fuzzy
 msgctxt "CARRIED_WEIGHT"
 msgid "Носимый вес"
-msgstr "Носім вага"
+msgstr "Вага"
 
-#, fuzzy
 msgctxt "CHOOSE_A_SAVE_SLOT"
 msgid "Выберите слот для сохранения"
 msgstr "Выберыце слот для захавання"
 
-#, fuzzy
 msgctxt "CLICK_TO_ASSIGN_HOT_KEY_SELECT"
 msgid "Нажмите, чтобы назначить горячие клавиши"
 msgstr "Націсніце, каб прызначыць гарачыя клавішы"
 
-#, fuzzy
 msgctxt "CLOTHING_OUTFIT"
 msgid "КОМПЛЕКТ ОДЕЖДЫ"
 msgstr "КАМПЛЕКТ АДЗЕННЯ"
 
-#, fuzzy
 msgctxt "COLD"
 msgid "Холодно"
 msgstr "Холадна"
 
-#, fuzzy
 msgctxt "COMBINE"
 msgid "Объединить"
 msgstr "Аб'яднаць"
 
-#, fuzzy
 msgctxt "CONFIRM"
 msgid "ПОДТВЕРДИТЬ"
 msgstr "ПАЦВЕРДЗІЦЬ"
 
-#, fuzzy
 msgctxt "COVERED_IN_BLOOD_WASH_IT_OFF"
 msgid "Вы в крови. Смойте ее, чтобы избежать заражения"
 msgstr "Вы ў крыві. Змыйце яе, каб пазбегнуць заражэння"
 
-#, fuzzy
 msgctxt "DAMAGE"
 msgid "Урон"
 msgstr "Страта"
 
-#, fuzzy
 msgctxt "DAYS_SURVIVED_4"
 msgid "4 ДНЯ ПРОЖИТО"
 msgstr "4 ДНІ ПРАЖЫТА"
 
-#, fuzzy
 msgctxt "DISASSEMBLE"
 msgid "разобрать"
 msgstr "разабраць"
 
-#, fuzzy
 msgctxt "DROP"
 msgid "БРОСИТЬ"
 msgstr "КІНУЦЬ"
 
-#, fuzzy
 msgctxt "EQUIP"
 msgid "Выбрать"
 msgstr "Выбраць"
 
-#, fuzzy
 msgctxt "EXIT"
 msgid "Выход"
 msgstr "Выхад"
 
-#, fuzzy
 msgctxt "EXIT_TO_MAIN_MENU"
 msgid "Выход в главное меню"
 msgstr "Выхад у галоўнае меню"
 
-#, fuzzy
 msgctxt "FIND_MEDICINE_TO_REVIVE"
 msgid "Найдите лекарство, чтобы привести игрока в чувство. Скорее!"
 msgstr "Знайдзіце лекі, каб прывесці гульца ў пачуццё. Хутчэй!"
 
-#, fuzzy
 msgctxt "FIND_YOUR_CORPSE_TO_GATHER_SOM"
 msgid "Найдите свой труп и заберите вещи из рюкзака"
 msgstr "Знайдзіце свой труп і забярыце рэчы з заплечніка"
 
-#, fuzzy
 msgctxt "FOLLOW_HOME_ICON_TO_FIND_WAY_B"
 msgid "Следуйте за значком дома, чтобы вернуться в лагерь"
-msgstr "Выконвайце значок дома, каб вярнуцца ў лагер"
+msgstr "Рухайцеся за значком дома, каб вярнуцца ў лагер"
 
-#, fuzzy
 msgctxt "GATHER"
 msgid "Подобрать"
 msgstr "Падабраць"
 
-#, fuzzy
 msgctxt "GOT_NEW_OUTFIT"
 msgid "Найден новый комплект одежды"
 msgstr "Знойдзены новы камплект адзення"
 
-#, fuzzy
 msgctxt "HOST_NOT_RESPONDING"
 msgid "Ведущий игры не отвечает"
 msgstr "Вядучы гульні не адказвае"
 
-#, fuzzy
 msgctxt "HUNGRY_FIND_SOMETHING_TO_EAT"
 msgid "Хочется есть. Найдите что-нибудь съедобное."
 msgstr "Хочацца есці. Знайдзіце што-небудзь ядомае."
 
-#, fuzzy
 msgctxt "INTRODUCTION"
 msgid "Введение"
 msgstr "Увядзенне"
 
-#, fuzzy
 msgctxt "KICK"
 msgid "Выгнать"
 msgstr "Выгнаць"
 
-#, fuzzy
 msgctxt "LEARN_THE_BASICS_OF_SURVIVAL"
 msgid "основы выживания. Нажмите"
 msgstr "асновы выжывання. Націснуць"
 
-#, fuzzy
 msgctxt "LOADING"
 msgid "Загрузка…"
 msgstr "Загрузка…"
 
-#, fuzzy
 msgctxt "LOADING_CAVES"
 msgid "Загрузка…"
 msgstr "Загрузка…"
 
-#, fuzzy
 msgctxt "LOW_ENERGY_EAT_SOMETHING"
 msgid "Мало сил. Надо что-то съесть или отдохнуть."
 msgstr "Мала сіл. Трэба нешта з'есці або адпачыць."
 
-#, fuzzy
 msgctxt "LOW_HEALTH_FIND_SOME_MEDICINE"
 msgid "Здоровье подорвано. Найдите лекарства."
 msgstr "Здароўе падарвана. Знайдзіце лекі."
 
-#, fuzzy
 msgctxt "MAIN_MENU"
 msgid "Главное меню"
 msgstr "Галоўнае меню"
 
-#, fuzzy
 msgctxt "MESSAGE"
 msgid "Сообщение"
 msgstr "Паведамленне"
 
-#, fuzzy
 msgctxt "MULTIPLAYER_SAVES"
 msgid "Сохранения в многопольз. режиме"
-msgstr "Захавання ў многопольз. рэжым"
+msgstr "Захаванні ў шматкарыст. рэжыме"
 
-#, fuzzy
 msgctxt "NAME"
 msgid "Имя"
 msgstr "Імя"
 
-#, fuzzy
 msgctxt "NAME_"
 msgid "Имя:"
 msgstr "Імя:"
 
-#, fuzzy
 msgctxt "NETWORK_DISCONNECTED"
 msgid "NETWORK DISCONNECTED"
-msgstr "NETWORK DISCONNECTED"
+msgstr "СЕТКА АДКЛЮЧАНАЯ"
 
-#, fuzzy
 msgctxt "NEW_ITEMS_AVAILABLE_TO_CRAFT_"
 msgid "новые предметы. Нажмите"
 msgstr "новыя прадметы. Націснуць"
 
-#, fuzzy
 msgctxt "NEW_STRUCTURES_AVAILABLE"
 msgid "Доступны новые постройки. Нажмите"
 msgstr "Новыя будынкі даступныя. Націснуць"
 
-#, fuzzy
 msgctxt "ONE_YEAR_LATER"
 msgid "ГОД СПУСТЯ"
 msgstr "ПРАЗ ГОД"
 
-#, fuzzy
 msgctxt "OUT_OF_FUEL"
 msgid "Закончилось топливо"
 msgstr "Скончылася паліва"
 
-#, fuzzy
 msgctxt "OVERWRITE_SAVE_SLOT"
 msgid "ПЕРЕЗАПИСАТЬ СОХРАНЕНИЕ?"
 msgstr "ПЕРАЗАПІСАЦЬ ЗАХАВАННЕ?"
 
-#, fuzzy
 msgctxt "PASSENGERS_FOUND"
 msgid "пассажира(-ов) найдено"
-msgstr "пасажыра (- ов) знойдзена"
+msgstr "пасажыра (- аў) знойдзена"
 
-#, fuzzy
 msgctxt "PLACE"
 msgid "Поместите"
 msgstr "Змясціць"
 
-#, fuzzy
 msgctxt "PLAYERNAME"
 msgid "ИМЯ ИГРОКА"
 msgstr "ІМЯ ГУЛЬЦА"
 
-#, fuzzy
 msgctxt "PLAYERS_"
 msgid "ИГРОКИ:"
 msgstr "ГУЛЕЦ:"
 
-#, fuzzy
 msgctxt "PRESS"
 msgid "Нажмите"
 msgstr "Націснуць"
 
-#, fuzzy
 msgctxt "PROFILE"
 msgid "ПРОФИЛЬ"
 msgstr "ПРОФІЛЬ"
 
-#, fuzzy
 msgctxt "QUICK_SELECT_DESCRIPTION"
 msgid "ЧТОБЫ НАЗНАЧИТЬ БЫСТРЫЙ ВЫБОР"
 msgstr "КАБ ПРЫЗНАЧЫЦЬ ХУТКІ ВЫБАР"
 
-#, fuzzy
 msgctxt "QUICK_SELECT_TITLE"
 msgid "РЮКЗАК"
 msgstr "ЗАПЛЕЧНІК"
 
-#, fuzzy
 msgctxt "REMOVE"
 msgid "УДАЛИТЬ"
 msgstr "ВЫДАЛІЦЬ"
 
-#, fuzzy
 msgctxt "REMOVE_ALL"
 msgid "УДАЛИТЬ ВСЕ"
 msgstr "ВЫДАЛІЦЬ УСЕ"
 
-#, fuzzy
 msgctxt "ROTATE"
 msgid "Повернуть"
 msgstr "Павярнуць"
 
-#, fuzzy
 msgctxt "ROTATE_USING_MOVEMENT_KEYS"
 msgid "поверните, используя клавиши перемещения"
 msgstr "павярніце, выкарыстоўваючы клавішы перамяшчэння"
 
-#, fuzzy
 msgctxt "SAVE_GAME"
 msgid "СОХРАНИТЬ ИГРУ"
 msgstr "ЗАХАВАЦЬ ГУЛЬНЮ"
 
-#, fuzzy
 msgctxt "SEND_"
 msgid "Отправить:"
 msgstr "Адправіць:"
 
-#, fuzzy
 msgctxt "SERVER_SAVE_IN_PROGRESS"
 msgid "ИДЕТ СОХРАНЕНИЕ СЕРВЕРА"
 msgstr "ІДЗЕ ЗАХАВАННЕ СЕРВЕРА"
 
-#, fuzzy
 msgctxt "SHELTER"
 msgid "УКРЫТИЕ"
 msgstr "ХОВАНКА"
 
-#, fuzzy
 msgctxt "SLEEP_HERE_TO_FILL_ENERGY_AND"
 msgid "Поспите здесь, чтобы набраться сил и"
 msgstr "Паспіце тут, каб набрацца сіл і"
 
-#, fuzzy
 msgctxt "SPACE"
 msgid "ПРОБЕЛ"
 msgstr "ПРАБЕЛ"
 
-#, fuzzy
 msgctxt "SPEED"
 msgid "Скорость"
 msgstr "Хуткасць"
 
-#, fuzzy
 msgctxt "STOKE"
 msgid "Топить"
 msgstr "Тапіць"
 
-#, fuzzy
 msgctxt "THE_FOLLOWING_IS_AN_ALPHA_BUILD"
 msgid ""
 "НАПОМИНАЕМ, ЧТО ЭТО АЛЬФА-ВЕРСИЯ\n"
 "В СТАДИИ РАЗРАБОТКИ."
 msgstr ""
 "НАГАДВАЕМ, ШТО ГЭТА АЛЬФА-ВЕРСІЯ\n"
-"У СТАДЫІ РАСПРАЦОЎКІ."
+"Ў СТАДЫІ РАСПРАЦОЎКІ."
 
-#, fuzzy
 msgctxt "THEN"
 msgid "И"
 msgstr "І"
 
-#, fuzzy
 msgctxt "THIRSTY_FIND_CLEAR_WATER"
 msgid "Хочется пить. Найдите чистую воду, чтобы попить"
 msgstr "Хочацца піць. Знайдзіце чыстую ваду, каб папіць"
 
-#, fuzzy
 msgctxt "TO_BANNED_PLAYERS_LIST"
 msgid "СПИСОК ЗАБЛОК. ИГРОКОВ"
-msgstr "СПІС ЗАБЛОКАЎ. ГУЛЕЦ"
+msgstr "СПІС ЗАБЛАК. ГУЛЬЦОЎ"
 
-#, fuzzy
 msgctxt "TO_OPEN_BOOK"
 msgid ": открыть книгу"
 msgstr ": адкрыць кнігу"
 
-#, fuzzy
 msgctxt "TO_OPEN_SURVIVAL_BOOK"
 msgid ": открыть пособие по выживанию"
 msgstr ": адкрыць дапаможнік па выжыванні"
 
-#, fuzzy
 msgctxt "TO_RESTART"
 msgid ": ПЕРЕЗАПУСТИТЬ"
 msgstr ": Перазапусціць"
 
-#, fuzzy
 msgctxt "TO_SKIP"
 msgid ": пропустить"
 msgstr ": прапусціць"
 
-#, fuzzy
 msgctxt "TUT_CRAFTING_OPEN_BOOK"
 msgid ""
 "СМ. РУКОВОДСТВО\n"
@@ -1686,46 +1396,38 @@ msgstr ""
 "ГЛЯДЗІ КІРАЎНІЦТВА\n"
 "ПА СТВАРЭННІ"
 
-#, fuzzy
 msgctxt "UNBAN"
 msgid "РАЗБЛОК."
-msgstr "РАЗБЛОК."
+msgstr "РАЗБЛАК."
 
-#, fuzzy
 msgctxt "USE_THE_TURTLE_SHELL_AS_A_SLED"
 msgid "ИСПОЛЬЗОВАТЬ ПАНЦИРЬ ЧЕРЕПАХИ КАК САНИ"
 msgstr "ВЫКАРЫСТОЎВАЦЬ ПАНЦЫР ЧАРАПАХІ ЯК САНІ"
 
-#, fuzzy
 msgctxt "YOU_ARE_DYING_OF_COLD"
 msgid ""
 "Вы замерзли.\n"
 "Постарайтесь согреться."
 msgstr ""
 "Вы замерзлі.\n"
-"Паспрабуйце сагрэцца."
+"Вам трэба сагрэцца."
 
-#, fuzzy
 msgctxt "YOU_ARE_DYING_OF_STARVATION"
 msgid "Вы умираете от голода. Найдите пищу"
-msgstr "Вы паміраеце ад голаду. Знайсці ежу"
+msgstr "Вы паміраеце ад голаду. Знайдзіце ежу"
 
-#, fuzzy
 msgctxt "YOU_ARE_DYING_OF_THIRST"
 msgid "Вы умираете от жажды. Найдите воду"
 msgstr "Вы паміраеце ад смагі. Знайдзіце ваду"
 
-#, fuzzy
 msgctxt "YOU_RE_COLD_AND_WET_BUILD"
 msgid "Вам холодно и мокро. Разведите огонь, чтобы просохнуть."
-msgstr "Вам холадна і мокра. Развядзіце агонь, каб просохнуть."
+msgstr "Вам холадна і мокра. Развядзіце агонь, каб высахнуць."
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_AIR_CANISTER"
 msgid "Бак с воздухом"
 msgstr "Бак з паветрам"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_AIR_CANISTER"
 msgid "Баки с воздухом"
 msgstr "Бакі з паветрам"
@@ -1734,17 +1436,14 @@ msgctxt "ITEMINFO_EFFECT_AIR_CANISTER"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_AIR_CANISTER"
 msgid "Можно дозаправлять канистры с воздухом"
-msgstr "Можна дазапраўваць каністры з паветрам"
+msgstr "Можна дазапраўляць каністры з паветрам"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_ALOE_SEED"
 msgid "Семечко алоэ"
 msgstr "Семечка алоэ"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_ALOE_SEED"
 msgid "Семена алоэ"
 msgstr "Насенне алоэ"
@@ -1753,12 +1452,10 @@ msgctxt "ITEMINFO_EFFECT_ALOE_SEED"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_ALOE_SEED"
 msgid "Используйте, чтобы вырастить на грядке алоэ вера"
 msgstr "Выкарыстоўвайце, каб вырасціць на градцы алоэ вера"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_ALOE_VERA"
 msgid "Алоэ вера"
 msgstr "Алоэ вера"
@@ -1767,60 +1464,49 @@ msgctxt "ITEMINFO_TITLE_PLURAL_ALOE_VERA"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_EFFECT_ALOE_VERA"
 msgid "[E16213]Калории: 1[-]"
-msgstr "[E16213]Калорыі: 1 [ -]"
+msgstr "[E16213]Калорыі: 1[-]"
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_ALOE_VERA"
 msgid "Ингредиент для изготовления предметов"
 msgstr "Інгрэдыент для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_AMANITA_MUSHROOM"
 msgid "Мухомор"
 msgstr "Мухамор"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_AMANITA_MUSHROOM"
 msgid "Мухоморы"
 msgstr "Мухамор"
 
-#, fuzzy
 msgctxt "ITEMINFO_EFFECT_AMANITA_MUSHROOM"
 msgid "[E16213]Калории: 10[-]"
-msgstr "[E16213]Калорыі: 10 [ -]"
+msgstr "[E16213]Калорыі: 10[-]"
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_AMANITA_MUSHROOM"
 msgid "Ядовит"
 msgstr "Атрутны"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_ARM"
 msgid "Рука"
 msgstr "Рука"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_ARM"
 msgid "Руки"
-msgstr "Рука"
+msgstr "Рукі"
 
-#, fuzzy
 msgctxt "ITEMINFO_EFFECT_ARM"
 msgid "[E16213]Калории: 600[-]"
-msgstr "[E16213]Калорыі: 600 [ -]"
+msgstr "[E16213]Калорыі: 600[-]"
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_ARM"
 msgid "Можно использовать как оружие или для изготовления предметов"
 msgstr "Можна выкарыстоўваць як зброю або для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_ARROWS"
 msgid "Стрелы"
-msgstr "Страла"
+msgstr "Стрэлы"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_ARROWS"
 msgid ""
@@ -1830,15 +1516,13 @@ msgctxt "ITEMINFO_EFFECT_ARROWS"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_ARROWS"
 msgid "Пригодятся для охоты"
 msgstr "Спатрэбяцца для палявання"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_BATTERIES"
 msgid "Батарейки"
-msgstr "Батарэйка"
+msgstr "Батарэйкі"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_BATTERIES"
 msgid ""
@@ -1848,30 +1532,26 @@ msgctxt "ITEMINFO_EFFECT_BATTERIES"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_BATTERIES"
 msgid "Можно использовать для перезарядки фонарика"
 msgstr "Можна выкарыстоўваць для перазарадкі ліхтарыка"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_BLACKBERRY"
 msgid "Ежевика"
-msgstr "Ажына"
+msgstr "Ажыны"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_BLACKBERRIES"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_EFFECT_BLACKBERRY"
 msgid "[E16213]Калории: 1[-]"
-msgstr "[E16213]Калорыі: 1 [ -]"
+msgstr "[E16213]Калорыі: 1[-]"
 
 msgctxt "ITEMINFO_DESCRIPTION_BLACKBERRY"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_BLUE_PAINT"
 msgid "Синяя краска"
 msgstr "Сіняя фарба"
@@ -1884,69 +1564,58 @@ msgctxt "ITEMINFO_EFFECT_BLUE_PAINT"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_BLUE_PAINT"
 msgid "Ингредиент для изготовления предметов"
 msgstr "Інгрэдыент для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_BLUEBERRIES"
 msgid "Черника"
-msgstr "Чарніца"
+msgstr "Чарніцы"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_BLUEBERRIES"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_EFFECT_BLUEBERRIES"
 msgid "[E16213]Калории: 1[-]"
-msgstr "[E16213]Калорыі: 1 [ -]"
+msgstr "[E16213]Калорыі: 1[-]"
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_BLUEBERRIES"
 msgid "Можно использовать для изготовления предметов"
 msgstr "Можна выкарыстоўваць для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_BLUEBERRY_BUSH_SEED"
 msgid "Семечко куста черники"
-msgstr "Семечка куста чарніцы"
+msgstr "Семечка куста чарніц"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_BLUEBERRY_BUSH_SEED"
 msgid "Семена куста черники"
-msgstr "Насенне куста чарніцы"
+msgstr "Насенне куста чарніц"
 
 msgctxt "ITEMINFO_EFFECT_BLUEBERRY_BUSH_SEED"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_BLUEBERRY_BUSH_SEED"
 msgid "Используйте на грядке, чтобы вырастить кусты черники"
-msgstr "Выкарыстоўвайце на градцы, каб вырасціць кусты чарніцы"
+msgstr "Выкарыстоўвайце на градцы, каб вырасціць кусты чарніц"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_BONE"
 msgid "Кость"
-msgstr "Костка"
+msgstr "Косць"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_BONE"
 msgid "Кости"
-msgstr "Костка"
+msgstr "Косці"
 
 msgctxt "ITEMINFO_EFFECT_BONE"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_BONE"
 msgid "Ингредиент для изготовления предметов"
 msgstr "Інгрэдыент для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_BONE_ARMOR"
 msgid "Костяная броня"
 msgstr "Касцяная браня"
@@ -1959,12 +1628,10 @@ msgctxt "ITEMINFO_EFFECT_BONE_ARMOR"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_BONE_ARMOR"
 msgid "Усиливает [ffce00]броню[-]"
-msgstr "Ўзмацняе [ffce00] браню [ -]"
+msgstr "Ўзмацняе [ffce00]браню[-]"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_BOOZE"
 msgid "Выпивка"
 msgstr "Выпіўка"
@@ -1973,22 +1640,18 @@ msgctxt "ITEMINFO_TITLE_PLURAL_BOOZE"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_EFFECT_BOOZE"
 msgid "[E16213]Калории: 200[-]"
-msgstr "[E16213]Калорыі: 200 [ -]"
+msgstr "[E16213]Калорыі: 200[-]"
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_BOOZE"
 msgid "Ингредиент для изготовления предметов"
 msgstr "Інгрэдыент для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_BROKEN_TOY"
 msgid "Сломанная игрушка"
-msgstr "Зламаная Цацка"
+msgstr "Зламаная цацка"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_BROKEN_TOY"
 msgid "Сломанные игрушки"
 msgstr "Зламаныя цацкі"
@@ -1997,12 +1660,10 @@ msgctxt "ITEMINFO_EFFECT_BROKEN_TOY"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_BROKEN_TOY"
 msgid "Часть от игрушки Тимми"
-msgstr "Частка ад цацкі тымі"
+msgstr "Частка ад цацкі Цімі"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_CAMCORDER"
 msgid "Камера"
 msgstr "Камера"
@@ -2015,12 +1676,10 @@ msgctxt "ITEMINFO_EFFECT_CAMCORDER"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_CAMCORDER"
 msgid "Можно смотреть видеозаписи"
 msgstr "Можна глядзець відэазапісы"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_CASH"
 msgid "Деньги"
 msgstr "Грошы"
@@ -2033,12 +1692,10 @@ msgctxt "ITEMINFO_EFFECT_CASH"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_CASH"
 msgid "Можно использовать для разведения огня"
-msgstr "Можна выкарыстоўваць для гадоўлі агню"
+msgstr "Можна выкарыстоўваць для развядзення агню"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_CASSETTE_1"
 msgid "Кассета 1"
 msgstr "Касета 1"
@@ -2051,12 +1708,10 @@ msgctxt "ITEMINFO_EFFECT_CASSETTE_1"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_CASSETTE_1"
 msgid "Fatal Request - \"Stronghold\""
 msgstr "Fatal Request - \"Stronghold\""
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_CASSETTE_2"
 msgid "Кассета 2"
 msgstr "Касета 2"
@@ -2069,12 +1724,10 @@ msgctxt "ITEMINFO_EFFECT_CASSETTE_2"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_CASSETTE_2"
 msgid "The Slaps - \"No Conscience\""
 msgstr "The Slaps - \"No Conscience\""
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_CASSETTE_3"
 msgid "Кассета 3"
 msgstr "Касета 3"
@@ -2087,12 +1740,10 @@ msgctxt "ITEMINFO_EFFECT_CASSETTE_3"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_CASSETTE_3"
 msgid "Frankie Millionaire - \"Do It\""
 msgstr "Frankie Millionaire - \"Do It\""
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_CASSETTE_4"
 msgid "Кассета 4"
 msgstr "Касета 4"
@@ -2105,12 +1756,10 @@ msgctxt "ITEMINFO_EFFECT_CASSETTE_4"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_CASSETTE_4"
 msgid "Wolf on Fire - \"The Haunting\""
 msgstr "Wolf on Fire - \"The Haunting\""
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_CASSETTE_5"
 msgid "Кассета 5"
 msgstr "Касета 5"
@@ -2123,36 +1772,30 @@ msgctxt "ITEMINFO_EFFECT_CASSETTE_5"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_CASSETTE_5"
 msgid "Rick Gold - \"Strength, Ability and Wisdom\""
 msgstr "Rick Gold - \"Strength, Ability and Wisdom\""
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_CASSETTE_PLAYER"
 msgid "Кассетный плеер"
 msgstr "Касетны плэер"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_CASSETTE_PLAYER"
 msgid "Кассетные плееры"
 msgstr "Касетныя плэеры"
 
-#, fuzzy
 msgctxt "ITEMINFO_EFFECT_CASSETTE_PLAYER"
 msgid "Добавляет [02a1ff]сил[-]"
-msgstr "Дадае [02a1ff] сіл [ -]"
+msgstr "Дадае [02a1ff]сіл[-]"
 
 msgctxt "ITEMINFO_DESCRIPTION_CASSETTE_PLAYER"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_CAVE_MAP"
 msgid "Карта пещеры"
 msgstr "Карта пячоры"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_CAVE_MAP"
 msgid "Карты пещер"
 msgstr "Карты пячор"
@@ -2161,16 +1804,14 @@ msgctxt "ITEMINFO_EFFECT_CAVE_MAP"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_CAVE_MAP"
 msgid ""
 "Раскройте карту пещеры по мере ее исследования. Карта появится в любое "
 "время, если нажать кнопку \"Map\" (карта)"
 msgstr ""
 "Раскрыйце карту пячоры па меры яе даследавання. Карта з'явіцца ў любы час, "
-"калі націснуць кнопку \" Map \"(карта)"
+"калі націснуць кнопку \"Map\" (карта)"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_CHAINSAW"
 msgid "Бензопила"
 msgstr "Бензапіла"
@@ -2183,32 +1824,26 @@ msgctxt "ITEMINFO_EFFECT_CHAINSAW"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_CHAINSAW"
 msgid "Можно использовать как оружие / Запас топлива: %"
-msgstr "Можна выкарыстоўваць як зброя / Запас паліва: %"
+msgstr "Можна выкарыстоўваць як зброю / Запас паліва: %"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_CHANTERELLE_MUSHROOM"
 msgid "Лисичка"
 msgstr "Лісічка"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_CHANTERELLE_MUSHROOM"
 msgid "Лисички"
-msgstr "Лісічка"
+msgstr "Лісічкі"
 
-#, fuzzy
 msgctxt "ITEMINFO_EFFECT_CHANTERELLE_MUSHROOM"
 msgid "[E16213]Калории: 10[-]"
-msgstr "[E16213]Калорыі: 10 [ -]"
+msgstr "[E16213]Калорыі: 10[-]"
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_CHANTERELLE_MUSHROOM"
 msgid "Можно съесть или посадить в подземном саду."
 msgstr "Можна з'есці або пасадзіць у падземным садзе."
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_CHICORY"
 msgid "Цикорий"
 msgstr "Цыкорыя"
@@ -2217,22 +1852,18 @@ msgctxt "ITEMINFO_TITLE_PLURAL_CHICORY"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_EFFECT_CHICORY"
 msgid "[E16213]Калории: 1[-]"
-msgstr "[E16213]Калорыі: 1 [ -]"
+msgstr "[E16213]Калорыі: 1[-]"
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_CHICORY"
 msgid "Ингредиент для изготовления предметов"
 msgstr "Інгрэдыент для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_CIRCUIT_BOARD"
 msgid "Печатная плата"
 msgstr "Друкаваная плата"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_CIRCUIT_BOARD"
 msgid "Печатные платы"
 msgstr "Друкаваныя платы"
@@ -2241,17 +1872,14 @@ msgctxt "ITEMINFO_EFFECT_CIRCUIT_BOARD"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_CIRCUIT_BOARD"
 msgid "Ингредиент для изготовления предметов"
 msgstr "Інгрэдыент для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_CLIMBING_AXE"
 msgid "Альпинистский топор"
-msgstr "Альпінісцкі сякера"
+msgstr "Альпінісцкая сякера"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_CLIMBING_AXE"
 msgid "Альпинистские топоры"
 msgstr "Альпінісцкія сякеры"
@@ -2260,12 +1888,10 @@ msgctxt "ITEMINFO_EFFECT_CLIMBING_AXE"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_CLIMBING_AXE"
 msgid "Можно использовать для подьема на скалы или как оружие"
-msgstr "Можна выкарыстоўваць для подьема на скалы або як зброя"
+msgstr "Можна выкарыстоўваць для падымання на скалы або як зброю"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_CLOTH"
 msgid "Ткань"
 msgstr "Тканіна"
@@ -2278,17 +1904,14 @@ msgctxt "ITEMINFO_EFFECT_CLOTH"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_CLOTH"
 msgid "Ингредиент для изготовления предметов"
 msgstr "Інгрэдыент для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_CLUB"
 msgid "Дубина"
 msgstr "Дубіна"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_CLUB"
 msgid "Дубины"
 msgstr "Дубіна"
@@ -2301,10 +1924,9 @@ msgctxt "ITEMINFO_DESCRIPTION_CLUB"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_COINS"
 msgid "Монеты"
-msgstr "Манета"
+msgstr "Манеты"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_COINS"
 msgid ""
@@ -2314,17 +1936,14 @@ msgctxt "ITEMINFO_EFFECT_COINS"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_COINS"
 msgid "Ингредиент для изготовления предметов"
 msgstr "Інгрэдыент для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_COMPASS"
 msgid "Компас"
 msgstr "Компас"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_COMPASS"
 msgid "Компасы"
 msgstr "Компас"
@@ -2333,55 +1952,46 @@ msgctxt "ITEMINFO_EFFECT_COMPASS"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_COMPASS"
 msgid "Можно использовать для ориентирования"
 msgstr "Можна выкарыстоўваць для арыентавання"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_CONEFLOWER"
 msgid "Эхинацея"
-msgstr "Эхінацея"
+msgstr "Эхінацэя"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_CONEFLOWER"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_EFFECT_CONEFLOWER"
 msgid "[E16213]Калории: 1[-]"
-msgstr "[E16213]Калорыі: 1 [ -]"
+msgstr "[E16213]Калорыі: 1[-]"
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_CONEFLOWER"
 msgid "Ингредиент для изготовления предметов"
 msgstr "Інгрэдыент для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_CONEFLOWER_SEED"
 msgid "Семечко эхинацеи"
-msgstr "Семечка эхінацеі"
+msgstr "Семечка эхінацэі"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_CONEFLOWER_SEED"
 msgid "Семечко эхинацеи"
-msgstr "Семечка эхінацеі"
+msgstr "Насенне эхінацэі"
 
 msgctxt "ITEMINFO_EFFECT_CONEFLOWER_SEED"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_CONEFLOWER_SEED"
 msgid "Используйте, чтобы вырастить на грядке эхинацею"
-msgstr "Выкарыстоўвайце, каб вырасціць на градцы эхінацею"
+msgstr "Выкарыстоўвайце, каб вырасціць на градцы эхінацэю"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_CRAFTED_AXE"
 msgid "Самодельный топор"
-msgstr "Самаробны сякера"
+msgstr "Самаробная сякера"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_CRAFTED_AXE"
 msgid "Самодельные топоры"
 msgstr "Самаробныя сякеры"
@@ -2390,17 +2000,14 @@ msgctxt "ITEMINFO_EFFECT_CRAFTED_AXE"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_CRAFTED_AXE"
 msgid "Можно использовать как оружие или для срезания растений/рубки деревьев"
 msgstr "Можна выкарыстоўваць як зброю або для зразання раслін/рубкі дрэў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_CRAFTED_BOW"
 msgid "Самодельный лук"
 msgstr "Самаробны лук"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_CRAFTED_BOW"
 msgid "Самодельные луки"
 msgstr "Самаробныя лукі"
@@ -2409,17 +2016,14 @@ msgctxt "ITEMINFO_EFFECT_CRAFTED_BOW"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_CRAFTED_BOW"
 msgid "Можно использовать для охоты на зверей или как оружие"
 msgstr "Можна выкарыстоўваць для палявання на звяроў ці як зброю"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_CRAFTED_CLUB"
 msgid "Самодельная дубина"
-msgstr "Самаробная Дубіна"
+msgstr "Самаробная дубіна"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_CRAFTED_CLUB"
 msgid "Самодельные дубины"
 msgstr "Самаробныя дубіны"
@@ -2428,32 +2032,26 @@ msgctxt "ITEMINFO_EFFECT_CRAFTED_CLUB"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_CRAFTED_CLUB"
 msgid "Можно использовать как оружие"
 msgstr "Можна выкарыстоўваць як зброю"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_DEER_MUSHROOM"
 msgid "Олений гриб"
 msgstr "Аленевы грыб"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_DEER_MUSHROOM"
 msgid "Оленьи грибы"
 msgstr "Аленевыя грыбы"
 
-#, fuzzy
 msgctxt "ITEMINFO_EFFECT_DEER_MUSHROOM"
 msgid "[E16213]Калории: 10[-]"
-msgstr "[E16213]Калорыі: 10 [ -]"
+msgstr "[E16213]Калорыі: 10[-]"
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_DEER_MUSHROOM"
 msgid "Можно съесть или посадить в подземном саду"
 msgstr "Можна з'есці або пасадзіць у падземным садзе"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_DEER_SKIN"
 msgid "Шкура оленя"
 msgstr "Шкура аленя"
@@ -2466,12 +2064,10 @@ msgctxt "ITEMINFO_EFFECT_DEER_SKIN"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_DEER_SKIN"
 msgid "Ингредиент для изготовления предметов"
 msgstr "Інгрэдыент для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_DYNAMITE"
 msgid "Динамит"
 msgstr "Дынаміт"
@@ -2484,31 +2080,26 @@ msgctxt "ITEMINFO_EFFECT_DYNAMITE"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_DYNAMITE"
 msgid "Можно использовать для подрыва предметов"
 msgstr "Можна выкарыстоўваць для падрыву прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_ELECTRICAL_TAPE"
 msgid "Изолента"
 msgstr "Ізастужка"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_ELECTRICAL_TAPES"
 msgid "Изоленты"
-msgstr "Ізаленты"
+msgstr "Ізастужкі"
 
 msgctxt "ITEMINFO_EFFECT_ELECTRICAL_TAPE"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_ELECTRICAL_TAPE"
 msgid "Ингредиент для изготовления предметов"
 msgstr "Інгрэдыент для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_ENERGY_MIX"
 msgid "Энергетик"
 msgstr "Энергетык"
@@ -2521,12 +2112,10 @@ msgctxt "ITEMINFO_EFFECT_ENERGY_MIX"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_ENERGY_MIX"
 msgid "Повышает выносливость"
-msgstr "Павышае цягавітасць"
+msgstr "Павышае трываласць"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_ENERGY_MIX_+"
 msgid "Энергетик +"
 msgstr "Энергетык +"
@@ -2539,17 +2128,14 @@ msgctxt "ITEMINFO_EFFECT_ENERGY_MIX_+"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_ENERGY_MIX_+"
 msgid "Сильно повышает выносливость"
-msgstr "Моцна павышае цягавітасць"
+msgstr "Моцна павышае трываласць"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_EXPLOSIVE"
 msgid "Взрывчатка"
 msgstr "Узрыўчатка"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_EXPLOSIVE"
 msgid "Взрывчатка"
 msgstr "Узрыўчатка"
@@ -2558,17 +2144,14 @@ msgctxt "ITEMINFO_EFFECT_EXPLOSIVE"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_EXPLOSIVE"
 msgid "Можно использовать как оружие"
 msgstr "Можна выкарыстоўваць як зброю"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_FEATHER"
 msgid "Перо"
 msgstr "Пяро"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_FEATHER"
 msgid "Перья"
 msgstr "Пер'е"
@@ -2577,31 +2160,26 @@ msgctxt "ITEMINFO_EFFECT_FEATHER"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_FEATHER"
 msgid "Ингредиент для изготовления предметов"
 msgstr "Інгрэдыент для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_FIRE_TORCH"
 msgid "Факел"
 msgstr "Факел"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_FIRE_TORCH"
 msgid "Факелы"
-msgstr "Факел"
+msgstr "Факелы"
 
 msgctxt "ITEMINFO_EFFECT_FIRE_TORCH"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_FIRE_TORCH"
 msgid "Можно использовать для освещения или как оружие"
 msgstr "Можна выкарыстоўваць для асвятлення або як зброя"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_FISH"
 msgid "Рыба"
 msgstr "Рыба"
@@ -2610,22 +2188,18 @@ msgctxt "ITEMINFO_TITLE_PLURAL_FISH"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_EFFECT_FISH"
 msgid "[E16213]Калории: 500[-]"
-msgstr "[E16213]Калорыі: 500 [ -]"
+msgstr "[E16213]Калорыі: 500[-]"
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_FISH"
 msgid "Можно приготовить на огне"
 msgstr "Можна прыгатаваць на агні"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_FLARE_"
 msgid "сигнальный огонь"
 msgstr "сігнальны агонь"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_FLARE_"
 msgid "сигнальный огонь"
 msgstr "сігнальны агонь"
@@ -2634,17 +2208,14 @@ msgctxt "ITEMINFO_EFFECT_FLARE_"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_FLARE_"
 msgid "Можно использовать для освещения или для отпугивания врагов"
 msgstr "Можна выкарыстоўваць для асвятлення або для адпужвання ворагаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_FLARE_GUN"
 msgid "Ракетница"
 msgstr "Ракетніца"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_FLARE_GUN"
 msgid "Ракетницы"
 msgstr "Ракетніца"
@@ -2653,12 +2224,10 @@ msgctxt "ITEMINFO_EFFECT_FLARE_GUN"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_FLARE_GUN"
 msgid "Можно использовать как оружие или для отвлечения внимания"
 msgstr "Можна выкарыстоўваць як зброю або для адцягнення ўвагі"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_FLARE_GUN_AMMO"
 msgid "Патроны для ракетницы"
 msgstr "Патроны для ракетніцы"
@@ -2671,17 +2240,14 @@ msgctxt "ITEMINFO_EFFECT_FLARE_GUN_AMMO"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_FLARE_GUN_AMMO"
 msgid "Пополняет ракетницу"
 msgstr "Папаўняе ракетніцу"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_FLINTLOCK_PISTOL"
 msgid "Кремневый пистолет"
 msgstr "Крэмневы пісталет"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_FLINTLOCK_PISTOL"
 msgid "Кремневые пистолеты"
 msgstr "Крэмневыя пісталеты"
@@ -2690,17 +2256,14 @@ msgctxt "ITEMINFO_EFFECT_FLINTLOCK_PISTOL"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_FLINTLOCK_PISTOL"
 msgid "Можно использовать для защиты"
 msgstr "Можна выкарыстоўваць для абароны"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_FUEL_CAN"
 msgid "Канистра с топливом"
 msgstr "Каністра з палівам"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_FUEL_CAN"
 msgid "Канистры с топливом"
 msgstr "Каністры з палівам"
@@ -2709,12 +2272,10 @@ msgctxt "ITEMINFO_EFFECT_FUEL_CAN"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_FUEL_CAN"
 msgid "Можно использовать для заправки бензопилы"
 msgstr "Можна выкарыстоўваць для запраўкі бензапілы"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_GENERIC_MEAT"
 msgid "Мясо"
 msgstr "Мяса"
@@ -2723,17 +2284,14 @@ msgctxt "ITEMINFO_TITLE_PLURAL_GENERIC_MEAT"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_EFFECT_GENERIC_MEAT"
 msgid "[E16213]Калории: 600[-]"
-msgstr "[E16213]Калорыі: 600 [ -]"
+msgstr "[E16213]Калорыі: 600[-]"
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_GENERIC_MEAT"
 msgid "Чтобы съесть, приготовьте на огне"
 msgstr "Каб з'есці, прыгатуйце на агні"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_GOLD_KEYCARD"
 msgid "Золотая ключ-карта"
 msgstr "Залатая ключ-карта"
@@ -2746,36 +2304,30 @@ msgctxt "ITEMINFO_EFFECT_GOLD_KEYCARD"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_GOLD_KEYCARD"
 msgid "Можно использовать для открывания дверей"
 msgstr "Можна выкарыстоўваць для адчынення дзвярэй"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_HEAD"
 msgid "Голова"
 msgstr "Галава"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_HEAD"
 msgid "Головы"
-msgstr "Галава"
+msgstr "Галовы"
 
 msgctxt "ITEMINFO_EFFECT_HEAD"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_HEAD"
 msgid "Можно использовать как оружие или для изготовления предметов"
 msgstr "Можна выкарыстоўваць як зброю або для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_HEAD_BOMB"
 msgid "Мозговзрыватель"
 msgstr "Мазгаўзрывальнік"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_HEAD_BOMB"
 msgid "Мозговзрыватели"
 msgstr "Мазгаўзрывальнікі"
@@ -2784,56 +2336,46 @@ msgctxt "ITEMINFO_EFFECT_HEAD_BOMB"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_HEAD_BOMB"
 msgid "Можно использовать как оружие"
 msgstr "Можна выкарыстоўваць як зброю"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_JACK_MUSHROOM"
 msgid "Омфалот"
-msgstr "Омфалот"
+msgstr "Амфалот"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_JACK_MUSHROOM"
 msgid "Омфалоты"
-msgstr "Омфалоты"
+msgstr "Амфалоты"
 
-#, fuzzy
 msgctxt "ITEMINFO_EFFECT_JACK_MUSHROOM"
 msgid "[E16213]Калории: 10[-]"
-msgstr "[E16213]Калорыі: 10 [ -]"
+msgstr "[E16213]Калорыі: 10[-]"
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_JACK_MUSHROOM"
 msgid "Можно съесть или посадить в подземном саду. Ядовит."
 msgstr "Можна з'есці або пасадзіць у падземным садзе. Атрутны."
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_KATANA"
 msgid "Катана"
-msgstr "Катаць"
+msgstr "Катана"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_KATANA"
 msgid "Катаны"
-msgstr "Катаць"
+msgstr "Катаны"
 
 msgctxt "ITEMINFO_EFFECT_KATANA"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_KATANA"
 msgid "Можно использовать как оружие"
 msgstr "Можна выкарыстоўваць як зброю"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_KEYCARD"
 msgid "Ключ-карта"
 msgstr "Ключ-карта"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_KEYCARD"
 msgid "Ключ-карты"
 msgstr "Ключ-карты"
@@ -2842,17 +2384,14 @@ msgctxt "ITEMINFO_EFFECT_KEYCARD"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_KEYCARD"
 msgid "Можно использовать для открывания дверей"
 msgstr "Можна выкарыстоўваць для адчынення дзвярэй"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_LEAF"
 msgid "Листок"
 msgstr "Лісток"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_LEAF"
 msgid "Листья"
 msgstr "Лісце"
@@ -2861,122 +2400,101 @@ msgctxt "ITEMINFO_EFFECT_LEAF"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_LEAF"
 msgid "Ингредиент для изготовления предметов"
 msgstr "Інгрэдыент для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_LEG"
 msgid "Нога"
 msgstr "Нага"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_LEG"
 msgid "Ноги"
-msgstr "Нага"
+msgstr "Ногі"
 
-#, fuzzy
 msgctxt "ITEMINFO_EFFECT_LEG"
 msgid "[E16213]Калории: 600[-]"
-msgstr "[E16213]Калорыі: 600 [ -]"
+msgstr "[E16213]Калорыі: 600[-]"
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_LEG"
 msgid "Можно использовать как оружие или для изготовления предметов"
 msgstr "Можна выкарыстоўваць як зброю або для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_LIBERTYCAP_MUSHROOM"
 msgid "Колпак свободы"
 msgstr "Каўпак свабоды"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_LIBERTYCAP_MUSHROOM"
 msgid "Колпаки свободы"
 msgstr "Каўпакі свабоды"
 
-#, fuzzy
 msgctxt "ITEMINFO_EFFECT_LIBERTYCAP_MUSHROOM"
 msgid "[E16213]Калории: 10[-]"
-msgstr "[E16213]Калорыі: 10 [ -]"
+msgstr "[E16213]Калорыі: 10[-]"
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_LIBERTYCAP_MUSHROOM"
 msgid "Можно съесть или посадить в подземном саду."
 msgstr "Можна з'есці або пасадзіць у падземным садзе."
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_LIGHTER"
 msgid "Зажигалка"
-msgstr "Запальнічка"
+msgstr "Запальніца"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_LIGHTER"
 msgid "Зажигалки"
-msgstr "Запальнічка"
+msgstr "Запальніцы"
 
 msgctxt "ITEMINFO_EFFECT_LIGHTER"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_LIGHTER"
 msgid ""
 "Можно использовать для разведения огня или освещения в темноте. Можно "
 "достать в любой момент, нажав кнопку \"Lighter\" (зажигалка)"
 msgstr ""
-"Можна выкарыстоўваць для гадоўлі агню або асвятлення ў цемры. Можна дастаць "
-"у любы момант, націснуўшы кнопку \" Lighter \"(запальнічка)"
+"Можна выкарыстоўваць для развядзення агню або асвятлення ў цемры. Можна "
+"дастаць у любы момант, націснуўшы кнопку \" Lighter \"(запальніца)"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_LIZARD"
 msgid "Ящерица"
 msgstr "Яшчарка"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_LIZARD"
 msgid "Ящерицы"
 msgstr "Яшчарка"
 
-#, fuzzy
 msgctxt "ITEMINFO_EFFECT_LIZARD"
 msgid "[E16213]Калории: 600[-]"
-msgstr "[E16213]Калорыі: 600 [ -]"
+msgstr "[E16213]Калорыі: 600[-]"
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_LIZARD"
 msgid "Можно запечь на огне"
 msgstr "Можна запекчы на агні"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_LIZARD_SKIN"
 msgid "Шкура ящерицы"
-msgstr "Шкура Яшчаркі"
+msgstr "Шкура яшчаркі"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_LIZARD_SKIN"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_EFFECT_LIZARD_SKIN"
 msgid "Усиливает броню"
 msgstr "Узмацняе браню"
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_LIZARD_SKIN"
 msgid "Усиливает [ffce00]броню[-]"
-msgstr "Ўзмацняе [ffce00] браню [ -]"
+msgstr "Ўзмацняе [ffce00] браню[-]"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_LOG"
 msgid "Бревно"
 msgstr "Бервяно"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_LOG"
 msgid "Бревна"
-msgstr "Бярвеньне"
+msgstr "Бярвенне"
 
 msgctxt "ITEMINFO_EFFECT_LOG"
 msgid ""
@@ -2986,7 +2504,6 @@ msgctxt "ITEMINFO_DESCRIPTION_LOG"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_MACHETE"
 msgid "Мачете"
 msgstr "Мачэтэ"
@@ -2999,12 +2516,10 @@ msgctxt "ITEMINFO_EFFECT_MACHETE"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_MACHETE"
 msgid "Можно использовать как оружие"
 msgstr "Можна выкарыстоўваць як зброю"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_MAP_1/4"
 msgid "Карта 1/4"
 msgstr "Карта 1/4"
@@ -3017,12 +2532,10 @@ msgctxt "ITEMINFO_EFFECT_MAP_1/4"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_MAP_1/4"
 msgid "Оторванный кусок карты"
 msgstr "Адарваны кавалак карты"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_MAP_2/4"
 msgid "Карта 2/4"
 msgstr "Карта 2/4"
@@ -3035,12 +2548,10 @@ msgctxt "ITEMINFO_EFFECT_MAP_2/4"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_MAP_2/4"
 msgid "Оторванный кусок карты"
 msgstr "Адарваны кавалак карты"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_MAP_3/4"
 msgid "Карта 3/4"
 msgstr "Карта 3/4"
@@ -3053,12 +2564,10 @@ msgctxt "ITEMINFO_EFFECT_MAP_3/4"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_MAP_3/4"
 msgid "Оторванный кусок карты"
 msgstr "Адарваны кавалак карты"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_MAP_4/4"
 msgid "Карта 4/4"
 msgstr "Карта 4/4"
@@ -3071,12 +2580,10 @@ msgctxt "ITEMINFO_EFFECT_MAP_4/4"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_MAP_4/4"
 msgid "Оторванный кусок карты"
 msgstr "Адарваны кавалак карты"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_MAP_CAVE_2"
 msgid "Карта пещеры 2"
 msgstr "Карта пячоры 2"
@@ -3089,12 +2596,10 @@ msgctxt "ITEMINFO_EFFECT_MAP_CAVE_2"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_MAP_CAVE_2"
 msgid "Карандашный рисунок, похожий на карту"
 msgstr "Алоўкавы малюнак, падобны на карту"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_MARIGOLD"
 msgid "Календула"
 msgstr "Календула"
@@ -3103,17 +2608,14 @@ msgctxt "ITEMINFO_TITLE_PLURAL_MARIGOLD"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_EFFECT_MARIGOLD"
 msgid "[E16213]Калории: 1[-]"
-msgstr "[E16213]Калорыі: 1 [ -]"
+msgstr "[E16213]Калорыі: 1[-]"
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_MARIGOLD"
 msgid "Ингредиент для изготовления предметов"
 msgstr "Інгрэдыент для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_MEDS"
 msgid "Лекарства"
 msgstr "Лекі"
@@ -3122,17 +2624,14 @@ msgctxt "ITEMINFO_TITLE_PLURAL_MEDS"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_EFFECT_MEDS"
 msgid "Восстанавливает [ff0404]здоровье[-]"
-msgstr "Аднаўляе [ff0404]здароўе [ -]"
+msgstr "Аднаўляе [ff0404]здароўе[-]"
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_MEDS"
 msgid "Восстанавливает [ff0404]здоровье[-]"
-msgstr "Аднаўляе [ff0404]здароўе [ -]"
+msgstr "Аднаўляе [ff0404]здароўе[-]"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_HEALTH_MIX"
 msgid "Лечебный набор"
 msgstr "Лячэбны набор"
@@ -3141,17 +2640,14 @@ msgctxt "ITEMINFO_TITLE_PLURAL_HEALTH_MIX"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_EFFECT_HEALTH_MIX"
 msgid "Восстанавливает [ff0404]здоровье[-]"
-msgstr "Аднаўляе [ff0404]здароўе [ -]"
+msgstr "Аднаўляе [ff0404]здароўе[-]"
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_HEALTH_MIX"
 msgid "Восстанавливает [ff0404]здоровье[-]"
-msgstr "Аднаўляе [ff0404]здароўе [ -]"
+msgstr "Аднаўляе [ff0404]здароўе[-]"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_HEALTH_MIX_+"
 msgid "Лечебный набор +"
 msgstr "Лячэбны набор +"
@@ -3164,17 +2660,14 @@ msgctxt "ITEMINFO_EFFECT_HEALTH_MIX_+"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_HEALTH_MIX_+"
 msgid "Восстанавливает [ff0404]здоровье[-]"
-msgstr "Аднаўляе [ff0404]здароўе [ -]"
+msgstr "Аднаўляе [ff0404]здароўе[-]"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_METAL_TIN_TRAY"
 msgid "Металлический поднос"
 msgstr "Металічны паднос"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_METAL_TIN_TRAY"
 msgid "Металлические подносы"
 msgstr "Металічныя падносы"
@@ -3183,17 +2676,14 @@ msgctxt "ITEMINFO_EFFECT_METAL_TIN_TRAY"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_METAL_TIN_TRAY"
 msgid "Можно использовать, чтобы делиться предметами"
 msgstr "Можна выкарыстоўваць, каб дзяліцца прадметамі"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_MODERN_AXE"
 msgid "Современный топор"
 msgstr "Сучасная сякера"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_MODERN_AXE"
 msgid "Современные топоры"
 msgstr "Сучасныя сякеры"
@@ -3202,17 +2692,14 @@ msgctxt "ITEMINFO_EFFECT_MODERN_AXE"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_MODERN_AXE"
 msgid "Можно использовать как оружие или для срезания растений/рубки деревьев"
 msgstr "Можна выкарыстоўваць як зброю або для зразання раслін/рубкі дрэў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_MODERN_BOW"
 msgid "Современный лук"
 msgstr "Сучасны лук"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_MODERN_BOW"
 msgid "Современный лук"
 msgstr "Сучасны лук"
@@ -3225,12 +2712,10 @@ msgctxt "ITEMINFO_DESCRIPTION_MODERN_BOW"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_MOLOTOV"
 msgid "Коктейль Молотова"
 msgstr "Кактэйль Молатава"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_MOLOTOV"
 msgid "Коктейли Молотова"
 msgstr "Кактэйлі Молатава"
@@ -3239,15 +2724,13 @@ msgctxt "ITEMINFO_EFFECT_MOLOTOV"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_MOLOTOV"
 msgid "Можно использовать как оружие"
 msgstr "Можна выкарыстоўваць як зброю"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_OLD_GUN_AMMO"
 msgid "Патроны для старого ружья"
-msgstr "Патроны для старога стрэльбы"
+msgstr "Патроны для старой стрэльбы"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_OLD_GUN_AMMO"
 msgid ""
@@ -3257,15 +2740,13 @@ msgctxt "ITEMINFO_EFFECT_OLD_GUN_AMMO"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_OLD_GUN_AMMO"
 msgid "Ингредиент для изготовления предметов"
 msgstr "Інгрэдыент для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_OLD_GUN_PART_1_OF_8"
 msgid "Старое ружье Часть 1 из 8"
-msgstr "Старая стрэльба Частка 1 з 8"
+msgstr "Старая стрэльба 1/8"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_OLD_GUN_PART_1_OF_8"
 msgid ""
@@ -3275,15 +2756,13 @@ msgctxt "ITEMINFO_EFFECT_OLD_GUN_PART_1_OF_8"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_OLD_GUN_PART_1_OF_8"
 msgid "Ингредиент для изготовления предметов"
 msgstr "Інгрэдыент для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_OLD_GUN_PART_2_OF_8"
 msgid "Старое ружье Часть 2 из 8"
-msgstr "Старая стрэльба Частка 2 з 8"
+msgstr "Старая стрэльба 2/8"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_OLD_GUN_PART_2_OF_8"
 msgid ""
@@ -3293,15 +2772,13 @@ msgctxt "ITEMINFO_EFFECT_OLD_GUN_PART_2_OF_8"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_OLD_GUN_PART_2_OF_8"
 msgid "Ингредиент для изготовления предметов"
 msgstr "Інгрэдыент для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_OLD_GUN_PART_3_OF_8"
 msgid "Старое ружье Часть 3 из 8"
-msgstr "Старая стрэльба Частка 3 з 8"
+msgstr "Старая стрэльба 3/8"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_OLD_GUN_PART_3_OF_8"
 msgid ""
@@ -3311,15 +2788,13 @@ msgctxt "ITEMINFO_EFFECT_OLD_GUN_PART_3_OF_8"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_OLD_GUN_PART_3_OF_8"
 msgid "Ингредиент для изготовления предметов"
 msgstr "Інгрэдыент для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_OLD_GUN_PART_4_OF_8"
 msgid "Старое ружье Часть 4 из 8"
-msgstr "Старая стрэльба Частка 4 з 8"
+msgstr "Старая стрэльба 4/8"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_OLD_GUN_PART_4_OF_8"
 msgid ""
@@ -3329,15 +2804,13 @@ msgctxt "ITEMINFO_EFFECT_OLD_GUN_PART_4_OF_8"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_OLD_GUN_PART_4_OF_8"
 msgid "Ингредиент для изготовления предметов"
 msgstr "Інгрэдыент для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_OLD_GUN_PART_5_OF_8"
 msgid "Старое ружье Часть 5 из 8"
-msgstr "Старое ружжо Частка 5 з 8"
+msgstr "Старая стрэльба 5/8"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_OLD_GUN_PART_5_OF_8"
 msgid ""
@@ -3347,15 +2820,13 @@ msgctxt "ITEMINFO_EFFECT_OLD_GUN_PART_5_OF_8"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_OLD_GUN_PART_5_OF_8"
 msgid "Ингредиент для изготовления предметов"
 msgstr "Інгрэдыент для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_OLD_GUN_PART_6_OF_8"
 msgid "Старое ружье Часть 6 из 8"
-msgstr "Старая стрэльба Частка 6 з 8"
+msgstr "Старая стрэльба 6/8"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_OLD_GUN_PART_6_OF_8"
 msgid ""
@@ -3365,15 +2836,13 @@ msgctxt "ITEMINFO_EFFECT_OLD_GUN_PART_6_OF_8"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_OLD_GUN_PART_6_OF_8"
 msgid "Ингредиент для изготовления предметов"
 msgstr "Інгрэдыент для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_OLD_GUN_PART_7_OF_8"
 msgid "Старое ружье Часть 7 из 8"
-msgstr "Старая стрэльба Частка 7 з 8"
+msgstr "Старая стрэльба 7/8"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_OLD_GUN_PART_7_OF_8"
 msgid ""
@@ -3383,15 +2852,13 @@ msgctxt "ITEMINFO_EFFECT_OLD_GUN_PART_7_OF_8"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_OLD_GUN_PART_7_OF_8"
 msgid "Ингредиент для изготовления предметов"
 msgstr "Інгрэдыент для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_OLD_GUN_PART_8_OF_8"
 msgid "Старое ружье Часть 8 из 8"
-msgstr "Старая стрэльба Частка 8 з 8"
+msgstr "Старая стрэльба 8/8"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_OLD_GUN_PART_8_OF_8"
 msgid ""
@@ -3401,15 +2868,13 @@ msgctxt "ITEMINFO_EFFECT_OLD_GUN_PART_8_OF_8"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_OLD_GUN_PART_8_OF_8"
 msgid "Ингредиент для изготовления предметов"
 msgstr "Інгрэдыент для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_OLD_PHOTO_1_OF_8"
 msgid "Старая фотография Часть 1 из 8"
-msgstr "Старая фатаграфія Частка 1 з 8"
+msgstr "Старая фатаграфія 1/8"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_OLD_PHOTO_1_OF_8"
 msgid ""
@@ -3423,10 +2888,9 @@ msgctxt "ITEMINFO_DESCRIPTION_OLD_PHOTO_1_OF_8"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_OLD_PHOTO_2_OF_8"
 msgid "Старая фотография Часть 2 из 8"
-msgstr "Старая фатаграфія Частка 2 з 8"
+msgstr "Старая фатаграфія 2/8"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_OLD_PHOTO_2_OF_8"
 msgid ""
@@ -3440,10 +2904,9 @@ msgctxt "ITEMINFO_DESCRIPTION_OLD_PHOTO_2_OF_8"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_OLD_PHOTO_3_OF_8"
 msgid "Старая фотография Часть 3 из 8"
-msgstr "Старая фатаграфія Частка 3 з 8"
+msgstr "Старая фатаграфія 3/8"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_OLD_PHOTO_3_OF_8"
 msgid ""
@@ -3457,10 +2920,9 @@ msgctxt "ITEMINFO_DESCRIPTION_OLD_PHOTO_3_OF_8"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_OLD_PHOTO_4_OF_8"
 msgid "Старая фотография Часть 4 из 8"
-msgstr "Старая фатаграфія Частка 4 з 8"
+msgstr "Старая фатаграфія 4/8"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_OLD_PHOTO_4_OF_8"
 msgid ""
@@ -3474,10 +2936,9 @@ msgctxt "ITEMINFO_DESCRIPTION_OLD_PHOTO_4_OF_8"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_OLD_PHOTO_5_OF_8"
 msgid "Старая фотография Часть 5 из 8"
-msgstr "Старая фатаграфія Частка 5 з 8"
+msgstr "Старая фатаграфія 5/8"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_OLD_PHOTO_5_OF_8"
 msgid ""
@@ -3491,10 +2952,9 @@ msgctxt "ITEMINFO_DESCRIPTION_OLD_PHOTO_5_OF_8"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_OLD_PHOTO_6_OF_8"
 msgid "Старая фотография Часть 6 из 8"
-msgstr "Старая фатаграфія Частка 6 з 8"
+msgstr "Старая фатаграфія 6/8"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_OLD_PHOTO_6_OF_8"
 msgid ""
@@ -3508,10 +2968,9 @@ msgctxt "ITEMINFO_DESCRIPTION_OLD_PHOTO_6_OF_8"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_OLD_PHOTO_7_OF_8"
 msgid "Старая фотография Часть 7 из 8"
-msgstr "Старая фатаграфія Частка 7 з 8"
+msgstr "Старая фатаграфія 7/8"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_OLD_PHOTO_7_OF_8"
 msgid ""
@@ -3525,10 +2984,9 @@ msgctxt "ITEMINFO_DESCRIPTION_OLD_PHOTO_7_OF_8"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_OLD_PHOTO_8_OF_8"
 msgid "Старая фотография Часть 8 из 8"
-msgstr "Старая фатаграфія Частка 8 з 8"
+msgstr "Старая фатаграфія 8/8"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_OLD_PHOTO_8_OF_8"
 msgid ""
@@ -3542,26 +3000,22 @@ msgctxt "ITEMINFO_DESCRIPTION_OLD_PHOTO_8_OF_8"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_OLD_POT"
 msgid "Старая кастрюля"
-msgstr "Старая кастрюля"
+msgstr "Старая каструля"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_OLD_POT"
 msgid "Старые кастрюли"
-msgstr "Старыя рондалі"
+msgstr "Старыя каструлі"
 
 msgctxt "ITEMINFO_EFFECT_OLD_POT"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_OLD_POT"
 msgid "Можно вскипятить воду"
 msgstr "Можна закіпяціць ваду"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_ORANGE_PAINT"
 msgid "Оранжевая краска"
 msgstr "Аранжавая фарба"
@@ -3574,37 +3028,30 @@ msgctxt "ITEMINFO_EFFECT_ORANGE_PAINT"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_ORANGE_PAINT"
 msgid "Ингредиент для изготовления предметов"
 msgstr "Інгрэдыент для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_OYSTER"
 msgid "Устрица"
 msgstr "Вустрыца"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_OYSTER"
 msgid "Устрицы"
 msgstr "Вустрыца"
 
-#, fuzzy
 msgctxt "ITEMINFO_EFFECT_OYSTER"
 msgid "[E16213]Калории: 10[-]"
-msgstr "[E16213]Калорыі: 10 [ -]"
+msgstr "[E16213]Калорыі: 10[-]"
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_OYSTER"
 msgid "Съедобно"
 msgstr "Ядомы"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PASSENGER_MANIFEST"
 msgid "Список пассажиров"
 msgstr "Спіс пасажыраў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_PASSENGER_MANIFEST"
 msgid "Списки пассажиров"
 msgstr "Спісы пасажыраў"
@@ -3613,150 +3060,124 @@ msgctxt "ITEMINFO_EFFECT_PASSENGER_MANIFEST"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_PASSENGER_MANIFEST"
 msgid "Найдите пропавших пассажиров!"
 msgstr "Знайдзіце зніклых пасажыраў!"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PEDOMETER"
 msgid "Шагомер"
-msgstr "Шагомер"
+msgstr "Крокамер"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_PEDOMETER"
 msgid "Шагомеры"
-msgstr "Шагомеры"
+msgstr "Крокамеры"
 
-#, fuzzy
 msgctxt "ITEMINFO_EFFECT_PEDOMETER"
 msgid "Измеряйте количество шагов"
 msgstr "Вымярайце колькасць крокаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_PEDOMETER"
 msgid "[00fff4]Шагов сделано[-] %"
-msgstr "[00fff4]крокаў зроблена [ -] %"
+msgstr "[00fff4]крокаў зроблена[-] %"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLANE_AXE"
 msgid "Топорик из самолета"
-msgstr "Сякерка з самалёта"
+msgstr "Сякера з самалёта"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_PLANE_AXE"
 msgid "Топорики из самолета"
-msgstr "Сякеркі з самалёта"
+msgstr "Сякеры з самалёта"
 
 msgctxt "ITEMINFO_EFFECT_PLANE_AXE"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_PLANE_AXE"
 msgid "Можно использовать как оружие или для срезания растений/рубки деревьев"
 msgstr "Можна выкарыстоўваць як зброю або для зразання раслін/рубкі дрэў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLASTIC_TORCH"
 msgid "Фонарик"
 msgstr "Ліхтарык"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_PLASTIC_TORCH"
 msgid "Фонарики"
-msgstr "Ліхтарык"
+msgstr "Ліхтарыкі"
 
 msgctxt "ITEMINFO_EFFECT_PLASTIC_TORCH"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_PLASTIC_TORCH"
 msgid ""
 "Когда зарядится, нажмите L в любой момент, чтобы включить. / Батарейка: %"
 msgstr ""
 "Калі зарадзіцца, націсніце L ў любы момант, каб уключыць. / Батарэйка: %"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_POUCH"
 msgid "Сумка"
 msgstr "Сумка"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_POUCH"
 msgid "Сумки"
-msgstr "Сумка"
+msgstr "Сумкі"
 
 msgctxt "ITEMINFO_EFFECT_POUCH"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_POUCH"
 msgid "Можно складывать ягоды"
 msgstr "Можна складаць ягады"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PUFF_MUSHROOM"
 msgid "Дождевик"
 msgstr "Дажджавік"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_PUFF_MUSHROOM"
 msgid "Дождевики"
-msgstr "Дажджавік"
+msgstr "Дажджавікі"
 
-#, fuzzy
 msgctxt "ITEMINFO_EFFECT_PUFF_MUSHROOM"
 msgid "[E16213]Калории: 10[-]"
-msgstr "[E16213]Калорыі: 10 [ -]"
+msgstr "[E16213]Калорыі: 10[-]"
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_PUFF_MUSHROOM"
 msgid "Можно съесть или посадить в подземном саду."
 msgstr "Можна з'есці або пасадзіць у падземным садзе."
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_QUIVER"
 msgid "Колчан"
 msgstr "Калчан"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_QUIVER"
 msgid "Колчаны"
-msgstr "Калчан"
+msgstr "Калчаны"
 
 msgctxt "ITEMINFO_EFFECT_QUIVER"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_QUIVER"
 msgid "Помещается до 20 стрел"
 msgstr "Змяшчаецца да 20 стрэл"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_RABBIT"
 msgid "Заяц"
 msgstr "Заяц"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_RABBIT"
 msgid "Зайцы"
-msgstr "Заяц"
+msgstr "Зайцы"
 
-#, fuzzy
 msgctxt "ITEMINFO_EFFECT_RABBIT"
 msgid "[E16213]Калории: 600[-]"
-msgstr "[E16213]Калорыі: 600 [ -]"
+msgstr "[E16213]Калорыі: 600[-]"
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_RABBIT"
 msgid "Можно приготовить на огне"
 msgstr "Можна прыгатаваць на агні"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_RABBIT_FUR"
 msgid "Заячий мех"
 msgstr "Заячы мех"
@@ -3769,12 +3190,10 @@ msgctxt "ITEMINFO_EFFECT_RABBIT_FUR"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_RABBIT_FUR"
 msgid "Ингредиент для изготовления предметов"
 msgstr "Інгрэдыент для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_RABBIT_FUR_BOOTS"
 msgid "Сапоги из заячьего меха"
 msgstr "Боты з заячага футра"
@@ -3787,17 +3206,14 @@ msgctxt "ITEMINFO_EFFECT_RABBIT_FUR_BOOTS"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_RABBIT_FUR_BOOTS"
 msgid "Помогают согреться от холода и делают шаги менее слышными"
 msgstr "Дапамагаюць сагрэцца ад холаду і робяць крокі менш чутнымі"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_REBREATHER"
 msgid "Акваланг"
 msgstr "Акваланг"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_REBREATHER"
 msgid "Акваланги"
 msgstr "Акваланг"
@@ -3806,12 +3222,10 @@ msgctxt "ITEMINFO_EFFECT_REBREATHER"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_REBREATHER"
 msgid "Для подводного плавания"
 msgstr "Для падводнага плавання"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_REPAIR_TOOL"
 msgid "Ремонтный инструмент"
 msgstr "Рамонтны інструмент"
@@ -3824,17 +3238,14 @@ msgctxt "ITEMINFO_EFFECT_REPAIR_TOOL"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_REPAIR_TOOL"
 msgid "Для починки построек"
 msgstr "Для рамонту пабудоў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_ROCK"
 msgid "Камень"
 msgstr "Камень"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_ROCK"
 msgid "Камни"
 msgstr "Каменне"
@@ -3843,7 +3254,6 @@ msgctxt "ITEMINFO_EFFECT_ROCK"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_ROCK"
 msgid ""
 "Можно использовать как оружие\n"
@@ -3852,12 +3262,10 @@ msgstr ""
 "Можна выкарыстоўваць як зброю\n"
 "або інструмент"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_ROCK_BAG"
 msgid "Мешок для камней"
 msgstr "Мяшок для камянёў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_ROCK_BAG"
 msgid "Мешки для камней"
 msgstr "Мяшкі для камянёў"
@@ -3866,17 +3274,14 @@ msgctxt "ITEMINFO_EFFECT_ROCK_BAG"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_ROCK_BAG"
 msgid "Носите больше камней"
-msgstr "Носіце больш камянёў"
+msgstr "Насіце больш камянёў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_ROPE"
 msgid "Веревка"
 msgstr "Вяроўка"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_ROPE"
 msgid "Веревки"
 msgstr "Вяроўка"
@@ -3885,17 +3290,14 @@ msgctxt "ITEMINFO_EFFECT_ROPE"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_ROPE"
 msgid "Ингредиент для изготовления предметов"
 msgstr "Інгрэдыент для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_RUSTY_AXE"
 msgid "Ржавый топор"
 msgstr "Іржавая сякера"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_RUSTY_AXE"
 msgid "Ржавые топоры"
 msgstr "Іржавыя сякеры"
@@ -3904,17 +3306,14 @@ msgctxt "ITEMINFO_EFFECT_RUSTY_AXE"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_RUSTY_AXE"
 msgid "Можно использовать как оружие или для срезания растений/рубки деревьев"
 msgstr "Можна выкарыстоўваць як зброю або для зразання раслін/рубкі дрэў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_SKULL"
 msgid "Череп"
 msgstr "Чэрап"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_SKULL"
 msgid "Черепа"
 msgstr "Чэрап"
@@ -3923,17 +3322,14 @@ msgctxt "ITEMINFO_EFFECT_SKULL"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_SKULL"
 msgid "Ингредиент для изготовления предметов"
 msgstr "Інгрэдыент для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_SLINGSHOT"
 msgid "рогатка"
 msgstr "рагатка"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_SLINGSHOTS"
 msgid "рогатки"
 msgstr "рагатка"
@@ -3946,7 +3342,6 @@ msgctxt "ITEMINFO_DESCRIPTION_SLINGSHOT"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_SMALL_GENERIC_MEAT"
 msgid "Маленькая порция мяса"
 msgstr "Маленькая порцыя мяса"
@@ -3955,40 +3350,33 @@ msgctxt "ITEMINFO_TITLE_PLURAL_SMALL_GENERIC_MEAT"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_EFFECT_SMALL_GENERIC_MEAT"
 msgid "[E16213]Калории: 300[-]"
-msgstr "[E16213]Калорыі: 300 [ -]"
+msgstr "[E16213]Калорыі: 300[-]"
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_SMALL_GENERIC_MEAT"
 msgid "Чтобы съесть, приготовьте на огне"
 msgstr "Каб з'есці, прыгатуйце на агні"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_SNACK"
 msgid "Шоколадка"
 msgstr "Шакаладка"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_SNACK"
 msgid "Шоколадки"
 msgstr "Шакаладка"
 
-#, fuzzy
 msgctxt "ITEMINFO_EFFECT_SNACK"
 msgid "[E16213]Калории: 400[-]"
-msgstr "[E16213]Калорыі: 400 [ -]"
+msgstr "[E16213]Калорыі: 400[-]"
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_SNACK"
 msgid "Восстанавливает [02a1ff]энергию[-]"
-msgstr "Аднаўляе [02a1ff] энергію [ -]"
+msgstr "Аднаўляе [02a1ff] энергію[-]"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_SNOW_SHOES"
 msgid "Снегоступы"
-msgstr "Снегоступы"
+msgstr "Снегаступы"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_SNOW_SHOES"
 msgid ""
@@ -3998,12 +3386,10 @@ msgctxt "ITEMINFO_EFFECT_SNOW_SHOES"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_SNOW_SHOES"
 msgid "Для быстрого передвижения по снегу"
 msgstr "Для хуткага перамяшчэння па снезе"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_SNOWBERRIES"
 msgid "Снежные ягоды"
 msgstr "Снежныя ягады"
@@ -4012,37 +3398,30 @@ msgctxt "ITEMINFO_TITLE_PLURAL_SNOWBERRIES"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_EFFECT_SNOWBERRIES"
 msgid "[E16213]Калории: 1[-]"
-msgstr "[E16213]Калорыі: 1 [ -]"
+msgstr "[E16213]Калорыі: 1[-]"
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_SNOWBERRIES"
 msgid "Можно использовать для еды или изготовления предметов"
 msgstr "Можна выкарыстоўваць для ежы або вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_SODA"
 msgid "Газировка"
 msgstr "Газіроўка"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_SODA"
 msgid "Газировка"
 msgstr "Газіроўка"
 
-#, fuzzy
 msgctxt "ITEMINFO_EFFECT_SODA"
 msgid "[E16213]Калории: 400[-]"
-msgstr "[E16213]Калорыі: 400 [ -]"
+msgstr "[E16213]Калорыі: 400[-]"
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_SODA"
 msgid "Восстанавливает [02a1ff]энергию[-]"
-msgstr "Аднаўляе [02a1ff] энергію [ -]"
+msgstr "Аднаўляе [02a1ff] энергію[-]"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_STEALTH_ARMOR"
 msgid "Камуфляжная броня"
 msgstr "Камуфляжная браня"
@@ -4055,36 +3434,30 @@ msgctxt "ITEMINFO_EFFECT_STEALTH_ARMOR"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_STEALTH_ARMOR"
 msgid "Можно использовать для защиты и маскировки"
 msgstr "Можна выкарыстоўваць для абароны і маскіроўкі"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_STICK"
 msgid "Палка"
 msgstr "Палка"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_STICK"
 msgid "Палки"
-msgstr "Палка"
+msgstr "Палкі"
 
 msgctxt "ITEMINFO_EFFECT_STICK"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_STICK"
 msgid "Можно использовать как оружие или для изготовления предметов"
 msgstr "Можна выкарыстоўваць як зброю або для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_STICK_BAG"
 msgid "Мешок для палок"
 msgstr "Мяшок для палак"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_STICK_BAG"
 msgid "Мешки для палок"
 msgstr "Мяшкі для палак"
@@ -4093,34 +3466,29 @@ msgctxt "ITEMINFO_EFFECT_STICK_BAG"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_STICK_BAG"
 msgid "Носите больше палок"
-msgstr "Носіце больш палак"
+msgstr "Насіце больш палак"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_SURVIVAL_GUIDE"
 msgid "Пособие по выживанию"
 msgstr "Дапаможнік па выжыванні"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_SURVIVAL_GUIDE"
 msgid "Пособия по выживанию"
-msgstr "Дапамогі па выжыванні"
+msgstr "Дапаможнікі па выжыванні"
 
 msgctxt "ITEMINFO_EFFECT_SURVIVAL_GUIDE"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_SURVIVAL_GUIDE"
 msgid "Все, что надо знать, чтобы выжить"
 msgstr "Усё, што трэба ведаць, каб выжыць"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_CAMTAPE5"
 msgid "Пленка с надписью «Прорыв армзи»"
-msgstr "Фільм з надпісам \" прарыў армзі»"
+msgstr "Плёнка з надпісам «Прарыў армзі»"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_CAMTAPE5"
 msgid ""
@@ -4130,15 +3498,13 @@ msgctxt "ITEMINFO_EFFECT_CAMTAPE5"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_CAMTAPE5"
 msgid "Можно посмотреть на камере"
 msgstr "Можна паглядзець на камеры"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_CAMTAPE2"
 msgid "Пленка с надписью «Обед с Меган»"
-msgstr "Фільм з надпісам»абед з Меган\""
+msgstr "Плёнка з надпісам «Абед з Меган»"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_CAMTAPE2"
 msgid ""
@@ -4148,15 +3514,13 @@ msgctxt "ITEMINFO_EFFECT_CAMTAPE2"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_CAMTAPE2"
 msgid "Можно посмотреть на камере"
 msgstr "Можна паглядзець на камеры"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_CAMTAPE1"
 msgid "Пленка с надписью «Меган приехала»"
-msgstr "Фільм з надпісам \" Меган прыехала»"
+msgstr "Фільм з надпісам «Меган прыехала»"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_CAMTAPE1"
 msgid ""
@@ -4166,15 +3530,13 @@ msgctxt "ITEMINFO_EFFECT_CAMTAPE1"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_CAMTAPE1"
 msgid "Можно посмотреть на камере"
 msgstr "Можна паглядзець на камеры"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_CAMTAPE3"
 msgid "Пленка с надписью «Открываем артефакт»"
-msgstr "Плёнка з надпісам \" адкрываем артэфакт»"
+msgstr "Плёнка з надпісам «Адкрываем артэфакт»"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_CAMTAPE3"
 msgid ""
@@ -4184,15 +3546,13 @@ msgctxt "ITEMINFO_EFFECT_CAMTAPE3"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_CAMTAPE3"
 msgid "Можно посмотреть на камере"
 msgstr "Можна паглядзець на камеры"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_CAMTAPE6"
 msgid "Пленка с надписью «Второе испытание артефакта»"
-msgstr "Плёнка з надпісам \" другое выпрабаванне артэфакта»"
+msgstr "Плёнка з надпісам «Другое выпрабаванне артэфакта»"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_CAMTAPE6"
 msgid ""
@@ -4202,15 +3562,13 @@ msgctxt "ITEMINFO_EFFECT_CAMTAPE6"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_CAMTAPE6"
 msgid "Можно посмотреть на камере"
 msgstr "Можна паглядзець на камеры"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_CAMTAPE4"
 msgid "Пленка с надписью «Побочные эффекты»"
-msgstr "Плёнка з надпісам \" пабочныя эфекты»"
+msgstr "Плёнка з надпісам «Пабочныя эфекты»"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_CAMTAPE4"
 msgid ""
@@ -4220,17 +3578,14 @@ msgctxt "ITEMINFO_EFFECT_CAMTAPE4"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_CAMTAPE4"
 msgid "Можно посмотреть на камере"
 msgstr "Можна паглядзець на камеры"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_TENNIS_RACKET"
 msgid "Теннисная ракетка"
 msgstr "Тэнісная ракетка"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_TENNIS_RACKET"
 msgid "Теннисные ракетки"
 msgstr "Тэнісныя ракеткі"
@@ -4239,36 +3594,30 @@ msgctxt "ITEMINFO_EFFECT_TENNIS_RACKET"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_TENNIS_RACKET"
 msgid "Можно использовать как оружие (или для игры в теннис)"
 msgstr "Можна выкарыстоўваць як зброю (або для гульні ў тэніс)"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_THROWABLE_ROCK"
 msgid "Камешек"
 msgstr "Каменьчык"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_THROWABLE_ROCKS"
 msgid "Камешки"
-msgstr "Каменьчык"
+msgstr "Каменьчыкі"
 
 msgctxt "ITEMINFO_EFFECT_THROWABLE_ROCK"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_THROWABLE_ROCK"
 msgid "Снаряды для пращи"
 msgstr "Снарады для прашчы"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_THROWABLE_ROCK_BAG"
 msgid "Сумка для камешков"
 msgstr "Сумка для каменьчыкаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_THROWABLE_ROCK_BAG"
 msgid "Сумка для камешков"
 msgstr "Сумка для каменьчыкаў"
@@ -4277,15 +3626,13 @@ msgctxt "ITEMINFO_EFFECT_THROWABLE_ROCK_BAG"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_THROWABLE_ROCK_BAG"
 msgid "В такой можно носить камешки"
 msgstr "У такой можна насіць каменьчыкі"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_TIMMY_DRAWINGS"
 msgid "Рисунки Тимми"
-msgstr "Малюнкі Тымі"
+msgstr "Малюнкі Цімі"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_TIMMY_DRAWINGS"
 msgid ""
@@ -4295,15 +3642,13 @@ msgctxt "ITEMINFO_EFFECT_TIMMY_DRAWINGS"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_TIMMY_DRAWINGS"
 msgid "Можно повесить на стену для украшения"
 msgstr "Можна павесіць на сцяну для ўпрыгожвання"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_TOYFULL"
 msgid "Игрушка Тимми"
-msgstr "Цацка Тымі"
+msgstr "Цацка Цімі"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_TOYFULL"
 msgid ""
@@ -4313,17 +3658,14 @@ msgctxt "ITEMINFO_EFFECT_TOYFULL"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_TOYFULL"
 msgid "Можно использовать для заправки бензопилы"
 msgstr "Можна выкарыстоўваць для запраўкі бензапілы"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_TOOTH"
 msgid "Зуб"
 msgstr "Зуб"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_TOOTH"
 msgid "Зубы"
 msgstr "Зуб"
@@ -4332,12 +3674,10 @@ msgctxt "ITEMINFO_EFFECT_TOOTH"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_TOOTH"
 msgid "Ингредиент для изготовления предметов"
 msgstr "Інгрэдыент для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_TREE_SAP"
 msgid "Древесный сок"
 msgstr "Драўняны сок"
@@ -4350,17 +3690,14 @@ msgctxt "ITEMINFO_EFFECT_TREE_SAP"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_TREE_SAP"
 msgid "Ингредиент для изготовления предметов"
 msgstr "Інгрэдыент для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_TURTLE_SHELL"
 msgid "Панцирь черепахи"
 msgstr "Панцыр чарапахі"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_TURTLE_SHELL"
 msgid "Панцири черепах"
 msgstr "Панцыры чарапах"
@@ -4369,12 +3706,10 @@ msgctxt "ITEMINFO_EFFECT_TURTLE_SHELL"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_TURTLE_SHELL"
 msgid "Можно использовать как сани"
-msgstr "Можна выкарыстоўваць як Сані"
+msgstr "Можна выкарыстоўваць як сані"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_TWINBERRIES"
 msgid "Жимолость"
 msgstr "Бружмель"
@@ -4383,22 +3718,18 @@ msgctxt "ITEMINFO_TITLE_PLURAL_TWINBERRIES"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_EFFECT_TWINBERRIES"
 msgid "[E16213]Калории: 1[-]"
-msgstr "[E16213]Калорыі: 1 [ -]"
+msgstr "[E16213]Калорыі: 1[-]"
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_TWINBERRIES"
 msgid "Можно использовать для еды или изготовления предметов"
 msgstr "Можна выкарыстоўваць для ежы або вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_UPGRADED_ROCK"
 msgid "Улучшенный камень"
 msgstr "Палепшаны камень"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_UPGRADED_ROCK"
 msgid "Улучшенные камни"
 msgstr "Палепшаныя камяні"
@@ -4407,36 +3738,30 @@ msgctxt "ITEMINFO_EFFECT_UPGRADED_ROCK"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_UPGRADED_ROCK"
 msgid "Можно использовать как оружие"
 msgstr "Можна выкарыстоўваць як зброю"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_UPGRADED_SPEAR"
 msgid "Улучшенное копье"
-msgstr "Палепшанае дзіда"
+msgstr "Палепшанае кап'ё"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_UPGRADED_SPEAR"
 msgid "Улучшенные копья"
-msgstr "Палепшаныя дзіды"
+msgstr "Палепшаныя коп'і"
 
 msgctxt "ITEMINFO_EFFECT_UPGRADED_SPEAR"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_UPGRADED_SPEAR"
 msgid "Для рыбной ловли"
 msgstr "Для рыбнай лоўлі"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_UPGRADED_STICK"
 msgid "Улучшенная палка"
 msgstr "Палепшаная палка"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_UPGRADED_STICK"
 msgid "Улучшенные палки"
 msgstr "Палепшаныя палкі"
@@ -4445,17 +3770,14 @@ msgctxt "ITEMINFO_EFFECT_UPGRADED_STICK"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_UPGRADED_STICK"
 msgid "Можно использовать как оружие"
 msgstr "Можна выкарыстоўваць як зброю"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_WALKIE_TALKIE"
 msgid "Переносная рация"
-msgstr "Пераносная Рацыя"
+msgstr "Пераносная рацыя"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_WALKIE_TALKIE"
 msgid "Переносные рации"
 msgstr "Пераносныя рацыі"
@@ -4464,17 +3786,14 @@ msgctxt "ITEMINFO_EFFECT_WALKIE_TALKIE"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_WALKIE_TALKIE"
 msgid "Общайтесь с друзьями"
 msgstr "Майце зносіны з сябрамі"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_WATERSKIN"
 msgid "Бурдюк для воды"
 msgstr "Бурдзюк для вады"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_WATERSKIN"
 msgid "Бурдюки для воды"
 msgstr "Бурдзюкі для вады"
@@ -4483,53 +3802,45 @@ msgctxt "ITEMINFO_EFFECT_WATERSKIN"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_WATERSKIN"
 msgid "Для хранения воды"
 msgstr "Для захоўвання вады"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_WEAK_SPEAR"
 msgid "Непрочное копье"
-msgstr "Нетрывалае дзіда"
+msgstr "Нетрывалае кап'ё"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_WEAK_SPEAR"
 msgid "Непрочные копья"
-msgstr "Нетрывалыя дзіды"
+msgstr "Нетрывалыя коп'і"
 
 msgctxt "ITEMINFO_EFFECT_WEAK_SPEAR"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_WEAK_SPEAR"
 msgid "Для рыбной ловли"
 msgstr "Для рыбнай лоўлі"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_WRISTWATCH"
 msgid "Наручные часы"
-msgstr "Наручныя гадзіны"
+msgstr "Наручны гадзіннік"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_PLURAL_WRISTWATCH"
 msgid "Наручные часы"
-msgstr "Наручныя гадзіны"
+msgstr "Наручны гадзіннік"
 
 msgctxt "ITEMINFO_EFFECT_WRISTWATCH"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_WRISTWATCH"
 msgid "Ингредиент для изготовления предметов"
 msgstr "Інгрэдыент для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_SPEAR_BAG"
 msgid "Сумка с копьями"
-msgstr "Сумка з дзідамі"
+msgstr "Сумка з коп'ямі"
 
 msgctxt "ITEMINFO_TITLE_PLURAL_SPEAR_BAG"
 msgid ""
@@ -4539,12 +3850,10 @@ msgctxt "ITEMINFO_EFFECT_SPEAR_BAG"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_SPEAR_BAG"
 msgid "В такой можно носить копья"
-msgstr "У такой можна насіць дзіды"
+msgstr "У такой можна насіць коп'і"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_HAIRSPRAY"
 msgid "Лак для волос"
 msgstr "Лак для валасоў"
@@ -4557,12 +3866,10 @@ msgctxt "ITEMINFO_EFFECT_HAIRSPRAY"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_HAIRSPRAY"
 msgid "Отлично работает с зажигалкой"
-msgstr "Выдатна працуе з запальнічкай"
+msgstr "Выдатна працуе з запальніцай"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_BOAR_SKIN"
 msgid "Шкура кабана"
 msgstr "Шкура дзіка"
@@ -4575,12 +3882,10 @@ msgctxt "ITEMINFO_EFFECT_BOAR_SKIN"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_BOAR_SKIN"
 msgid "Ингредиент для изготовления предметов"
 msgstr "Інгрэдыент для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_RACCOON_SKIN"
 msgid "Шкура енота"
 msgstr "Шкура янота"
@@ -4593,12 +3898,10 @@ msgctxt "ITEMINFO_EFFECT_RACCOON_SKIN"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_RACCOON_SKIN"
 msgid "Ингредиент для изготовления предметов"
 msgstr "Інгрэдыент для вырабу прадметаў"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_ARTIFACT"
 msgid "Артефакт"
 msgstr "Артэфакт"
@@ -4611,12 +3914,10 @@ msgctxt "ITEMINFO_EFFECT_ARTIFACT"
 msgid ""
 msgstr ""
 
-#, fuzzy
 msgctxt "ITEMINFO_DESCRIPTION_ARTIFACT"
 msgid "???"
 msgstr "???"
 
-#, fuzzy
 msgctxt "ITEMINFO_TITLE_WARMSUIT"
 msgid "Теплый костюм"
 msgstr "Цёплы касцюм"
